@@ -29,6 +29,7 @@
   --l1-fg:#17262d; --l2-fg:#17262d; --l3-fg:#0f2328; --l4-fg:#ffffff; --l5-fg:#ffffff; --l6-fg:#ffffff;
   --warn:#8a5a12; --warn-bg:#fbf1df;
   --lp:#e8c37a; --lp-fg:#3d2a05;
+  --t-syn:#2f8a5b; --t-ant:#c2553d; --t-der:#2b6fa8; --t-conf:#8a55b0; --t-phr:#b8860b; --t-rel:#7a8a90;
   --f-head:"Literata",Georgia,"Noto Serif TC",serif;
   --f-body:"PingFang TC","Microsoft JhengHei","Noto Sans TC","Noto Sans CJK TC",system-ui,sans-serif;
   --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
@@ -36,12 +37,14 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#0f1719; --surface:#162125; --fg:#e4ecee; --muted:#93a5ab; --line:#2a3a3f; --soft:#1d2a2e;
   --accent:#7cc4c8; --accent-fg:#0f1719;
+  --t-syn:#6cc79a; --t-ant:#f08a72; --t-der:#79b4ea; --t-conf:#c39be0; --t-phr:#e5c06a; --t-rel:#9aabb1;
   --l1:#2b3f40; --l2:#2f5252; --l3:#33696a; --l4:#3c8389; --l5:#5aa3ab; --l6:#8ccbd0;
   --l1-fg:#e4ecee; --l2-fg:#e4ecee; --l3-fg:#e4ecee; --l4-fg:#ffffff; --l5-fg:#0f1719; --l6-fg:#0f1719;
   --warn:#f0c27a; --warn-bg:#2e2617; --lp:#c99a3e; --lp-fg:#1a1205; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0f1719; --surface:#162125; --fg:#e4ecee; --muted:#93a5ab; --line:#2a3a3f; --soft:#1d2a2e;
   --accent:#7cc4c8; --accent-fg:#0f1719;
+  --t-syn:#6cc79a; --t-ant:#f08a72; --t-der:#79b4ea; --t-conf:#c39be0; --t-phr:#e5c06a; --t-rel:#9aabb1;
   --l1:#2b3f40; --l2:#2f5252; --l3:#33696a; --l4:#3c8389; --l5:#5aa3ab; --l6:#8ccbd0;
   --l1-fg:#e4ecee; --l2-fg:#e4ecee; --l3-fg:#e4ecee; --l4-fg:#ffffff; --l5-fg:#0f1719; --l6-fg:#0f1719;
   --warn:#f0c27a; --warn-bg:#2e2617; --lp:#c99a3e; --lp-fg:#1a1205; color-scheme:dark}
@@ -120,6 +123,19 @@ section h3{font:500 12px var(--f-mono);letter-spacing:.12em;text-transform:upper
 .pk-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .pk-none{margin:0;color:var(--muted);font-size:14.5px}
 .rel{display:flex;flex-wrap:wrap;gap:8px}
+.mm{position:relative;display:grid;grid-template-columns:auto 1fr;column-gap:34px;align-items:center;padding:4px 0}
+.mm.wide{grid-template-columns:1fr auto 1fr}
+.mm-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.mm-lines path{fill:none;stroke-width:2;stroke-linecap:round;opacity:.75}
+.mm-side{display:flex;flex-direction:column;gap:10px;min-width:0;position:relative;z-index:1}
+.mm-left{display:none;align-items:flex-end}
+.mm.wide .mm-left{display:flex}
+.mm-right{align-items:flex-start}
+.mm-center{position:relative;z-index:1;justify-self:center;background:var(--accent);color:var(--accent-fg);font:600 17px var(--f-head);padding:10px 16px;border-radius:22px;max-width:130px;text-align:center;line-height:1.25;overflow-wrap:anywhere;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.mm .chip{flex-direction:column;align-items:flex-start;gap:2px;border-left:4px solid var(--tc,var(--line));background:var(--surface);max-width:100%;padding:6px 10px 7px}
+.mm .chip .cw{display:flex;align-items:center;gap:6px;flex-wrap:wrap;overflow-wrap:anywhere}
+.mm .chip .ct{line-height:1.35}
+.mm .chip .ct b{font-weight:600;color:var(--tc)}
 .chip{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:8px;padding:6px 10px;background:var(--bg);color:var(--fg);font:14px var(--f-body);text-align:left;max-width:100%}
 button.chip{cursor:pointer}
 button.chip:hover{border-color:var(--accent)}
@@ -544,11 +560,14 @@ function markWord(en, key) {
 function bodyHTML(key, d) {
   const senses = d.senses.slice(0, 6).map(s => `<li><div class="sline"><span class="pos">${esc(s.pos)}</span><span class="zh">${esc(s.zh)}</span>${s.level ? lvBadge(+s.level) : ""}</div>${s.note ? `<div class="note">${esc(s.note)}</div>` : ""}</li>`).join("");
   const ex = d.example && d.example.en ? `<section><h3>例句<span class="taphint">點字可查意思</span></h3><div class="ex"><div class="exrow"><div class="en">${markWord(d.example.en, key)}</div>${speakBtn(d.example.en, "唸出例句")}</div><div class="cn">${esc(d.example.zh)}</div></div></section>` : "";
-  const rel = Array.isArray(d.related) && d.related.length ? `<section><h3>相關字</h3><div class="rel">${d.related.slice(0, 8).map(r => {
-    const lv = levelsOf(r.w); const inList = lv.length > 0;
-    const inner = `<span class="cw">${esc(r.w)}</span>${inList ? lv.map(l => lvBadge(l)).join("") : ""}<span class="ct">${esc(r.type)}・${esc(r.zh)}</span>`;
-    return inList ? `<button class="chip" type="button" data-go="${esc(norm(r.w))}">${inner}</button>` : `<span class="chip">${inner}</span>`;
-  }).join("")}</div></section>` : "";
+  const TC = { "同義字": "syn", "反義字": "ant", "衍生字": "der", "易混淆字": "conf", "片語": "phr", "相關字": "rel" };
+  const ORD = ["同義字", "反義字", "衍生字", "易混淆字", "片語", "相關字"];
+  const rels = Array.isArray(d.related) ? d.related.slice(0, 8).sort((a, b) => ORD.indexOf(a.type) - ORD.indexOf(b.type)) : [];
+  const rel = rels.length ? `<section><h3>相關字</h3><div class="mm" data-mm><svg class="mm-lines" aria-hidden="true"></svg><div class="mm-side mm-left"></div><div class="mm-center">${esc(dispKey(key))}</div><div class="mm-side mm-right">${rels.map(r => {
+    const lv = levelsOf(r.w); const inList = lv.length > 0; const t = TC[r.type] || "rel";
+    const inner = `<span class="cw">${esc(r.w)}${inList ? lv.map(l => lvBadge(l)).join("") : ""}</span><span class="ct"><b>${esc(r.type)}</b>・${esc(r.zh)}</span>`;
+    return inList ? `<button class="chip" type="button" style="--tc:var(--t-${t})" data-go="${esc(norm(r.w))}">${inner}</button>` : `<span class="chip" style="--tc:var(--t-${t})">${inner}</span>`;
+  }).join("")}</div></div></section>` : "";
   let root;
   if (d.root && Array.isArray(d.root.parts) && d.root.parts.length) {
     const parts = d.root.parts.map(p => `<button class="part" type="button" data-act="root" data-p="${esc(normPart(p.p))}" data-from="${esc(key)}" aria-label="看所有含 ${esc(p.p)} 的字"><span class="p">${esc(p.p)}</span><span class="m">${esc(p.m)}</span></button>`).join('<span class="plus">+</span>');
@@ -727,6 +746,33 @@ out.addEventListener("click", ev => {
   if (go) { q.value = go.dataset.go; show(go.dataset.go); window.scrollTo({ top: 0, behavior: "smooth" }); return; }
   if (ev.target.closest(".ex .en, .exsen") && !ev.target.closest("button, a")) { const sel = getSelection(); if (!sel || sel.isCollapsed) tapWord(ev); }
 });
+
+/* ---------- 相關字心智圖：中間是查詢的字，每個相關字一條分支（顏色＝類型） ---------- */
+function layoutMap(mm) {
+  const W = mm.clientWidth; if (!W) return;
+  const left = mm.querySelector(".mm-left"), right = mm.querySelector(".mm-right"), center = mm.querySelector(".mm-center"), svg = mm.querySelector(".mm-lines");
+  const all = [...left.children, ...right.children];
+  const wide = W >= 540 && all.length >= 2;
+  mm.classList.toggle("wide", wide);
+  // 寬螢幕：左右平均分；窄螢幕：全部放右邊
+  const nLeft = wide ? Math.floor(all.length / 2) : 0;
+  all.forEach((c, i) => { const want = i < all.length - nLeft ? right : left; if (c.parentNode !== want) want.appendChild(c); });
+  const box = mm.getBoundingClientRect(), cb = center.getBoundingClientRect();
+  const cy = cb.top + cb.height / 2 - box.top;
+  const paths = all.map(c => {
+    const r = c.getBoundingClientRect(), y = r.top + r.height / 2 - box.top, onRight = c.parentNode === right;
+    const x1 = onRight ? cb.right - box.left - 6 : cb.left - box.left + 6, x2 = onRight ? r.left - box.left : r.right - box.left, mx = (x1 + x2) / 2;
+    return `<path d="M${x1.toFixed(1)} ${cy.toFixed(1)} C${mx.toFixed(1)} ${cy.toFixed(1)},${mx.toFixed(1)} ${y.toFixed(1)},${x2.toFixed(1)} ${y.toFixed(1)}" style="stroke:${c.style.getPropertyValue("--tc") || "var(--line)"}"/>`;
+  });
+  svg.setAttribute("viewBox", `0 0 ${box.width} ${box.height}`);
+  svg.innerHTML = paths.join("");
+}
+const mmRO = "ResizeObserver" in window ? new ResizeObserver(es => es.forEach(e => layoutMap(e.target))) : null;
+function watchMaps(root) {
+  (root || document).querySelectorAll(".mm[data-mm]").forEach(mm => { mm.removeAttribute("data-mm"); if (mmRO) mmRO.observe(mm); else layoutMap(mm); });
+}
+new MutationObserver(() => watchMaps()).observe(document.body, { childList: true, subtree: true });
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => document.querySelectorAll(".mm").forEach(layoutMap));
 
 /* ---------- 點例句／歷屆試題裡的字：上方跳出簡要解釋 ---------- */
 const IRR = new Map();
