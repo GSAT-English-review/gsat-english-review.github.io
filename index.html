@@ -216,6 +216,14 @@ button.chip:hover{border-color:var(--accent)}
 .stat b{font:500 22px/1.2 var(--f-mono);font-variant-numeric:tabular-nums}
 .stat span{font-size:12.5px;color:var(--muted)}
 .blist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.blvs{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 4px}
+.blvs button{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--fg);font:14px var(--f-body);cursor:pointer}
+.blvs button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-fg)}
+.blvs button .n{font-family:var(--f-mono);font-size:12px;opacity:.8}
+.blvs button .d{min-width:8px;height:8px;border-radius:50%;background:var(--warn)}
+.bkey{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--muted);margin-left:4px}.bkey .d{width:8px;height:8px;border-radius:50%;background:var(--warn)}
+.bgrp{display:flex;align-items:center;gap:8px;margin:18px 0 2px;font-size:15px}
+.bgrp .n{font-weight:400;color:var(--muted);font-size:13px}
 .blist li{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line);min-width:0}
 .blist li:first-child{border-top:0}
 .bopen{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;background:none;border:0;padding:0;text-align:left;color:var(--fg);cursor:pointer;font:inherit}
@@ -971,7 +979,10 @@ const flags = lsGet(FLAG, {}) || {};
 const today = () => { const t = new Date(); return t.getFullYear() + "-" + String(t.getMonth() + 1).padStart(2, "0") + "-" + String(t.getDate()).padStart(2, "0"); };
 const addDays = n => { const t = new Date(); t.setDate(t.getDate() + n); return t.getFullYear() + "-" + String(t.getMonth() + 1).padStart(2, "0") + "-" + String(t.getDate()).padStart(2, "0"); };
 const status = it => it.b >= 3 ? (it.b === 3 && it.d && it.d <= today() ? "due" : "done") : (it.d && it.d <= today() ? "due" : "learn");
-const dueKeys = () => Object.keys(book).filter(k => IDX.has(k) && status(book[k]) === "due");
+const LVS = ["1", "2", "3", "4", "5", "6", "P"];
+const bookLvOf = k => String(levelsOf(k)[0] ?? "0");
+const inBookLv = (k, lv) => !lv || lv === "all" || bookLvOf(k) === lv;   // 兩個級別都有的字（如 bear）算在較低的那一級
+const dueKeys = lv => Object.keys(book).filter(k => IDX.has(k) && status(book[k]) === "due" && inBookLv(k, lv));
 const STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.2 2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6-4.5-4.2 6.1-.8z"/></svg>';
 const starBtn = key => `<button class="star" type="button" data-star="${esc(key)}" aria-pressed="${book[key] ? "true" : "false"}">${STAR}<span>${book[key] ? "已加入" : "加入單字本"}</span></button>`;
 function saveBook() { lsSet(BK, book); updateBookBtn(); }
@@ -1009,15 +1020,25 @@ async function firstZh(key) {
 async function showBook(msg, opts = {}) {
   nav({ v: "book" }, location.pathname + location.search, opts);
   setView("book"); seq++;
-  const keys = Object.keys(book).filter(k => IDX.has(k)).sort((x, y) => (book[y].a || "").localeCompare(book[x].a || "") || x.localeCompare(y));
+  const allKeys = Object.keys(book).filter(k => IDX.has(k)).sort((x, y) => (book[y].a || "").localeCompare(book[x].a || "") || x.localeCompare(y));
+  // 依 Level 1–6／片語分級：上方按鈕只看某一級，複習也只複習那一級
+  const cnt = {}, dueCnt = {};
+  for (const k of allKeys) { const l = bookLvOf(k); cnt[l] = (cnt[l] || 0) + 1; if (status(book[k]) === "due") dueCnt[l] = (dueCnt[l] || 0) + 1; }
+  let lv = flags.bookLv || "all"; if (lv !== "all" && !cnt[lv]) { lv = "all"; flags.bookLv = "all"; }
+  const keys = allKeys.filter(k => inBookLv(k, lv));
+  const lvName = l => l === "P" ? "片語" : `Level ${l}`;
   const c = { due: 0, learn: 0, done: 0 }; keys.forEach(k => c[status(book[k])]++);
-  const head = `<div class="bhead"><h2>我的單字本</h2>${c.due ? `<button class="btn primary" type="button" data-act="review">開始複習（${c.due}）</button>` : ""}</div>
+  const tabs = allKeys.length ? `<div class="blvs" role="group" aria-label="依級別篩選">${[["all", "全部", allKeys.length, allKeys.some(k => status(book[k]) === "due")], ...LVS.filter(l => cnt[l]).map(l => [l, l === "P" ? "片語" : "L" + l, cnt[l], !!dueCnt[l]])].map(([v, t, n, d]) => `<button type="button" data-act="booklv" data-lv="${v}" aria-pressed="${v === lv}">${t}<span class="n">${n}</span>${d ? `<span class="d" title="有待複習的字"></span>` : ""}</button>`).join("")}${allKeys.some(k => status(book[k]) === "due") ? `<span class="bkey"><span class="d"></span>有今天要複習的字</span>` : ""}</div>` : "";
+  const head = `<div class="bhead"><h2>我的單字本</h2>${c.due ? `<button class="btn primary" type="button" data-act="review">${lv === "all" ? "開始複習" : "複習 " + (lv === "P" ? "片語" : "L" + lv)}（${c.due}）</button>` : ""}</div>${tabs}
     <div class="stats"><div class="stat"><b>${c.due}</b><span>今天要複習</span></div><div class="stat"><b>${c.learn}</b><span>學習中</span></div><div class="stat"><b>${c.done}</b><span>已熟記</span></div></div>`;
   const pill = s => s === "due" ? '<span class="pill due">待複習</span>' : s === "done" ? '<span class="pill done">已熟記</span>' : '<span class="pill learn">學習中</span>';
-  const list = keys.length ? `<ul class="blist">${keys.map(k => `<li><button class="bopen" type="button" data-act="open" data-k="${esc(k)}"><span class="bw">${esc(k)} ${levelsOf(k).map(l => lvBadge(l)).join("")} ${pill(status(book[k]))}</span><span class="bz" data-zh="${esc(k)}">　</span></button><button class="bdel" type="button" data-act="del" data-k="${esc(k)}" aria-label="從單字本移除 ${esc(k)}">×</button></li>`).join("")}</ul>`
-    : `<div class="empty"><p>單字本還是空的。</p><p>查單字時按標題旁的「☆ 加入單字本」，不會的字就會存在這裡，之後可以用字卡複習。</p></div>`;
-  const nothingDue = keys.length && !c.due ? `<p class="okmsg">今天沒有要複習的字了。新加入的字當天就會出現在複習裡。</p>` : "";
-  out.innerHTML = `<article class="card">${head}${msg ? `<p class="okmsg">${esc(msg)}</p>` : ""}${bookNotices(keys.length)}${nothingDue}${list}</article>`;
+  const row = k => `<li><button class="bopen" type="button" data-act="open" data-k="${esc(k)}"><span class="bw">${esc(k)} ${levelsOf(k).map(l => lvBadge(l)).join("")} ${pill(status(book[k]))}</span><span class="bz" data-zh="${esc(k)}">　</span></button><button class="bdel" type="button" data-act="del" data-k="${esc(k)}" aria-label="從單字本移除 ${esc(k)}">×</button></li>`;
+  let list;
+  if (!allKeys.length) list = `<div class="empty"><p>單字本還是空的。</p><p>查單字時按標題旁的「☆ 加入單字本」，不會的字就會存在這裡，之後可以用字卡複習。</p></div>`;
+  else if (lv !== "all") list = `<ul class="blist">${keys.map(row).join("")}</ul>`;
+  else list = LVS.concat("0").map(l => { const g = keys.filter(k => bookLvOf(k) === l); return g.length ? `<h3 class="bgrp">${l === "0" ? "其他" : lvName(l)}<span class="n">${g.length} 個</span></h3><ul class="blist">${g.map(row).join("")}</ul>` : ""; }).join("");
+  const nothingDue = keys.length && !c.due ? `<p class="okmsg">${lv === "all" ? "今天" : "這一級今天"}沒有要複習的字了。新加入的字當天就會出現在複習裡。</p>` : "";
+  out.innerHTML = `<article class="card">${head}${msg ? `<p class="okmsg">${esc(msg)}</p>` : ""}${bookNotices(allKeys.length)}${nothingDue}${list}</article>`;
   for (const k of keys) firstZh(k).then(z => { const el = out.querySelector(`[data-zh="${CSS.escape(k)}"]`); if (el) el.textContent = z || "　"; });
 }
 async function showSync(msg, opts = {}) {
@@ -1129,7 +1150,7 @@ function showImport(code) {
 let session = null;
 function startReview() {
   track("review", "字卡複習");
-  const keys = dueKeys().sort(() => Math.random() - .5);
+  const keys = dueKeys(flags.bookLv).sort(() => Math.random() - .5);
   if (!keys.length) return showBook();
   session = { queue: keys, total: keys.length, done: 0, right: 0, again: 0, cur: null, flipped: false };
   nav({ v: "review" }, location.pathname + location.search);
@@ -1186,6 +1207,7 @@ function onAct(a, el) {
   if (a === "lvtested") { if (levelCtx) showLevel(levelCtx.l, { tested: !levelCtx.tested }); return; }
   if (a === "lvjump") { document.getElementById("lv-" + el.dataset.l)?.scrollIntoView({ block: "start" }); return; }
   if (a === "review") return startReview();
+  if (a === "booklv") { flags.bookLv = el.dataset.lv; lsSet(FLAG, flags); showBook(null, { restore: true }); return; }
   if (a === "flip") return flipCard();
   if (a === "good") return grade(true);
   if (a === "again") return grade(false);
