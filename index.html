@@ -136,6 +136,9 @@ section h3{font:500 12px var(--f-mono);letter-spacing:.12em;text-transform:upper
 .mm .chip .cw{display:flex;align-items:center;gap:6px;flex-wrap:wrap;overflow-wrap:anywhere}
 .mm .chip .ct{line-height:1.35}
 .mm .chip .ct b{font-weight:600;color:var(--tc)}
+.mm-key{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 12px;padding:0;list-style:none;font-size:13.5px;color:var(--muted)}
+.mm-key li{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.mm-key i{width:18px;height:4px;border-radius:2px;background:var(--tc)}
 .chip{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:8px;padding:6px 10px;background:var(--bg);color:var(--fg);font:14px var(--f-body);text-align:left;max-width:100%}
 button.chip{cursor:pointer}
 button.chip:hover{border-color:var(--accent)}
@@ -563,7 +566,8 @@ function bodyHTML(key, d) {
   const TC = { "同義字": "syn", "反義字": "ant", "衍生字": "der", "易混淆字": "conf", "片語": "phr", "相關字": "rel" };
   const ORD = ["同義字", "反義字", "衍生字", "易混淆字", "片語", "相關字"];
   const rels = Array.isArray(d.related) ? d.related.slice(0, 8).sort((a, b) => ORD.indexOf(a.type) - ORD.indexOf(b.type)) : [];
-  const rel = rels.length ? `<section><h3>相關字</h3><div class="mm" data-mm><svg class="mm-lines" aria-hidden="true"></svg><div class="mm-side mm-left"></div><div class="mm-center">${esc(dispKey(key))}</div><div class="mm-side mm-right">${rels.map(r => {
+  const keyTypes = ORD.filter(t => rels.some(r => r.type === t));
+  const rel = rels.length ? `<section><h3>相關字</h3><ul class="mm-key" aria-label="線條顏色代表的類型">${keyTypes.map(t => `<li style="--tc:var(--t-${TC[t]})"><i></i>${t}</li>`).join("")}</ul><div class="mm" data-mm><svg class="mm-lines" aria-hidden="true"></svg><div class="mm-side mm-left"></div><div class="mm-center">${esc(dispKey(key))}</div><div class="mm-side mm-right">${rels.map(r => {
     const lv = levelsOf(r.w); const inList = lv.length > 0; const t = TC[r.type] || "rel";
     const inner = `<span class="cw">${esc(r.w)}${inList ? lv.map(l => lvBadge(l)).join("") : ""}</span><span class="ct"><b>${esc(r.type)}</b>・${esc(r.zh)}</span>`;
     return inList ? `<button class="chip" type="button" style="--tc:var(--t-${t})" data-go="${esc(norm(r.w))}">${inner}</button>` : `<span class="chip" style="--tc:var(--t-${t})">${inner}</span>`;
