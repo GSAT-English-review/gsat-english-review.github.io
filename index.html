@@ -363,6 +363,11 @@ button.chip:hover{border-color:var(--accent)}
 h1 a{color:inherit;text-decoration:none}
 .movebar{display:flex;flex-direction:column;gap:8px;background:color-mix(in srgb,var(--t-phr) 14%,var(--surface));border:1px solid var(--t-phr);border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.6}
 .movebar b{font-size:15.5px}.movebar .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.movebar .mvsteps{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:3px}
+.movebar .mvlink{width:100%;box-sizing:border-box;min-height:70px;font:12px var(--f-mono);padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg)}
+.movedone{display:flex;flex-direction:column;gap:10px;border:1px solid var(--t-syn);background:color-mix(in srgb,var(--t-syn) 8%,var(--surface));border-radius:12px;padding:14px 16px;line-height:1.65}
+.movedone ol{margin:0;padding-left:22px}
+.movehint{display:flex;flex-direction:column;gap:8px;border:1px dashed var(--t-phr);border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.65}
 .movebar code{font:13px var(--f-mono);overflow-wrap:anywhere}
 .updbar{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--fg);color:var(--bg);border-radius:12px;padding:10px 12px 10px 16px;font-size:14.5px}
 .notice{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:var(--warn-bg);color:var(--warn);border-radius:10px;padding:10px 12px;font-size:14px;margin:0}
@@ -872,6 +877,10 @@ function showPortal(opts = {}) {
     <button class="pcard pv" type="button" data-act="go-vocab"><span class="pk">7000</span><span class="pt">七千單字查詢</span><span class="pd">Level 1–6 單字與 591 個學測常考片語：詞義、例句、相關字、歷屆試題出處，還有單字本與字卡複習。</span>${n ? `<span class="ps">單字本 ${n} 個字${due ? `・今天要複習 ${due} 個` : ""}</span>` : ""}<span class="pgo">進入 →</span></button>
     <button class="pcard ptr" type="button" data-act="go-trans"><span class="pk">Translation</span><span class="pt">歷年翻譯回顧</span><span class="pd">108–115 學測中譯英 16 題：先自己試著翻，再看參考譯法、逐段拆解、文法重點和常見錯誤。</span><span class="pgo">進入 →</span></button>
   </div>`;
+  const tt = tstore(), empty = !n && !Object.keys(tt.att || {}).length && !Object.keys(tt.done || {}).length;
+  if (!OLD_SITE && empty && !flags.moved && !flags.moveHintOff) out.insertAdjacentHTML("afterbegin", `<section class="movehint"><b>以前在舊網址用過單字本嗎？</b>
+    <span>網站換了新網址，舊網址存的單字本不會自動出現在這裡。請用你以前打開的方式（主畫面上的舊圖示，或舊網址 aaronhuang1006-debug.github.io/vocab-7000）打開舊網站，照最上面黃框的步驟搬過來。</span>
+    <div class="row"><a class="btn" href="https://aaronhuang1006-debug.github.io/vocab-7000/">打開舊網址</a><button class="btn" type="button" data-act="mvhintoff">我沒用過，不用搬</button></div></section>`);
   if (!opts.restore) window.scrollTo({ top: 0 });
   updateFloat();
 }
@@ -1451,12 +1460,29 @@ function showMoveBar() {
   track("old-site-open", "舊網址開啟");   // 統計還有多少人用舊網址
   const bar = document.getElementById("moveBar"), n = Object.keys(book).filter(k => IDX.has(k)).length;
   const t = tstore(), nt = Object.values(t.att || {}).reduce((a, x) => a + x.length, 0);
-  const what = n || nt ? `這台裝置有單字本 ${n} 個字${nt ? `、翻譯作答 ${nt} 筆` : ""}，按下面的按鈕會一起帶過去。` : "這台裝置沒有存資料，直接到新網址即可。";
-  bar.innerHTML = `<b>網站搬家了！新網址：gsat-english-review.github.io</b><span>${what}${STANDALONE ? "你現在用的是主畫面上的 App：請按「複製搬家連結」，打開 Safari 或 Chrome 貼到網址列，搬完後把新網址加到主畫面，舊的圖示就可以刪掉。" : "搬完後記得改用新網址，加到主畫面的也要重新加。"}</span>
-    <div class="row"><button class="btn primary" type="button" id="moveGo">帶著我的資料前往新網址</button><button class="btn" type="button" id="moveCopy">複製搬家連結</button><span class="note" id="moveMsg"></span></div>`;
+  const what = n || nt ? `這台裝置有<b>單字本 ${n} 個字${nt ? `、翻譯作答 ${nt} 筆` : ""}</b>，照下面的步驟就會一起搬過去。` : "這台裝置沒有存單字本，直接改用新網址就好。";
+  const steps = STANDALONE ? [
+      "按下面的「複製搬家連結」。",
+      `打開手機的 ${IS_IOS ? "Safari" : "Chrome"}，在網址列長按 →「貼上並前往」。`,
+      "新網址會問「要加入嗎？」，按「加入」。",
+      `在新網址把網站加到主畫面（${IS_IOS ? "Safari 下方「分享」→「加入主畫面」" : "Chrome 右上「⋮」→「加到主畫面」"}）。`,
+      "確認新圖示裡有你的單字本後，再把舊的圖示刪掉。"]
+    : [
+      "按下面的「帶著我的資料前往新網址」。",
+      "新網址會問「要加入嗎？」，按「加入」。",
+      "以後都改用新網址；有加到主畫面的，也要把新網址重新加一次。"];
+  bar.innerHTML = `<b>網站搬家了！新網址：gsat-english-review.github.io</b><span>${what}</span>
+    ${n || nt ? `<ol class="mvsteps">${steps.map(t => `<li>${t}</li>`).join("")}</ol>` : ""}
+    <div class="row">${STANDALONE ? "" : `<button class="btn primary" type="button" id="moveGo">${n || nt ? "帶著我的資料前往新網址" : "前往新網址"}</button>`}<button class="btn${STANDALONE ? " primary" : ""}" type="button" id="moveCopy">複製搬家連結</button><span class="note" id="moveMsg"></span></div>
+    <textarea class="mvlink" id="moveLinkBox" readonly hidden aria-label="搬家連結"></textarea>`;
   bar.hidden = false;
-  document.getElementById("moveGo").onclick = () => { track("move-go", "搬家"); location.href = moveLink(); };
-  document.getElementById("moveCopy").onclick = () => { const m = document.getElementById("moveMsg"), u = moveLink(); try { navigator.clipboard.writeText(u).then(() => { m.textContent = "已複製，貼到瀏覽器網址列打開。"; }, () => { m.textContent = u; }); } catch { m.textContent = u; } };
+  const go = document.getElementById("moveGo"); if (go) go.onclick = () => { track("move-go", "搬家"); location.href = moveLink(); };
+  document.getElementById("moveCopy").onclick = () => {
+    const m = document.getElementById("moveMsg"), box = document.getElementById("moveLinkBox"), u = moveLink();
+    track("move-copy", "複製搬家連結");
+    const fallback = () => { box.value = u; box.hidden = false; box.focus(); box.select(); m.textContent = "自動複製失敗，請長按下面的連結全選複製。"; };
+    try { navigator.clipboard.writeText(u).then(() => { m.textContent = "已複製！接著打開瀏覽器，在網址列貼上。"; }, fallback); } catch { fallback(); }
+  };
 }
 let pendingMove = null;
 function showMoveImport(raw) {
@@ -1490,8 +1516,12 @@ function doMove() {
     lsSet(TKEY, st);
   }
   track("move-done", "搬家完成");
+  flags.moved = today(); lsSet(FLAG, flags);
   showPortal({ nopush: true });
-  out.insertAdjacentHTML("afterbegin", `<p class="okmsg">搬家完成：單字本新增 ${r.added} 個字${r.updated ? `、更新 ${r.updated} 個字的進度` : ""}${nt ? `，翻譯作答 ${nt} 筆` : ""}。之後請用這個新網址，也可以把它加到主畫面。</p>`);
+  const canInstall = PWA && !STANDALONE && (IS_IOS || IS_ANDROID || installEvt);
+  out.insertAdjacentHTML("afterbegin", `<section class="movedone" role="status"><b>✓ 搬家完成</b><span>單字本新增 ${r.added} 個字${r.updated ? `、更新 ${r.updated} 個字的進度` : ""}${nt ? `，翻譯作答 ${nt} 筆` : ""}，資料已經在這個新網址了。</span>
+    <ol><li>以後請用這個新網址：gsat-english-review.github.io</li>${canInstall ? `<li>把新網址加到主畫面（按下面的按鈕看步驟）。</li><li>加好之後，從新圖示打開確認單字本都在，再把舊的圖示刪掉。</li>` : ""}</ol>
+    ${canInstall ? `<div class="row"><button class="btn primary" type="button" data-act="mvinstall">加到主畫面</button></div>` : ""}</section>`);
 }
 
 let pendingImport = null;
@@ -1559,6 +1589,8 @@ function finishReview() {
 }
 function onAct(a, el) {
   if (a === "domove") { doMove(); return; }
+  if (a === "mvinstall") { installBtn.click(); return; }
+  if (a === "mvhintoff") { flags.moveHintOff = true; lsSet(FLAG, flags); el.closest(".movehint")?.remove(); return; }
   if (a === "nomove") { pendingMove = null; showPortal({ nopush: true }); return; }
   if (a === "go-vocab") { goHome(); return; }
   if (a === "go-trans" || a === "tlist") { showTransList(); return; }
