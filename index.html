@@ -361,6 +361,9 @@ button.chip:hover{border-color:var(--accent)}
 .ico svg{width:15px;height:15px;fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .lineBar{display:flex;flex-direction:column;gap:6px}
 h1 a{color:inherit;text-decoration:none}
+.movebar{display:flex;flex-direction:column;gap:8px;background:color-mix(in srgb,var(--t-phr) 14%,var(--surface));border:1px solid var(--t-phr);border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.6}
+.movebar b{font-size:15.5px}.movebar .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.movebar code{font:13px var(--f-mono);overflow-wrap:anywhere}
 .updbar{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--fg);color:var(--bg);border-radius:12px;padding:10px 12px 10px 16px;font-size:14.5px}
 .notice{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:var(--warn-bg);color:var(--warn);border-radius:10px;padding:10px 12px;font-size:14px;margin:0}
 .notice .btn{padding:5px 10px;font-size:13px}
@@ -411,6 +414,7 @@ button.part:hover{border-color:var(--accent)}
     <div class="sugg" id="sugg" role="listbox" hidden></div>
   </div>
 
+  <div class="movebar" id="moveBar" hidden role="status"></div>
   <div class="updbar" id="updBar" hidden role="status"><span>網站有新版本</span><button class="btn primary" type="button" id="updBtn">點這裡更新</button></div>
   <main id="out"></main>
   <div class="peek" id="peek" hidden role="dialog" aria-label="單字簡要解釋" aria-live="polite"></div>
@@ -1431,6 +1435,64 @@ async function showTransfer() {
     note.textContent = `共 ${n} 個字。用另一台裝置的相機掃描，或把下面的連結傳過去打開。`;
   } catch { box.hidden = true; note.textContent = `共 ${n} 個字。${n > 250 ? "字太多，QR code 放不下" : "QR code 無法顯示"}，請複製下面的連結傳到另一台裝置打開。`; }
 }
+
+/* ---------- 網站搬家：舊網址（aaronhuang1006-debug.github.io/vocab-7000）→ 新網址 ----------
+   網址換了，瀏覽器會把它當成另一個網站，localStorage 不會跟過去。
+   舊網址顯示搬家提示，把單字本（V7K2 代碼）和翻譯作答紀錄打包成 #move= 連結帶到新網址，新網址確認後合併。 */
+const NEW_HOME = "https://gsat-english-review.github.io/";
+const OLD_SITE = location.hostname === "aaronhuang1006-debug.github.io" || /[?&]oldsite=1\b/.test(location.search);
+function moveLink() {
+  const t = tstore(), tr = { done: t.done || {}, att: t.att || {}, draft: t.draft || {} };
+  const hasTr = Object.keys(tr.done).length || Object.keys(tr.att).length || Object.values(tr.draft).some(Boolean);
+  return NEW_HOME + "#move=" + makeCode() + (hasTr ? "~" + b64e(JSON.stringify(tr)) : "");
+}
+function showMoveBar() {
+  if (!OLD_SITE) return;
+  const bar = document.getElementById("moveBar"), n = Object.keys(book).filter(k => IDX.has(k)).length;
+  const t = tstore(), nt = Object.values(t.att || {}).reduce((a, x) => a + x.length, 0);
+  const what = n || nt ? `這台裝置有單字本 ${n} 個字${nt ? `、翻譯作答 ${nt} 筆` : ""}，按下面的按鈕會一起帶過去。` : "這台裝置沒有存資料，直接到新網址即可。";
+  bar.innerHTML = `<b>網站搬家了！新網址：gsat-english-review.github.io</b><span>${what}${STANDALONE ? "你現在用的是主畫面上的 App：請按「複製搬家連結」，打開 Safari 或 Chrome 貼到網址列，搬完後把新網址加到主畫面，舊的圖示就可以刪掉。" : "搬完後記得改用新網址，加到主畫面的也要重新加。"}</span>
+    <div class="row"><button class="btn primary" type="button" id="moveGo">帶著我的資料前往新網址</button><button class="btn" type="button" id="moveCopy">複製搬家連結</button><span class="note" id="moveMsg"></span></div>`;
+  bar.hidden = false;
+  document.getElementById("moveGo").onclick = () => { track("move-go", "搬家"); location.href = moveLink(); };
+  document.getElementById("moveCopy").onclick = () => { const m = document.getElementById("moveMsg"), u = moveLink(); try { navigator.clipboard.writeText(u).then(() => { m.textContent = "已複製，貼到瀏覽器網址列打開。"; }, () => { m.textContent = u; }); } catch { m.textContent = u; } };
+}
+let pendingMove = null;
+function showMoveImport(raw) {
+  nav({ v: "portal" }, location.pathname + location.search, { nopush: true });
+  setView("portal"); session = null; hideSugg(); seq++; window.scrollTo({ top: 0 });
+  const [code, trRaw] = String(raw).split("~");
+  let bookData = {}, tr = null, err = null;
+  try { bookData = decodeCode(code); } catch (e) { err = e.message; }
+  if (trRaw) { try { tr = JSON.parse(b64d(trRaw)); } catch { tr = null; } }
+  const nb = Object.keys(bookData).filter(k => IDX.has(k)).length, nt = tr ? Object.values(tr.att || {}).reduce((a, x) => a + (x || []).length, 0) : 0;
+  pendingMove = err ? null : { bookData, tr };
+  out.innerHTML = `<article class="card imp">${err ? `<h2>搬家連結無法使用</h2><p class="none">${esc(err)}</p>` :
+    `<h2>把舊網址的資料搬過來</h2><p>這個連結裡有單字本 <b>${nb}</b> 個字${nt ? `、翻譯作答 <b>${nt}</b> 筆` : ""}。加入時會和這裡原有的資料合併，不會刪掉任何東西。</p>
+    <div class="row"><button class="btn primary" type="button" data-act="domove">加入</button><button class="btn" type="button" data-act="nomove">不要加入</button></div>
+    ${IN_LINE ? `<p class="note">你現在在 LINE 裡，請先點右上角「⋯」→「用預設瀏覽器開啟」再加入，否則資料會存在 LINE 裡。</p>` : ""}`}</article>`;
+}
+function doMove() {
+  if (!pendingMove) return;
+  const { bookData, tr } = pendingMove; pendingMove = null;
+  const r = mergeBook(bookData);
+  let nt = 0;
+  if (tr) {
+    const st = tstore(); st.done = st.done || {}; st.att = st.att || {}; st.draft = st.draft || {};
+    for (const [k, v] of Object.entries(tr.done || {})) if (!st.done[k]) st.done[k] = v;
+    for (const [k, list] of Object.entries(tr.att || {})) {
+      const mine = st.att[k] || [], seen = new Set(mine.map(a => a.t));
+      for (const a of list || []) if (a && a.text && !seen.has(a.t)) { mine.push(a); nt++; }
+      st.att[k] = mine.sort((a, b) => a.t - b.t);
+    }
+    for (const [k, v] of Object.entries(tr.draft || {})) if (v && !st.draft[k]) st.draft[k] = v;
+    lsSet(TKEY, st);
+  }
+  track("move-done", "搬家完成");
+  showPortal({ nopush: true });
+  out.insertAdjacentHTML("afterbegin", `<p class="okmsg">搬家完成：單字本新增 ${r.added} 個字${r.updated ? `、更新 ${r.updated} 個字的進度` : ""}${nt ? `，翻譯作答 ${nt} 筆` : ""}。之後請用這個新網址，也可以把它加到主畫面。</p>`);
+}
+
 let pendingImport = null;
 function showImport(code) {
   nav({ v: "home" }, location.pathname + location.search, { nopush: true });
@@ -1495,6 +1557,8 @@ function finishReview() {
   updateBookBtn();
 }
 function onAct(a, el) {
+  if (a === "domove") { doMove(); return; }
+  if (a === "nomove") { pendingMove = null; showPortal({ nopush: true }); return; }
   if (a === "go-vocab") { goHome(); return; }
   if (a === "go-trans" || a === "tlist") { showTransList(); return; }
   if (a === "ty") { showTransYear(el.dataset.y); return; }
@@ -1710,11 +1774,13 @@ function fromHash() {
   if (h && IDX.has(norm(h))) { q.value = norm(h); show(norm(h), { keepHash: true }); return true; }
   return false;
 }
-if (location.hash.startsWith("#import=")) showImport(decodeURIComponent(location.hash.slice(8)));
+if (location.hash.startsWith("#move=")) showMoveImport(decodeURIComponent(location.hash.slice(6)));
+else if (location.hash.startsWith("#import=")) showImport(decodeURIComponent(location.hash.slice(8)));
 else if (history.state && history.state.v && history.state.v !== "review") renderState(history.state);
 else if (!fromHash()) showPortal({ nopush: true, restore: true });
 window.addEventListener("hashchange", () => { if (location.hash.startsWith("#import=")) showImport(decodeURIComponent(location.hash.slice(8))); else if (!(history.state && history.state.v)) fromHash(); });
 updBack();
+showMoveBar();
 /* 背景預載各級資料：使用者還在打字時就先下載，第一次查詢不必等 */
 const prefetchAll = () => { for (let l = 1; l <= 6; l++) loadLevel(l); loadLevel("P"); loadExams(); };
 q.addEventListener("focus", prefetchAll, { once: true });

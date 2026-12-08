@@ -3,6 +3,11 @@
 給台灣準備學測的高中生查單字的靜態網站，部署在 GitHub Pages：https://aaronhuang1006-debug.github.io/vocab-7000/
 作者是英文家教黃咨翰。回覆一律用台灣繁體中文。
 
+## 搬家（進行中）
+- 新網址：https://gsat-english-review.github.io/（GitHub 組織 GSAT-English-review、repo `gsat-english-review.github.io`）。舊網址 https://aaronhuang1006-debug.github.io/vocab-7000/ 在過渡期繼續運作。
+- 兩邊用同一份程式。舊網址（`OLD_SITE`）上方顯示搬家提示（`#moveBar`），按鈕把單字本（V7K2 代碼）＋翻譯作答紀錄（base64 JSON）打包成 `NEW_HOME#move=代碼~翻譯資料`；新網址開啟後確認合併（`showMoveImport`／`doMove`）。測試時在網址加 `?oldsite=1` 模擬舊網址。
+- 不可以把舊網址直接轉到新網址：舊頁面打不開，學生資料就拿不出來。
+
 ## 檔案
 - 入口頁：沒有網址 hash 時先顯示選單（`showPortal`），兩張卡片「七千單字查詢」（`goHome`）與「歷年翻譯回顧」；`body[data-mode]`＝portal／vocab／trans，翻譯模式會隱藏級別按鈕與搜尋框。頁首「首頁」與標題都回到選單。
 - `trans.json`：108–115 學測中譯英 16 題（年度 y、題號 n、中文 zh、參考譯法 ans、其他譯法 alt、句構拆解 st（`[英文片段, 角色, 說明]`，角色 S 主詞／V 動詞／O 受詞／C 補語／M 修飾語／J 連接詞，片段用空格接起來必須等於 ans，網頁用它把參考譯法上色）、逐段拆解 seg、重點單字 words、文法重點 grammar、常見錯誤 errs）。參考譯法與詳解為本站撰寫，非大考中心官方答案，頁面上有註明。之後加新年度的題目，照同樣格式加在檔案裡即可。每題另有 terms（`[中文, 英文, 說明]`，題目中看得懂中文卻想不到英文的說法），彙整成「歷年翻譯詞彙」頁，可搜尋、可遮住英文自我測驗（`flags.termHide`）。網址：`#trans`（年度列表）、`#ty115`（該年度兩題＋本年度詞彙）、`#t115-1`（單題）、`#tterms`（歷年翻譯詞彙）；學生的譯文草稿、「看過詳解」與每次作答紀錄（`att[題號] = [{t 時間, text 譯文, m 各意群自評 2/1/0}]`）存在 localStorage `vocab7000.trans.v1`。批改＝自動檢查（比對 errs 的錯誤寫法、words 重點字、句首大寫、句尾標點、長度）＋依 seg 意群自評換算 4 分；沒有 AI 批改（靜態網站無伺服器）。統計事件 `trans-115-1`（看詳解）、`trans-try-115-1`（送出作答）。
