@@ -110,6 +110,43 @@ section h3{font:500 12px var(--f-mono);letter-spacing:.12em;text-transform:upper
 .ex .en mark{background:none;color:var(--accent);font-weight:700}
 .ex .cn{color:var(--muted);font-size:14px}
 .ex .en,.exsen{cursor:pointer;-webkit-tap-highlight-color:transparent}
+/* ---------- 入口頁與歷年翻譯回顧 ---------- */
+body[data-mode=portal] #ladder,body[data-mode=portal] .ladhint,body[data-mode=portal] #combo,body[data-mode=portal] #homeBtn,body[data-mode=portal] #bookBtn,body[data-mode=portal] #syncBtn,
+body[data-mode=trans] #ladder,body[data-mode=trans] .ladhint,body[data-mode=trans] #combo,body[data-mode=trans] #bookBtn,body[data-mode=trans] #syncBtn{display:none!important}
+.portal{display:grid;gap:14px}
+@media(min-width:640px){.portal{grid-template-columns:1fr 1fr}}
+.pcard{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:8px;padding:24px 22px 20px;border-radius:16px;border:1px solid color-mix(in srgb,var(--pc) 35%,var(--line));background:color-mix(in srgb,var(--pc) 9%,var(--surface));min-height:220px;min-width:0;transition:transform .15s,box-shadow .15s}
+.pcard:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.08)}
+.pcard:focus-visible{outline:3px solid var(--pc);outline-offset:2px}
+.pcard .pk{font:700 46px/1 var(--f-head);color:var(--pc);letter-spacing:.02em}
+.pcard .pt{font:700 23px/1.3 var(--f-head);color:var(--fg)}
+.pcard .pd{color:var(--muted);font-size:15px;line-height:1.65}
+.pcard .ps{font-size:13.5px;font-weight:600;color:var(--pc)}
+.pcard .pgo{margin-top:auto;font-weight:600;color:var(--pc)}
+.pv{--pc:var(--accent)}.ptr{--pc:var(--t-phr)}
+.ty h3{margin:0 0 8px}
+.tl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.tl button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:flex-start;width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.tl button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tl .tn{font:600 12.5px var(--f-mono);color:var(--accent-fg);background:var(--accent);border-radius:6px;padding:2px 7px;flex:none;margin-top:3px}
+.tl .tz{flex:1 1 200px;min-width:0;line-height:1.65;font-size:15.5px}
+.tqy{font-size:13.5px;color:var(--muted)}
+.tqz{font-size:clamp(19px,3.8vw,23px);line-height:1.6;margin:6px 0 0;font-weight:700}
+.tdraft{width:100%;box-sizing:border-box;font:16px/1.6 var(--f-body);padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);resize:vertical}
+.tans{font:500 18px/1.65 var(--f-head);margin:0;padding:12px 14px;border-radius:10px;background:var(--soft)}
+.talt{margin:6px 0 0;padding-left:12px;border-left:3px solid var(--line)}
+.tmine{margin:0;padding:10px 14px;border:1px dashed var(--line);border-radius:10px;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}
+.tseg{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.tseg li{display:grid;gap:3px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;min-width:0}
+.tsz{font-weight:700}.tse{color:var(--accent)}.tsn{font-size:14px;color:var(--muted);line-height:1.65}
+.tg{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;line-height:1.7}
+.terr{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.terr li{padding:10px 12px;border-radius:10px;background:var(--soft);display:grid;gap:3px;min-width:0;overflow-wrap:anywhere}
+.terr s{color:var(--t-ant);text-decoration-thickness:1.5px}
+.terr .tx{color:var(--t-ant);font-weight:700;margin-right:6px}.terr .to{color:var(--t-syn);font-weight:700;margin-right:6px}
+.terr p{margin:2px 0 0;font-size:14px;color:var(--muted);line-height:1.6}
+.tnav{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+
 .tapw{background:color-mix(in srgb,var(--accent) 22%,transparent);border-radius:3px;box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 22%,transparent)}
 .taphint{font-weight:400;font-size:12.5px;color:var(--muted);margin-left:8px;font-family:var(--f-body,inherit)}
 .peek{position:fixed;z-index:45;top:calc(env(safe-area-inset-top,0px) + 8px);left:50%;transform:translateX(-50%);width:min(560px,calc(100% - 24px));background:var(--surface);color:inherit;border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 32px rgba(0,0,0,.22);padding:12px 14px 12px;display:flex;flex-direction:column;gap:8px;max-height:55vh;overflow:auto}
@@ -624,7 +661,7 @@ async function fillExams(key) {
 }
 /* ---------- level word list ---------- */
 /* ---------- 上一頁：每換一個畫面就記一筆瀏覽紀錄，手機返回手勢、Android 返回鍵和「上一頁」按鈕都能用 ---------- */
-const sig = st => [st.v, st.k, st.l, st.q, st.part].join("|");
+const sig = st => [st.v, st.k, st.l, st.q, st.part, st.yr, st.n].join("|");
 function nav(st, url, opts = {}) {
   try {
     const cur = history.state || {};
@@ -644,6 +681,9 @@ async function renderState(st) {
   else if (st.v === "book" || st.v === "review") { session = null; await showBook(null, o); }
   else if (st.v === "root") await showRoot(st.part, st.from, o);
   else if (st.v === "sync") await showSync(null, o);
+  else if (st.v === "portal") showPortal(o);
+  else if (st.v === "trans") await showTransList(o);
+  else if (st.v === "transq") await showTransItem(st.yr, st.n, o);
   else goHome(o);
   requestAnimationFrame(() => window.scrollTo({ top: st.y || 0 }));
 }
@@ -757,6 +797,91 @@ out.addEventListener("click", ev => {
   const go = ev.target.closest("[data-go]");
   if (go) { q.value = go.dataset.go; show(go.dataset.go); window.scrollTo({ top: 0, behavior: "smooth" }); return; }
   if (ev.target.closest(".ex .en, .exsen") && !ev.target.closest("button, a")) { const sel = getSelection(); if (!sel || sel.isCollapsed) tapWord(ev); }
+});
+
+
+/* ---------- 入口頁：七千單字查詢／歷年翻譯回顧 ---------- */
+const MODE_TITLE = { portal: "學測英文複習", vocab: "學測七千單字查詢", trans: "歷年翻譯回顧" };
+function setMode(m) { document.body.dataset.mode = m; const h = document.getElementById("homeLink"); if (h && h.textContent !== MODE_TITLE[m]) h.textContent = MODE_TITLE[m]; }
+function showPortal(opts = {}) {
+  nav({ v: "portal" }, location.pathname + location.search, opts.nopush ? opts : {});
+  session = null; backTo = null; zhBack = null; setView("portal"); markLevel(""); q.value = ""; hideSugg(); seq++;
+  const n = Object.keys(book).filter(k => IDX.has(k)).length, due = dueKeys().length;
+  out.innerHTML = `<div class="portal">
+    <button class="pcard pv" type="button" data-act="go-vocab"><span class="pk">7000</span><span class="pt">七千單字查詢</span><span class="pd">Level 1–6 單字與 591 個學測常考片語：詞義、例句、相關字、歷屆試題出處，還有單字本與字卡複習。</span>${n ? `<span class="ps">單字本 ${n} 個字${due ? `・今天要複習 ${due} 個` : ""}</span>` : ""}<span class="pgo">進入 →</span></button>
+    <button class="pcard ptr" type="button" data-act="go-trans"><span class="pk">譯</span><span class="pt">歷年翻譯回顧</span><span class="pd">108–115 學測中譯英 16 題：先自己試著翻，再看參考譯法、逐段拆解、文法重點和常見錯誤。</span><span class="pgo">進入 →</span></button>
+  </div>`;
+  if (!opts.restore) window.scrollTo({ top: 0 });
+  updateFloat();
+}
+
+/* ---------- 歷年翻譯回顧：trans.json（題目、參考譯法、逐段拆解、單字、文法、常見錯誤） ---------- */
+let TRANS = null;
+const loadTrans = () => TRANS ? Promise.resolve(TRANS) : fetch("trans.json").then(r => r.json()).then(d => (TRANS = d));
+const TKEY = "vocab7000.trans.v1";
+const tstore = () => lsGet(TKEY, { done: {}, draft: {} }) || { done: {}, draft: {} };
+const TNOTE = `<p class="note">參考譯法與詳解由本站撰寫，不是大考中心公布的標準答案；意思正確、文法無誤的其他譯法一樣能得分。</p>`;
+async function showTransList(opts = {}) {
+  nav({ v: "trans" }, "#trans", opts);
+  session = null; backTo = null; zhBack = null; setView("trans"); markLevel(""); hideSugg(); const my = ++seq;
+  if (!opts.restore) window.scrollTo({ top: 0 });
+  out.innerHTML = `<article class="card"><p class="none">載入中⋯</p></article>`;
+  let d; try { d = await loadTrans(); } catch { out.innerHTML = `<article class="card"><p class="none">題目載入失敗，請檢查網路後重新整理。</p></article>`; return; }
+  if (my !== seq) return;
+  const st = tstore(), years = [...new Set(d.map(x => x.y))].sort((a, b) => b - a);
+  out.innerHTML = `<article class="card"><div class="lvhead"><h2>歷年翻譯回顧</h2></div>
+    <p class="note">108–115 學年度學測「中譯英」共 ${d.length} 題，每題 4 分，要求譯文「正確、通順、達意」。建議先自己寫出譯文，再打開參考譯法和詳解對照。</p>
+    ${years.map(y => `<section class="ty"><h3>${y} 學年度</h3><ol class="tl">${d.filter(x => x.y === y).map(x => `<li><button type="button" data-act="tq" data-y="${x.y}" data-n="${x.n}"><span class="tn">${x.n}</span><span class="tz">${esc(x.zh)}</span>${st.done[x.y + "-" + x.n] ? '<span class="pill done">看過詳解</span>' : ""}</button></li>`).join("")}</ol></section>`).join("")}
+    ${TNOTE}</article>`;
+  updateFloat();
+}
+function transWord(w, z) {
+  const k = IDX.has(norm(w)) ? norm(w) : resolveWord(w);
+  const inner = `<span class="cw">${esc(w)}${k ? levelsOf(k).map(l => lvBadge(l)).join("") : ""}</span><span class="ct">${esc(z)}</span>`;
+  return k ? `<button class="chip" type="button" data-go="${esc(k)}">${inner}</button>` : `<span class="chip">${inner}</span>`;
+}
+async function showTransItem(y, n, opts = {}) {
+  y = +y; n = +n;
+  nav({ v: "transq", yr: y, n }, `#t${y}-${n}`, opts);
+  session = null; backTo = null; zhBack = null; setView("trans"); markLevel(""); hideSugg(); const my = ++seq;
+  if (!opts.restore) window.scrollTo({ top: 0 });
+  let d; try { d = await loadTrans(); } catch { out.innerHTML = `<article class="card"><p class="none">題目載入失敗，請檢查網路後重新整理。</p></article>`; return; }
+  if (my !== seq) return;
+  const ord = d.slice().sort((a, b) => b.y - a.y || a.n - b.n);   // 和列表同順序：新年度在前
+  const i = ord.findIndex(x => x.y === y && x.n === n);
+  if (i < 0) return showTransList({ nopush: true });
+  const x = ord[i], key = `${y}-${n}`, prev = ord[i - 1], next = ord[i + 1], st = tstore();
+  const nb = (t, label) => t ? `<button class="btn" type="button" data-act="tq" data-y="${t.y}" data-n="${t.n}">${label}</button>` : `<span></span>`;
+  out.innerHTML = `<article class="card tq" data-key="${key}">
+    <div><span class="tqy">${y} 學年度學測・中譯英第 ${n} 題（4 分）</span><h2 class="tqz">${esc(x.zh)}</h2></div>
+    <section><h3>先自己試試看</h3><textarea id="tDraft" class="tdraft" rows="3" placeholder="在這裡寫下你的英文譯文（只存在這台裝置）" aria-label="你的英文譯文">${esc(st.draft[key] || "")}</textarea>
+      <div class="row" id="tRevRow"><button class="btn primary" type="button" data-act="treveal">看參考譯法與詳解</button></div></section>
+    <div id="tAns" hidden style="display:contents">
+      <section id="tMine" hidden><h3>你的譯文</h3><p class="tmine"></p></section>
+      <section><h3>參考譯法<span class="taphint">點字可查意思</span></h3><p class="tans exsen">${esc(x.ans)}</p>${x.alt && x.alt.length ? `<p class="note" style="margin:10px 0 0">其他可行的譯法：</p>${x.alt.map(a => `<p class="talt exsen">${esc(a)}</p>`).join("")}` : ""}</section>
+      <section><h3>逐段拆解</h3><ol class="tseg">${x.seg.map(g => `<li><div class="tsz">${esc(g[0])}</div><div class="tse exsen">${esc(g[1])}</div><div class="tsn">${esc(g[2])}</div></li>`).join("")}</ol></section>
+      <section><h3>重點單字</h3><div class="rel">${x.words.map(([w, z]) => transWord(w, z)).join("")}</div></section>
+      <section><h3>文法重點</h3><ul class="tg">${x.grammar.map(g => `<li>${esc(g)}</li>`).join("")}</ul></section>
+      <section><h3>常見錯誤</h3><ul class="terr">${x.errs.map(([a, b, c]) => `<li><div><span class="tx">✗</span><s>${esc(a)}</s></div><div><span class="to">✓</span>${esc(b)}</div><p>${esc(c)}</p></li>`).join("")}</ul></section>
+    </div>
+    <nav class="tnav">${nb(prev, "← 上一題")}<button class="btn" type="button" data-act="tlist">全部題目</button>${nb(next, "下一題 →")}</nav>
+    ${TNOTE}</article>`;
+  const ans = document.getElementById("tAns"); ans.hidden = true; ans.style.display = "none";
+  if (opts.reveal || (opts.restore && st.done[key])) revealTrans();   // 按上一頁回來時保持已展開
+  updateFloat();
+}
+function revealTrans() {
+  const card = out.querySelector(".tq"); if (!card) return;
+  const key = card.dataset.key, ans = document.getElementById("tAns"), mine = (document.getElementById("tDraft").value || "").trim();
+  ans.hidden = false; ans.style.display = "contents";
+  const row = document.getElementById("tRevRow"); if (row) row.remove();
+  if (mine) { const m = document.getElementById("tMine"); m.hidden = false; m.querySelector(".tmine").textContent = mine; }
+  const st = tstore(); if (!st.done[key]) { st.done[key] = today(); lsSet(TKEY, st); track("trans-" + key, "翻譯詳解 " + key); }
+}
+out.addEventListener("input", ev => {
+  if (ev.target.id !== "tDraft") return;
+  const card = out.querySelector(".tq"); if (!card) return;
+  const st = tstore(); st.draft[card.dataset.key] = ev.target.value; lsSet(TKEY, st);
 });
 
 /* ---------- 相關字心智圖：中間是查詢的字，每個相關字一條分支（顏色＝類型） ---------- */
@@ -1008,7 +1133,7 @@ let view = "lookup";
 const bookBtn = document.getElementById("bookBtn");
 bookBtn.addEventListener("click", () => view === "book" ? (showDemoOrLast()) : showBook());
 document.getElementById("syncBtn").addEventListener("click", () => showSync());
-function setView(v) { if (typeof closePeek === "function") closePeek(); view = v; bookBtn.classList.toggle("on", v === "book" || v === "review"); document.getElementById("syncBtn")?.classList.toggle("on", v === "sync"); if (typeof updateFloat === "function") updateFloat(); }
+function setView(v) { if (typeof closePeek === "function") closePeek(); view = v; setMode(v === "portal" ? "portal" : v === "trans" ? "trans" : "vocab"); bookBtn.classList.toggle("on", v === "book" || v === "review"); document.getElementById("syncBtn")?.classList.toggle("on", v === "sync"); if (typeof updateFloat === "function") updateFloat(); }
 let lastKey = null;
 function showDemoOrLast() { setView("lookup"); if (lastKey) show(lastKey); else showDemo(); }
 
@@ -1193,6 +1318,10 @@ function finishReview() {
   updateBookBtn();
 }
 function onAct(a, el) {
+  if (a === "go-vocab") { goHome(); return; }
+  if (a === "go-trans" || a === "tlist") { showTransList(); return; }
+  if (a === "tq") { showTransItem(el.dataset.y, el.dataset.n); return; }
+  if (a === "treveal") { revealTrans(); return; }
   if (a === "root") { showRoot(el.dataset.p, el.dataset.from); return; }
   if (a === "rootback" && goBack()) return;
   if (a === "rootback") { const k = el.dataset.k; q.value = k; show(k); window.scrollTo({ top: 0 }); return; }
@@ -1353,9 +1482,9 @@ function goHome(opts = {}) {
   session = null; backTo = null; zhBack = null; lastKey = null; setView("lookup"); markLevel(""); q.value = ""; hideSugg(); seq++;
   showDemo(); if (!opts.restore) window.scrollTo({ top: 0 }); updateFloat();
 }
-document.getElementById("homeBtn").addEventListener("click", () => goHome());
-document.getElementById("homeLink").addEventListener("click", e => { e.preventDefault(); goHome(); });
-document.getElementById("backBtn").addEventListener("click", () => { if (!goBack()) goHome(); });
+document.getElementById("homeBtn").addEventListener("click", () => showPortal());
+document.getElementById("homeLink").addEventListener("click", e => { e.preventDefault(); showPortal(); });
+document.getElementById("backBtn").addEventListener("click", () => { if (!goBack()) showPortal(); });
 const floatNav = document.getElementById("floatNav"), posPill = document.getElementById("posPill");
 document.getElementById("toTop").addEventListener("click", () => window.scrollTo({ top: 0, behavior: window.scrollY > 2500 || matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }));
 let floatTick = false;
@@ -1389,12 +1518,14 @@ function fromHash() {
   const lm = h.match(/^L([1-6P])$/);
   if (lm) { showLevel(lm[1] === "P" ? "P" : +lm[1], { nopush: true }); return true; }
   if (h.startsWith("zh=") && isZh(h.slice(3))) { showZh(h.slice(3), { nopush: true }); return true; }
+  if (h === "trans") { showTransList({ nopush: true }); return true; }
+  const tm = h.match(/^t(1\d\d)-([12])$/); if (tm) { showTransItem(tm[1], tm[2], { nopush: true }); return true; }
   if (h && IDX.has(norm(h))) { q.value = norm(h); show(norm(h), { keepHash: true }); return true; }
   return false;
 }
 if (location.hash.startsWith("#import=")) showImport(decodeURIComponent(location.hash.slice(8)));
 else if (history.state && history.state.v && history.state.v !== "review") renderState(history.state);
-else if (!fromHash()) goHome({ nopush: true, restore: true });
+else if (!fromHash()) showPortal({ nopush: true, restore: true });
 window.addEventListener("hashchange", () => { if (location.hash.startsWith("#import=")) showImport(decodeURIComponent(location.hash.slice(8))); else if (!(history.state && history.state.v)) fromHash(); });
 updBack();
 /* 背景預載各級資料：使用者還在打字時就先下載，第一次查詢不必等 */
