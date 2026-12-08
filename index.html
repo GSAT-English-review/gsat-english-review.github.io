@@ -111,7 +111,7 @@ section h3{font:500 12px var(--f-mono);letter-spacing:.12em;text-transform:upper
 .ex .cn{color:var(--muted);font-size:14px}
 .ex .en,.exsen{cursor:pointer;-webkit-tap-highlight-color:transparent}
 /* ---------- 入口頁與歷年翻譯回顧 ---------- */
-body[data-mode=portal] #ladder,body[data-mode=portal] .ladhint,body[data-mode=portal] #combo,body[data-mode=portal] #homeBtn,body[data-mode=portal] #bookBtn,body[data-mode=portal] #syncBtn,
+body[data-mode=portal] #backBtn,body[data-mode=portal] #ladder,body[data-mode=portal] .ladhint,body[data-mode=portal] #combo,body[data-mode=portal] #homeBtn,body[data-mode=portal] #bookBtn,body[data-mode=portal] #syncBtn,
 body[data-mode=trans] #ladder,body[data-mode=trans] .ladhint,body[data-mode=trans] #combo,body[data-mode=trans] #bookBtn,body[data-mode=trans] #syncBtn{display:none!important}
 .portal{display:grid;gap:14px}
 @media(min-width:640px){.portal{grid-template-columns:1fr 1fr}}
@@ -124,6 +124,7 @@ body[data-mode=trans] #ladder,body[data-mode=trans] .ladhint,body[data-mode=tran
 .pcard .ps{font-size:13.5px;font-weight:600;color:var(--pc)}
 .pcard .pgo{margin-top:auto;font-weight:600;color:var(--pc)}
 .pv{--pc:var(--accent)}.ptr{--pc:var(--t-phr)}
+.ptr .pk{font-size:clamp(32px,9vw,46px);overflow-wrap:anywhere}
 .ty h3{margin:0 0 8px}
 .tl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
 .tl button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:flex-start;width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
@@ -809,7 +810,7 @@ function showPortal(opts = {}) {
   const n = Object.keys(book).filter(k => IDX.has(k)).length, due = dueKeys().length;
   out.innerHTML = `<div class="portal">
     <button class="pcard pv" type="button" data-act="go-vocab"><span class="pk">7000</span><span class="pt">七千單字查詢</span><span class="pd">Level 1–6 單字與 591 個學測常考片語：詞義、例句、相關字、歷屆試題出處，還有單字本與字卡複習。</span>${n ? `<span class="ps">單字本 ${n} 個字${due ? `・今天要複習 ${due} 個` : ""}</span>` : ""}<span class="pgo">進入 →</span></button>
-    <button class="pcard ptr" type="button" data-act="go-trans"><span class="pk">譯</span><span class="pt">歷年翻譯回顧</span><span class="pd">108–115 學測中譯英 16 題：先自己試著翻，再看參考譯法、逐段拆解、文法重點和常見錯誤。</span><span class="pgo">進入 →</span></button>
+    <button class="pcard ptr" type="button" data-act="go-trans"><span class="pk">Translation</span><span class="pt">歷年翻譯回顧</span><span class="pd">108–115 學測中譯英 16 題：先自己試著翻，再看參考譯法、逐段拆解、文法重點和常見錯誤。</span><span class="pgo">進入 →</span></button>
   </div>`;
   if (!opts.restore) window.scrollTo({ top: 0 });
   updateFloat();
