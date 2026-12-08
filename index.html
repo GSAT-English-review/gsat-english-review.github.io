@@ -1448,6 +1448,7 @@ function moveLink() {
 }
 function showMoveBar() {
   if (!OLD_SITE) return;
+  track("old-site-open", "舊網址開啟");   // 統計還有多少人用舊網址
   const bar = document.getElementById("moveBar"), n = Object.keys(book).filter(k => IDX.has(k)).length;
   const t = tstore(), nt = Object.values(t.att || {}).reduce((a, x) => a + x.length, 0);
   const what = n || nt ? `這台裝置有單字本 ${n} 個字${nt ? `、翻譯作答 ${nt} 筆` : ""}，按下面的按鈕會一起帶過去。` : "這台裝置沒有存資料，直接到新網址即可。";

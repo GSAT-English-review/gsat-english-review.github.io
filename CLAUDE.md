@@ -5,7 +5,8 @@
 
 ## 搬家（進行中）
 - 新網址：https://gsat-english-review.github.io/（GitHub 組織 GSAT-English-review、repo `gsat-english-review.github.io`）。舊網址 https://aaronhuang1006-debug.github.io/vocab-7000/ 在過渡期繼續運作。
-- 兩邊用同一份程式。舊網址（`OLD_SITE`）上方顯示搬家提示（`#moveBar`），按鈕把單字本（V7K2 代碼）＋翻譯作答紀錄（base64 JSON）打包成 `NEW_HOME#move=代碼~翻譯資料`；新網址開啟後確認合併（`showMoveImport`／`doMove`）。測試時在網址加 `?oldsite=1` 模擬舊網址。
+- 兩邊用同一份程式。舊網址（`OLD_SITE`）上方顯示搬家提示（`#moveBar`），按鈕把單字本（V7K2 代碼）＋翻譯作答紀錄（base64 JSON）打包成 `NEW_HOME#move=代碼~翻譯資料`；新網址開啟後確認合併（`showMoveImport`／`doMove`）。測試時在網址加 `?oldsite=1` 模擬舊網址。統計事件：`old-site-open`（有人打開舊網址）、`move-go`（按了搬家）、`move-done`（新網址完成合併），用來判斷什麼時候可以停用舊網址。
+- 兩個 repo 都要推：舊 repo `aaronhuang1006-debug/vocab-7000` 與新 repo `GSAT-English-review/gsat-english-review.github.io` 內容保持一致（本機 vocab-7000 的 remote `neworg` 指向新 repo）。
 - 不可以把舊網址直接轉到新網址：舊頁面打不開，學生資料就拿不出來。
 
 ## 檔案
