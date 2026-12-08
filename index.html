@@ -178,6 +178,28 @@ body[data-mode=trans] #ladder,body[data-mode=trans] .ladhint,body[data-mode=tran
 .ghist li{border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:6px;min-width:0}
 .ghist p{margin:0;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}
 .gh-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.gh-sc{margin-left:auto;font-weight:700;color:var(--accent)}
+.tyears{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.tycard{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:2px;padding:14px 14px 12px;border:1px solid color-mix(in srgb,var(--t-phr) 35%,var(--line));border-radius:12px;background:color-mix(in srgb,var(--t-phr) 8%,var(--surface));min-width:0}
+.tycard:focus-visible{outline:2px solid var(--t-phr);outline-offset:2px}
+.tycard .tyy{font:700 30px/1.1 var(--f-head);color:var(--t-phr)}.tycard .tyl{font-size:13px;color:var(--muted)}
+.tycard .tyz{font-size:13.5px;color:var(--fg);margin-top:6px;line-height:1.5}.tycard .typ{font-size:12.5px;color:var(--muted);margin-top:4px}
+.tterm-entry{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:4px;padding:16px;border-radius:12px;border:1px dashed var(--accent);background:color-mix(in srgb,var(--accent) 6%,var(--surface))}
+.tterm-entry b{font:700 18px var(--f-head)}.tterm-entry span{color:var(--muted);font-size:14.5px;line-height:1.6}.tterm-entry .pgo{color:var(--accent);font-weight:600}
+.linkbtn{all:unset;cursor:pointer;color:var(--accent);font-weight:600}
+.tq-in{flex:1 1 200px;min-width:0;font:16px var(--f-body);padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
+.terms{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.terms li{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) auto;gap:2px 12px;align-items:baseline;padding:9px 0;border-top:1px solid var(--line)}
+.terms li:first-child{border-top:0}.terms li[hidden]{display:none}
+.terms .tz1{font-weight:700}
+.terms .te{all:unset;cursor:default;font-family:var(--f-head);font-size:16px;color:var(--accent);overflow-wrap:anywhere}
+.terms .te-mask{display:none}
+.terms.hide li:not(.open) .te{cursor:pointer}
+.terms.hide li:not(.open) .te-en{display:none}
+.terms.hide li:not(.open) .te-mask{display:inline-block;font:13.5px var(--f-body);color:var(--muted);border:1px dashed var(--line);border-radius:6px;padding:2px 8px}
+.terms .tnote{grid-column:2;font-size:13px;color:var(--muted)}
+.terms .tsrc{all:unset;cursor:pointer;grid-column:3;grid-row:1;font:12.5px var(--f-mono);color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+.terms.hide li:not(.open) .tnote{display:none}
+@media(max-width:520px){.terms li{grid-template-columns:minmax(0,1fr) auto}.terms .tz1{grid-column:1}.terms .te,.terms .tnote{grid-column:1/-1}.terms .tsrc{grid-column:2;grid-row:1}}
 .tnav{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
 
 .tapw{background:color-mix(in srgb,var(--accent) 22%,transparent);border-radius:3px;box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 22%,transparent)}
@@ -716,6 +738,8 @@ async function renderState(st) {
   else if (st.v === "sync") await showSync(null, o);
   else if (st.v === "portal") showPortal(o);
   else if (st.v === "trans") await showTransList(o);
+  else if (st.v === "tyear") await showTransYear(st.yr, o);
+  else if (st.v === "tterms") await showTransTerms(o);
   else if (st.v === "transq") await showTransItem(st.yr, st.n, o);
   else goHome(o);
   requestAnimationFrame(() => window.scrollTo({ top: st.y || 0 }));
@@ -855,18 +879,61 @@ const TKEY = "vocab7000.trans.v1";
 const tstore = () => lsGet(TKEY, { done: {}, draft: {} }) || { done: {}, draft: {} };
 const ROLE = { S: "主詞", V: "動詞", O: "受詞", C: "補語", M: "修飾語", J: "連接詞" };
 const TNOTE = `<p class="note">參考譯法與詳解由本站撰寫，不是大考中心公布的標準答案；意思正確、文法無誤的其他譯法一樣能得分。</p>`;
-async function showTransList(opts = {}) {
-  nav({ v: "trans" }, "#trans", opts);
+async function transData() {
+  try { return await loadTrans(); } catch { out.innerHTML = `<article class="card"><p class="none">題目載入失敗，請檢查網路後重新整理。</p></article>`; return null; }
+}
+function transStart(st, url, opts) {
+  nav(st, url, opts);
   session = null; backTo = null; zhBack = null; setView("trans"); markLevel(""); hideSugg(); const my = ++seq;
   if (!opts.restore) window.scrollTo({ top: 0 });
-  out.innerHTML = `<article class="card"><p class="none">載入中⋯</p></article>`;
-  let d; try { d = await loadTrans(); } catch { out.innerHTML = `<article class="card"><p class="none">題目載入失敗，請檢查網路後重新整理。</p></article>`; return; }
-  if (my !== seq) return;
-  const st = tstore(), years = [...new Set(d.map(x => x.y))].sort((a, b) => b - a);
+  return my;
+}
+/* 翻譯首頁：先選年度，另有歷年翻譯詞彙 */
+async function showTransList(opts = {}) {
+  const my = transStart({ v: "trans" }, "#trans", opts);
+  const d = await transData(); if (!d || my !== seq) return;
+  const st = tstore(), years = [...new Set(d.map(x => x.y))].sort((a, b) => b - a), nTerms = d.reduce((a, x) => a + (x.terms || []).length, 0);
   out.innerHTML = `<article class="card"><div class="lvhead"><h2>歷年翻譯回顧</h2></div>
-    <p class="note">108–115 學年度學測「中譯英」共 ${d.length} 題，每題 4 分，要求譯文「正確、通順、達意」。建議先自己寫出譯文，再打開參考譯法和詳解對照。</p>
-    ${years.map(y => `<section class="ty"><h3>${y} 學年度</h3><ol class="tl">${d.filter(x => x.y === y).map(x => `<li><button type="button" data-act="tq" data-y="${x.y}" data-n="${x.n}"><span class="tn">${x.n}</span><span class="tz">${esc(x.zh)}</span>${st.done[x.y + "-" + x.n] ? '<span class="pill done">看過詳解</span>' : ""}</button></li>`).join("")}</ol></section>`).join("")}
+    <p class="note">108–115 學年度學測「中譯英」，每年 2 題、每題 4 分，要求譯文「正確、通順、達意」。選一個年度開始。</p>
+    <div class="tyears">${years.map(y => { const qs = d.filter(x => x.y === y), seen = qs.filter(x => st.done[x.y + "-" + x.n]).length, tries = qs.reduce((a, x) => a + ((st.att && st.att[x.y + "-" + x.n]) || []).length, 0);
+      return `<button class="tycard" type="button" data-act="ty" data-y="${y}"><span class="tyy">${y}</span><span class="tyl">學年度</span><span class="tyz">${esc(qs[0].zh.slice(0, 18))}⋯</span><span class="typ">${seen ? `看過 ${seen}／${qs.length} 題` : `${qs.length} 題`}${tries ? `・作答 ${tries} 次` : ""}</span></button>`; }).join("")}</div>
+    <button class="tterm-entry" type="button" data-act="tterms"><b>歷年翻譯詞彙</b><span>考題裡看得懂中文、卻一時想不到英文的說法，共 ${nTerms} 個，可以遮住英文自我測驗。</span><span class="pgo">打開 →</span></button>
     ${TNOTE}</article>`;
+  updateFloat();
+}
+async function showTransYear(y, opts = {}) {
+  y = +y;
+  const my = transStart({ v: "tyear", yr: y }, "#ty" + y, opts);
+  const d = await transData(); if (!d || my !== seq) return;
+  const qs = d.filter(x => x.y === y); if (!qs.length) return showTransList({ nopush: true });
+  const st = tstore();
+  out.innerHTML = `<article class="card"><div class="lvhead"><h2>${y} 學年度・中譯英</h2></div>
+    <ol class="tl">${qs.map(x => { const k = x.y + "-" + x.n, tries = ((st.att && st.att[k]) || []).length; return `<li><button type="button" data-act="tq" data-y="${x.y}" data-n="${x.n}"><span class="tn">${x.n}</span><span class="tz">${esc(x.zh)}</span>${st.done[k] ? '<span class="pill done">看過詳解</span>' : ""}${tries ? `<span class="pill learn">作答 ${tries} 次</span>` : ""}</button></li>`; }).join("")}</ol>
+    <section><h3>本年度詞彙</h3>${termTable(qs, false)}<p class="note" style="margin:8px 0 0"><button class="linkbtn" type="button" data-act="tterms">看全部年度的詞彙 →</button></p></section>
+    <nav class="tnav"><button class="btn" type="button" data-act="tlist">← 全部年度</button></nav>
+    ${TNOTE}</article>`;
+  updateFloat();
+}
+/* 歷年翻譯詞彙：中文→英文，可遮住英文自我測驗、可搜尋 */
+function termTable(qs, hide) {
+  return `<ul class="terms${hide ? " hide" : ""}">${qs.flatMap(x => (x.terms || []).map(t => `<li><span class="tz1">${esc(t[0])}</span><button class="te" type="button" data-act="tshow"><span class="te-en">${esc(t[1])}</span><span class="te-mask">點一下看英文</span></button>${t[2] ? `<span class="tnote">${esc(t[2])}</span>` : ""}<button class="tsrc" type="button" data-act="tq" data-y="${x.y}" data-n="${x.n}">${x.y}-${x.n}</button></li>`)).join("")}</ul>`;
+}
+async function showTransTerms(opts = {}) {
+  const my = transStart({ v: "tterms" }, "#tterms", opts);
+  const d = await transData(); if (!d || my !== seq) return;
+  const years = [...new Set(d.map(x => x.y))].sort((a, b) => b - a), hide = !!flags.termHide;
+  out.innerHTML = `<article class="card tterms"><div class="lvhead"><h2>歷年翻譯詞彙</h2></div>
+    <p class="note">108–115 學測中譯英題目裡的關鍵說法：看得懂中文，寫的時候卻常常想不到英文。先遮住英文，看中文自己說說看，再點開對答案。右邊的編號可以跳回那一題。</p>
+    <div class="row"><input id="termQ" class="tq-in" type="search" placeholder="搜尋中文或英文，例如 壓力、road" aria-label="搜尋詞彙"><button class="btn" type="button" data-act="thide" aria-pressed="${hide}">${hide ? "顯示英文" : "遮住英文"}</button></div>
+    ${years.map(y => `<section class="tyg" data-y="${y}"><h3>${y} 學年度</h3>${termTable(d.filter(x => x.y === y), hide)}</section>`).join("")}
+    <p class="none" id="termNone" hidden>找不到符合的詞彙。</p>
+    <nav class="tnav"><button class="btn" type="button" data-act="tlist">← 全部年度</button></nav></article>`;
+  document.getElementById("termQ").addEventListener("input", ev => {
+    const v = ev.target.value.trim().toLowerCase(); let any = false;
+    out.querySelectorAll(".tyg").forEach(sec => { let n = 0; sec.querySelectorAll(".terms li").forEach(li => { const ok = !v || li.textContent.toLowerCase().includes(v); li.hidden = !ok; if (ok) n++; }); sec.hidden = !n; if (n) any = true; });
+    document.getElementById("termNone").hidden = any;
+  });
+  track("trans-terms", "翻譯詞彙");
   updateFloat();
 }
 function transWord(w, z) {
@@ -900,7 +967,7 @@ async function showTransItem(y, n, opts = {}) {
       <section><h3>文法重點</h3><ul class="tg">${x.grammar.map(g => `<li>${esc(g)}</li>`).join("")}</ul></section>
       <section><h3>常見錯誤</h3><ul class="terr">${x.errs.map(([a, b, c]) => `<li><div><span class="tx">✗</span><s>${esc(a)}</s></div><div><span class="to">✓</span>${esc(b)}</div><p>${esc(c)}</p></li>`).join("")}</ul></section>
     </div>
-    <nav class="tnav">${nb(prev, "← 上一題")}<button class="btn" type="button" data-act="tlist">全部題目</button>${nb(next, "下一題 →")}</nav>
+    <nav class="tnav">${nb(prev, "← 上一題")}<button class="btn" type="button" data-act="ty" data-y="${y}">${y} 年度</button>${nb(next, "下一題 →")}</nav>
     ${TNOTE}</article>`;
   curTrans = x;
   const ans = document.getElementById("tAns"); ans.style.display = "none";
@@ -1430,6 +1497,10 @@ function finishReview() {
 function onAct(a, el) {
   if (a === "go-vocab") { goHome(); return; }
   if (a === "go-trans" || a === "tlist") { showTransList(); return; }
+  if (a === "ty") { showTransYear(el.dataset.y); return; }
+  if (a === "tterms") { showTransTerms(); return; }
+  if (a === "tshow") { el.closest("li").classList.toggle("open"); return; }
+  if (a === "thide") { flags.termHide = !flags.termHide; lsSet(FLAG, flags); out.querySelectorAll(".terms").forEach(u => { u.classList.toggle("hide", flags.termHide); u.querySelectorAll("li.open").forEach(li => li.classList.remove("open")); }); el.setAttribute("aria-pressed", String(flags.termHide)); el.textContent = flags.termHide ? "顯示英文" : "遮住英文"; return; }
   if (a === "tq") { showTransItem(el.dataset.y, el.dataset.n); return; }
   if (a === "treveal") { revealTrans(); return; }
   if (a === "tsubmit") { submitTrans(); return; }
@@ -1633,6 +1704,8 @@ function fromHash() {
   if (lm) { showLevel(lm[1] === "P" ? "P" : +lm[1], { nopush: true }); return true; }
   if (h.startsWith("zh=") && isZh(h.slice(3))) { showZh(h.slice(3), { nopush: true }); return true; }
   if (h === "trans") { showTransList({ nopush: true }); return true; }
+  if (h === "tterms") { showTransTerms({ nopush: true }); return true; }
+  const ym = h.match(/^ty(1\d\d)$/); if (ym) { showTransYear(ym[1], { nopush: true }); return true; }
   const tm = h.match(/^t(1\d\d)-([12])$/); if (tm) { showTransItem(tm[1], tm[2], { nopush: true }); return true; }
   if (h && IDX.has(norm(h))) { q.value = norm(h); show(norm(h), { keepHash: true }); return true; }
   return false;
