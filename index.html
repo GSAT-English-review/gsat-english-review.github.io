@@ -156,6 +156,28 @@ body[data-mode=trans] #ladder,body[data-mode=trans] .ladhint,body[data-mode=tran
 .tst .rt{font-weight:700;font-size:13.5px;color:var(--rc);white-space:nowrap}
 .tst .re{font-family:var(--f-head);font-size:16px;overflow-wrap:anywhere}
 .tst .rn{font-size:13.5px;color:var(--muted);line-height:1.55}
+#tGrade,#tHist{display:flex;flex-direction:column;gap:12px}#tGrade[hidden],#tHist[hidden]{display:none}
+.gh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 12px}.gh h3{margin:0}
+.gsc{font-size:14px;color:var(--muted)}.gsc b{font:700 22px var(--f-head);color:var(--accent)}
+.gbox{border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.gbox h4{margin:0 0 4px;font-size:15px}
+.gok{margin:0;color:var(--t-syn);font-weight:600;font-size:14.5px}
+.gmech{margin:4px 0 0;padding-left:20px;color:var(--warn);font-size:14.5px;line-height:1.6}
+.gkeys{display:flex;flex-wrap:wrap;gap:6px}.gkeys span{font-size:13.5px;padding:3px 9px;border-radius:999px;border:1px solid var(--line)}
+.gkeys .hit{border-color:var(--t-syn);color:var(--t-syn);font-weight:600}.gkeys .miss{color:var(--muted)}
+.gself{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.gself li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.gself li:last-child{border-bottom:0;padding-bottom:0}
+.gs-t{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1 1 200px}.gs-t span{color:var(--accent);font-size:14.5px}
+.gs-b{display:flex;gap:4px;flex:none}
+.gs-b button{min-height:38px;padding:4px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);font:14px var(--f-body);cursor:pointer}
+.gs-b button[aria-pressed="true"][data-v="2"]{background:var(--t-syn);border-color:var(--t-syn);color:#fff}
+.gs-b button[aria-pressed="true"][data-v="1"]{background:var(--t-phr);border-color:var(--t-phr);color:#fff}
+.gs-b button[aria-pressed="true"][data-v="0"]{background:var(--t-ant);border-color:var(--t-ant);color:#fff}
+.ghist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.ghist li{border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.ghist p{margin:0;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}
+.gh-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.gh-sc{margin-left:auto;font-weight:700;color:var(--accent)}
 .tnav{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
 
 .tapw{background:color-mix(in srgb,var(--accent) 22%,transparent);border-radius:3px;box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 22%,transparent)}
@@ -866,10 +888,11 @@ async function showTransItem(y, n, opts = {}) {
   const nb = (t, label) => t ? `<button class="btn" type="button" data-act="tq" data-y="${t.y}" data-n="${t.n}">${label}</button>` : `<span></span>`;
   out.innerHTML = `<article class="card tq" data-key="${key}">
     <div><span class="tqy">${y} 學年度學測・中譯英第 ${n} 題（4 分）</span><h2 class="tqz">${esc(x.zh)}</h2></div>
-    <section><h3>先自己試試看</h3><textarea id="tDraft" class="tdraft" rows="3" placeholder="在這裡寫下你的英文譯文（只存在這台裝置）" aria-label="你的英文譯文">${esc(st.draft[key] || "")}</textarea>
-      <div class="row" id="tRevRow"><button class="btn primary" type="button" data-act="treveal">看參考譯法與詳解</button></div></section>
-    <div id="tAns" hidden style="display:contents">
-      <section id="tMine" hidden><h3>你的譯文</h3><p class="tmine"></p></section>
+    <section><h3>自己試試看</h3><textarea id="tDraft" class="tdraft" rows="3" placeholder="在這裡寫下你的英文譯文，送出後會存成一筆作答紀錄（只存在這台裝置）" aria-label="你的英文譯文">${esc(st.draft[key] || "")}</textarea>
+      <div class="row"><button class="btn primary" type="button" data-act="tsubmit">送出並批改</button><button class="btn" type="button" data-act="treveal" id="tPeekBtn">直接看詳解</button><span class="note" id="tMsg"></span></div></section>
+    <section id="tGrade" hidden></section>
+    <section id="tHist" hidden></section>
+    <div id="tAns">
       <section><h3>參考譯法<span class="taphint">點字可查意思</span></h3>${x.st ? `<ul class="tkey" aria-label="顏色代表的句子成分">${Object.keys(ROLE).filter(r => x.st.some(p => p[1] === r)).map(r => `<li class="rk-${r}"><i></i>${ROLE[r]}</li>`).join("")}</ul><p class="tans exsen">${x.st.map(p => `<span class="rk rk-${p[1]}">${esc(p[0])}</span>`).join(" ")}</p>` : `<p class="tans exsen">${esc(x.ans)}</p>`}${x.alt && x.alt.length ? `<p class="note" style="margin:10px 0 0">其他可行的譯法：</p>${x.alt.map(a => `<p class="talt exsen">${esc(a)}</p>`).join("")}` : ""}</section>
       ${x.st ? `<section><h3>句構拆解</h3><ol class="tst">${x.st.map(p => `<li class="rk-${p[1]}"><span class="rt">${ROLE[p[1]]}</span><span class="re exsen">${esc(p[0])}</span>${p[2] && p[2] !== ROLE[p[1]] ? `<span class="rn">${esc(p[2])}</span>` : ""}</li>`).join("")}</ol></section>` : ""}
       <section><h3>逐段拆解（中→英）</h3><ol class="tseg">${x.seg.map(g => `<li><div class="tsz">${esc(g[0])}</div><div class="tse exsen">${esc(g[1])}</div><div class="tsn">${esc(g[2])}</div></li>`).join("")}</ol></section>
@@ -879,17 +902,91 @@ async function showTransItem(y, n, opts = {}) {
     </div>
     <nav class="tnav">${nb(prev, "← 上一題")}<button class="btn" type="button" data-act="tlist">全部題目</button>${nb(next, "下一題 →")}</nav>
     ${TNOTE}</article>`;
-  const ans = document.getElementById("tAns"); ans.hidden = true; ans.style.display = "none";
-  if (opts.reveal || (opts.restore && st.done[key])) revealTrans();   // 按上一頁回來時保持已展開
+  curTrans = x;
+  const ans = document.getElementById("tAns"); ans.style.display = "none";
+  const atts = (st.att && st.att[key]) || [];
+  if (opts.reveal || atts.length || (opts.restore && st.done[key])) revealTrans(true);
+  if (atts.length) { renderTransHist(); if (opts.restore) renderGrade(atts.length - 1); }
   updateFloat();
 }
-function revealTrans() {
+let curTrans = null;
+function revealTrans(quiet) {
   const card = out.querySelector(".tq"); if (!card) return;
-  const key = card.dataset.key, ans = document.getElementById("tAns"), mine = (document.getElementById("tDraft").value || "").trim();
-  ans.hidden = false; ans.style.display = "contents";
-  const row = document.getElementById("tRevRow"); if (row) row.remove();
-  if (mine) { const m = document.getElementById("tMine"); m.hidden = false; m.querySelector(".tmine").textContent = mine; }
-  const st = tstore(); if (!st.done[key]) { st.done[key] = today(); lsSet(TKEY, st); track("trans-" + key, "翻譯詳解 " + key); }
+  const key = card.dataset.key;
+  document.getElementById("tAns").style.display = "contents";
+  const pb = document.getElementById("tPeekBtn"); if (pb) pb.remove();
+  const st = tstore(); if (!st.done[key]) { st.done[key] = today(); lsSet(TKEY, st); if (!quiet) track("trans-" + key, "翻譯詳解 " + key); }
+}
+/* ---------- 作答紀錄與批改：自動檢查（常見錯誤、重點字、大小寫標點、長度）＋依意群自評，換算 4 分 ---------- */
+const tnorm = t => " " + String(t).toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9'\s-]/g, " ").replace(/\s+/g, " ").trim() + " ";
+const stemRe = w => new RegExp("\\b" + w.toLowerCase().split(/\s+/).map(t => { const b = t.length > 4 ? t.replace(/(e|y|ies|es|s)$/, "") : t; return b.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "[a-z]*"; }).join("\\s+") + "\\b");
+function autoCheck(x, text) {
+  const tn = tnorm(text), out = [];
+  for (const [wrong, right, why] of x.errs) {
+    const w = tnorm(wrong.split("…")[0]);
+    if (w.trim().split(" ").length >= 2 && tn.includes(w)) out.push({ k: "err", wrong, right, why });
+  }
+  const keys = x.words.map(([w]) => [w, stemRe(w).test(tn)]);
+  const mech = [];
+  if (/[㐀-鿿]/.test(text)) mech.push("譯文裡還有中文字。");
+  if (!/^[A-Z"“]/.test(text.trim())) mech.push("句首第一個字母要大寫。");
+  if (!/[.!?]["”]?$/.test(text.trim())) mech.push("句尾要加句點。");
+  const nw = tn.trim().split(" ").filter(Boolean).length, na = tnorm(x.ans).trim().split(" ").length;
+  if (nw < na * 0.55) mech.push(`你的譯文 ${nw} 個字，參考譯法 ${na} 個字，可能有部分沒翻到。`);
+  if (/\s{2,}|\s[,.]/.test(text)) mech.push("標點前面不要空格，字和字之間只空一格。");
+  return { errs: out, keys, mech };
+}
+const tstamp = t => { const d = new Date(t); return `${d.getMonth() + 1}/${d.getDate()} ${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`; };
+const tscore = m => m && m.length && m.every(v => v != null) ? Math.round(m.reduce((a, b) => a + b, 0) / (2 * m.length) * 8) / 2 : null;
+function transAtts() { const card = out.querySelector(".tq"); const st = tstore(); st.att = st.att || {}; const key = card.dataset.key; st.att[key] = st.att[key] || []; return { st, key, list: st.att[key] }; }
+function submitTrans() {
+  const text = (document.getElementById("tDraft").value || "").trim(), msg = document.getElementById("tMsg");
+  if (!text) { msg.textContent = "先寫下你的譯文再送出。"; return; }
+  const { st, key, list } = transAtts();
+  list.push({ t: Date.now(), text, m: curTrans.seg.map(() => null) });
+  st.draft[key] = ""; lsSet(TKEY, st);
+  document.getElementById("tDraft").value = ""; msg.textContent = `已存成第 ${list.length} 次作答。`;
+  track("trans-try-" + key, "翻譯作答 " + key);
+  revealTrans(); renderTransHist(); renderGrade(list.length - 1);
+  document.getElementById("tGrade").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+}
+function renderGrade(i) {
+  const { list } = transAtts(), a = list[i], g = document.getElementById("tGrade"); if (!a || !g) return;
+  const x = curTrans, r = autoCheck(x, a.text), sc = tscore(a.m);
+  const MK = [[2, "✓ 對"], [1, "△ 部分"], [0, "✗ 錯"]];
+  g.hidden = false; g.dataset.i = i;
+  g.innerHTML = `<div class="gh"><h3>批改：第 ${i + 1} 次作答<span class="taphint">${tstamp(a.t)}</span></h3><span class="gsc" id="tScore">${sc == null ? "自評完成後顯示分數" : `自評 <b>${sc}</b> / 4 分`}</span></div>
+    <p class="tmine">${esc(a.text)}</p>
+    <div class="gbox"><h4>自動檢查</h4>
+      ${r.errs.length ? `<ul class="terr">${r.errs.map(e => `<li><div><span class="tx">✗</span><s>${esc(e.wrong)}</s></div><div><span class="to">✓</span>${esc(e.right)}</div><p>${esc(e.why)}</p></li>`).join("")}</ul>` : `<p class="gok">沒有發現這題列出的常見錯誤。</p>`}
+      ${r.mech.length ? `<ul class="gmech">${r.mech.map(m => `<li>${esc(m)}</li>`).join("")}</ul>` : ""}
+      <p class="note" style="margin:8px 0 4px">參考譯法的重點字（有 ✓ 代表你的譯文用到了；用了意思相同的其他字也可以）：</p>
+      <div class="gkeys">${r.keys.map(([w, hit]) => `<span class="${hit ? "hit" : "miss"}">${hit ? "✓" : "・"} ${esc(w)}</span>`).join("")}</div>
+      <p class="note" style="margin:8px 0 0">自動檢查只能抓到固定的錯誤和漏字，看不出文法、時態是否通順，所以分數以下面的自評為準。</p></div>
+    <div class="gbox"><h4>對照參考譯法自評</h4><p class="note" style="margin:0 0 8px">每一段意思都翻對了嗎？文法或用字有小錯選「部分」，漏翻或意思錯選「錯」。</p>
+      <ol class="gself">${x.seg.map((sg, j) => `<li><div class="gs-t"><b>${esc(sg[0])}</b><span class="exsen">${esc(sg[1])}</span></div><div class="gs-b" role="group" aria-label="${esc(sg[0])}">${MK.map(([v, l]) => `<button type="button" data-act="tmark" data-s="${j}" data-v="${v}" aria-pressed="${a.m[j] === v}">${l}</button>`).join("")}</div></li>`).join("")}</ol></div>`;
+}
+function markTrans(el) {
+  const g = document.getElementById("tGrade"), i = +g.dataset.i, { st, list } = transAtts(), a = list[i]; if (!a) return;
+  a.m[+el.dataset.s] = +el.dataset.v; lsSet(TKEY, st);
+  el.parentNode.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b === el)));
+  const sc = tscore(a.m); document.getElementById("tScore").innerHTML = sc == null ? "自評完成後顯示分數" : `自評 <b>${sc}</b> / 4 分`;
+  renderTransHist();
+}
+function renderTransHist() {
+  const { list } = transAtts(), h = document.getElementById("tHist"); if (!h) return;
+  if (!list.length) { h.hidden = true; h.innerHTML = ""; return; }
+  h.hidden = false;
+  const scores = list.map(a => tscore(a.m)).filter(v => v != null), best = scores.length ? Math.max(...scores) : null;
+  h.innerHTML = `<h3>作答紀錄<span class="taphint">共 ${list.length} 次${best != null ? `・最高自評 ${best} 分` : ""}</span></h3>
+    <ol class="ghist">${list.map((a, i) => ({ a, i })).reverse().map(({ a, i }) => { const sc = tscore(a.m); return `<li><div class="gh-top"><b>第 ${i + 1} 次</b><span class="note">${tstamp(a.t)}</span><span class="gh-sc">${sc == null ? "未自評" : sc + " / 4"}</span></div><p>${esc(a.text)}</p><div class="row"><button class="btn" type="button" data-act="tgrade" data-i="${i}">批改這次</button><button class="btn" type="button" data-act="tdel" data-i="${i}">刪除</button></div></li>`; }).join("")}</ol>`;
+}
+function delTransAtt(i) {
+  const { st, list } = transAtts(); if (!list[i]) return;
+  list.splice(i, 1); lsSet(TKEY, st);
+  const g = document.getElementById("tGrade");
+  if (g && !g.hidden) { if (+g.dataset.i === i) { g.hidden = true; g.innerHTML = ""; } else if (+g.dataset.i > i) g.dataset.i = +g.dataset.i - 1; }
+  renderTransHist();
 }
 out.addEventListener("input", ev => {
   if (ev.target.id !== "tDraft") return;
@@ -1335,6 +1432,10 @@ function onAct(a, el) {
   if (a === "go-trans" || a === "tlist") { showTransList(); return; }
   if (a === "tq") { showTransItem(el.dataset.y, el.dataset.n); return; }
   if (a === "treveal") { revealTrans(); return; }
+  if (a === "tsubmit") { submitTrans(); return; }
+  if (a === "tmark") { markTrans(el); return; }
+  if (a === "tgrade") { renderGrade(+el.dataset.i); document.getElementById("tGrade").scrollIntoView({ block: "start" }); return; }
+  if (a === "tdel") { delTransAtt(+el.dataset.i); return; }
   if (a === "root") { showRoot(el.dataset.p, el.dataset.from); return; }
   if (a === "rootback" && goBack()) return;
   if (a === "rootback") { const k = el.dataset.k; q.value = k; show(k); window.scrollTo({ top: 0 }); return; }
