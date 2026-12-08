@@ -146,6 +146,16 @@ body[data-mode=trans] #ladder,body[data-mode=trans] .ladhint,body[data-mode=tran
 .terr s{color:var(--t-ant);text-decoration-thickness:1.5px}
 .terr .tx{color:var(--t-ant);font-weight:700;margin-right:6px}.terr .to{color:var(--t-syn);font-weight:700;margin-right:6px}
 .terr p{margin:2px 0 0;font-size:14px;color:var(--muted);line-height:1.6}
+.rk{--rc:var(--t-rel)}.rk-S{--rc:var(--t-der)}.rk-V{--rc:var(--t-ant)}.rk-O{--rc:var(--t-syn)}.rk-C{--rc:var(--t-conf)}.rk-M{--rc:var(--t-phr)}.rk-J{--rc:var(--t-rel)}
+.tans .rk{background:color-mix(in srgb,var(--rc) 14%,transparent);border-bottom:3px solid var(--rc);border-radius:3px;padding:0 2px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.tkey{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 10px;padding:0;list-style:none;font-size:13.5px;color:var(--muted)}
+.tkey li{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.tkey i{width:18px;height:6px;border-radius:2px;background:var(--rc)}
+.tst{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.tst li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;align-items:baseline;padding:8px 10px;border-left:4px solid var(--rc);border-radius:6px;background:color-mix(in srgb,var(--rc) 7%,var(--surface))}
+.tst .rt{font-weight:700;font-size:13.5px;color:var(--rc);white-space:nowrap}
+.tst .re{font-family:var(--f-head);font-size:16px;overflow-wrap:anywhere}
+.tst .rn{font-size:13.5px;color:var(--muted);line-height:1.55}
 .tnav{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
 
 .tapw{background:color-mix(in srgb,var(--accent) 22%,transparent);border-radius:3px;box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 22%,transparent)}
@@ -821,6 +831,7 @@ let TRANS = null;
 const loadTrans = () => TRANS ? Promise.resolve(TRANS) : fetch("trans.json").then(r => r.json()).then(d => (TRANS = d));
 const TKEY = "vocab7000.trans.v1";
 const tstore = () => lsGet(TKEY, { done: {}, draft: {} }) || { done: {}, draft: {} };
+const ROLE = { S: "主詞", V: "動詞", O: "受詞", C: "補語", M: "修飾語", J: "連接詞" };
 const TNOTE = `<p class="note">參考譯法與詳解由本站撰寫，不是大考中心公布的標準答案；意思正確、文法無誤的其他譯法一樣能得分。</p>`;
 async function showTransList(opts = {}) {
   nav({ v: "trans" }, "#trans", opts);
@@ -859,8 +870,9 @@ async function showTransItem(y, n, opts = {}) {
       <div class="row" id="tRevRow"><button class="btn primary" type="button" data-act="treveal">看參考譯法與詳解</button></div></section>
     <div id="tAns" hidden style="display:contents">
       <section id="tMine" hidden><h3>你的譯文</h3><p class="tmine"></p></section>
-      <section><h3>參考譯法<span class="taphint">點字可查意思</span></h3><p class="tans exsen">${esc(x.ans)}</p>${x.alt && x.alt.length ? `<p class="note" style="margin:10px 0 0">其他可行的譯法：</p>${x.alt.map(a => `<p class="talt exsen">${esc(a)}</p>`).join("")}` : ""}</section>
-      <section><h3>逐段拆解</h3><ol class="tseg">${x.seg.map(g => `<li><div class="tsz">${esc(g[0])}</div><div class="tse exsen">${esc(g[1])}</div><div class="tsn">${esc(g[2])}</div></li>`).join("")}</ol></section>
+      <section><h3>參考譯法<span class="taphint">點字可查意思</span></h3>${x.st ? `<ul class="tkey" aria-label="顏色代表的句子成分">${Object.keys(ROLE).filter(r => x.st.some(p => p[1] === r)).map(r => `<li class="rk-${r}"><i></i>${ROLE[r]}</li>`).join("")}</ul><p class="tans exsen">${x.st.map(p => `<span class="rk rk-${p[1]}">${esc(p[0])}</span>`).join(" ")}</p>` : `<p class="tans exsen">${esc(x.ans)}</p>`}${x.alt && x.alt.length ? `<p class="note" style="margin:10px 0 0">其他可行的譯法：</p>${x.alt.map(a => `<p class="talt exsen">${esc(a)}</p>`).join("")}` : ""}</section>
+      ${x.st ? `<section><h3>句構拆解</h3><ol class="tst">${x.st.map(p => `<li class="rk-${p[1]}"><span class="rt">${ROLE[p[1]]}</span><span class="re exsen">${esc(p[0])}</span>${p[2] && p[2] !== ROLE[p[1]] ? `<span class="rn">${esc(p[2])}</span>` : ""}</li>`).join("")}</ol></section>` : ""}
+      <section><h3>逐段拆解（中→英）</h3><ol class="tseg">${x.seg.map(g => `<li><div class="tsz">${esc(g[0])}</div><div class="tse exsen">${esc(g[1])}</div><div class="tsn">${esc(g[2])}</div></li>`).join("")}</ol></section>
       <section><h3>重點單字</h3><div class="rel">${x.words.map(([w, z]) => transWord(w, z)).join("")}</div></section>
       <section><h3>文法重點</h3><ul class="tg">${x.grammar.map(g => `<li>${esc(g)}</li>`).join("")}</ul></section>
       <section><h3>常見錯誤</h3><ul class="terr">${x.errs.map(([a, b, c]) => `<li><div><span class="tx">✗</span><s>${esc(a)}</s></div><div><span class="to">✓</span>${esc(b)}</div><p>${esc(c)}</p></li>`).join("")}</ul></section>
