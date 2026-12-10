@@ -1,13 +1,11 @@
 # 學測七千單字查詢
 
-給台灣準備學測的高中生查單字的靜態網站，部署在 GitHub Pages：https://aaronhuang1006-debug.github.io/vocab-7000/
+給台灣準備學測的高中生查單字的靜態網站，部署在 GitHub Pages：https://gsat-english-review.github.io/
 作者是英文家教黃咨翰。回覆一律用台灣繁體中文。
 
-## 搬家（進行中）
-- 新網址：https://gsat-english-review.github.io/（GitHub 組織 GSAT-English-review、repo `gsat-english-review.github.io`）。舊網址 https://aaronhuang1006-debug.github.io/vocab-7000/ 在過渡期繼續運作。
-- 兩邊用同一份程式。舊網址（`OLD_SITE`）上方顯示搬家提示（`#moveBar`），按鈕把單字本（V7K2 代碼）＋翻譯作答紀錄（base64 JSON）打包成 `NEW_HOME#move=代碼~翻譯資料`；新網址開啟後確認合併（`showMoveImport`／`doMove`）。測試時在網址加 `?oldsite=1` 模擬舊網址。統計事件：`old-site-open`（有人打開舊網址）、`move-go`（按了搬家）、`move-done`（新網址完成合併），用來判斷什麼時候可以停用舊網址。
-- 兩個 repo 都要推：舊 repo `aaronhuang1006-debug/vocab-7000` 與新 repo `GSAT-English-review/gsat-english-review.github.io` 內容保持一致（本機 vocab-7000 的 remote `neworg` 指向新 repo）。
-- 不可以把舊網址直接轉到新網址：舊頁面打不開，學生資料就拿不出來。
+## 網址
+- 正式網址：https://gsat-english-review.github.io/（GitHub 組織 GSAT-English-review、repo `gsat-english-review.github.io`；本機 remote 名稱 `neworg`）。
+- 2026-12 已從舊網址 https://aaronhuang1006-debug.github.io/vocab-7000/ 搬過來，學生都已搬完，搬家功能已移除。舊 repo 只留轉址頁：開啟後清掉舊的離線快取並轉到新網址（保留 # 後面的內容，舊的單字連結仍可用）。之後只推新 repo。
 
 ## 檔案
 - 入口頁：沒有網址 hash 時先顯示選單（`showPortal`），兩張卡片「七千單字查詢」（`goHome`）與「歷年翻譯回顧」；`body[data-mode]`＝portal／vocab／trans，翻譯模式會隱藏級別按鈕與搜尋框。頁首「首頁」與標題都回到選單。
@@ -22,9 +20,10 @@
 - 使用統計：GoatCounter（https://vocab7000.goatcounter.com，帳號是咨翰的），`index.html` 裡的 `GC_CODE` 與 `track()` 會送出 `word-…`、`phrase-…`、`list-L1`…`list-LP`、`root-…`、`zh-…`（中文反查）、`tap-…`（點例句／歷屆試題裡的字）、`review` 事件；不用 cookie、不追蹤個人。只在 github.io 上啟用，本機測試不會送出。
 - 點字查詢：例句（`.ex .en`）與歷屆試題句子（`.exsen`）裡的字可以點，上方跳出 `#peek` 小卡（級別、前 3 個詞義、發音、看完整解釋、加入單字本）；用 `resolveWord()` 把變化形導回原形（`IRR` 不規則表＋`lemmaCandidates`）；詞表查不到時用 `resolveExtra()` 查 `extra.txt`，標「詞表外」，統計事件為 `tap-x-…`。
 - 中文反查：輸入中文時，網頁載入全部 L?.txt／LP.txt，比對詞義行 `|` 前面的中文（以；、，／分詞），不比對用法欄；結果頁網址為 `#zh=中文`。不懂中文同義詞，所以詞義的中文寫法會直接影響查不查得到。
+- 聯想積木：學生從一個字開始，把聯想到的字一塊一塊接成樹狀（`showBlocksList`／`showBoard`），每塊記錄字、詞表 key、中文、與上一塊的關係（同義／反義／衍生／易混淆／片語／相關／我的聯想）；接新積木時會列出網站資料裡該字的相關字供一鍵接上，也可用英文或中文搜尋、或輸入詞表外的字（中文取自 extra.txt）。存在 localStorage `vocab7000.blocks.v1`。網址 `#blocks`、`#b-代號`。單字頁「相關字」標題旁可「用這個字拼聯想積木」。
 - 單字本存在學生瀏覽器的 localStorage（`vocab7000.book.v1`），沒有伺服器。不要改這個 key 或網站網址，否則學生的單字本會消失。
 - 單字本分級：單字本上方有「全部／L1–L6／片語」按鈕（`flags.bookLv` 記住選擇），「全部」時依級別分組；兩個級別都有的字（如 bear）算在較低的那一級（`bookLvOf`）；開始複習只複習目前選的級別。
-- 單字本轉移：轉移連結 `#import=V7K2.…`，每個字 10 個字元（詞表位置＋熟練度＋加入日＋複習日），詞表位置用 `index.html` 內 `IDX` 的原始順序並附檢查碼；所以 **RAW 新增詞條只能加在最後，不可插入或重排**，否則舊連結會失效。舊的 `V7K1.` 代碼仍可匯入。
+- 單字本轉移（換手機用）：轉移連結 `#import=V7K2.…`，每個字 10 個字元（詞表位置＋熟練度＋加入日＋複習日），詞表位置用 `index.html` 內 `IDX` 的原始順序並附檢查碼；所以 **RAW 新增詞條只能加在最後，不可插入或重排**，否則舊連結會失效。舊的 `V7K1.` 代碼仍可匯入。
 - 詞表來源是大考中心高中英文參考詞彙表的舊版（每級約 1,080 字）。不要換成 111 學年度新版。
 
 ## 內容格式（每個字一段，段與段之間空一行）

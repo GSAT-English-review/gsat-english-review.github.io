@@ -110,11 +110,51 @@ section h3{font:500 12px var(--f-mono);letter-spacing:.12em;text-transform:upper
 .ex .en mark{background:none;color:var(--accent);font-weight:700}
 .ex .cn{color:var(--muted);font-size:14px}
 .ex .en,.exsen{cursor:pointer;-webkit-tap-highlight-color:transparent}
+/* ---------- 聯想積木 ---------- */
+body[data-mode=blocks] #ladder,body[data-mode=blocks] .ladhint,body[data-mode=blocks] #combo,body[data-mode=blocks] #bookBtn,body[data-mode=blocks] #syncBtn{display:none!important}
+.pbk{--pc:var(--t-syn)}
+.bkr-syn{--rc:var(--t-syn)}.bkr-ant{--rc:var(--t-ant)}.bkr-der{--rc:var(--t-der)}.bkr-conf{--rc:var(--t-conf)}.bkr-phr{--rc:var(--t-phr)}.bkr-rel{--rc:var(--t-rel)}.bkr-own{--rc:var(--accent)}.bkr-root{--rc:var(--accent)}
+.bt{list-style:none;margin:0;padding:0}
+.bt .bt{margin-left:14px;padding-left:18px;border-left:2px solid var(--line)}
+.bt .bt>li{position:relative}
+.bt .bt>li::before{content:"";position:absolute;left:-20px;top:22px;width:18px;border-top:3px solid var(--rc);border-radius:2px}
+.bt .bt>li:last-child::after{content:"";position:absolute;left:-21px;top:24px;bottom:0;border-left:4px solid var(--surface)}
+.bt li{padding-top:8px}
+.blk{display:flex;align-items:center;gap:6px;max-width:100%;border:2px solid var(--rc);border-radius:12px;background:color-mix(in srgb,var(--rc) 10%,var(--surface));padding:4px 4px 4px 10px;box-shadow:0 3px 0 color-mix(in srgb,var(--rc) 45%,transparent)}
+.bkr-root>.blk{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.blk .bb{all:unset;cursor:pointer;display:flex;flex-direction:column;min-width:0;flex:1;padding:2px 0}
+.blk .bw{font:600 17px var(--f-head);overflow-wrap:anywhere}
+.blk .bz{font-size:13px;opacity:.8;overflow-wrap:anywhere}
+.blk .btag{font-size:11.5px;font-weight:700;color:var(--rc);white-space:nowrap}
+.bkr-root>.blk .btag{color:inherit}
+.blk .badd{all:unset;cursor:pointer;flex:none;width:36px;height:36px;border-radius:9px;display:grid;place-items:center;font:700 22px/1 var(--f-body);background:var(--rc);color:#fff}
+.bkr-root>.blk .badd{background:var(--accent-fg);color:var(--accent)}
+.blk .badd:focus-visible,.blk .bb:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+.bkey2{display:flex;flex-wrap:wrap;gap:6px 12px;margin:0;padding:0;list-style:none;font-size:13px;color:var(--muted)}
+.bkey2 li{display:inline-flex;align-items:center;gap:5px}.bkey2 i{width:14px;height:14px;border-radius:4px;border:2px solid var(--rc);background:color-mix(in srgb,var(--rc) 15%,transparent)}
+.blist2{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.blist2 li{display:flex;gap:8px;align-items:stretch}
+.blist2 .bo{all:unset;box-sizing:border-box;cursor:pointer;flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.blist2 .bo b{font:600 18px var(--f-head)}.blist2 .bo span{font-size:13px;color:var(--muted)}
+.blist2 .bdel2{flex:none;width:44px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--muted);font-size:20px;cursor:pointer}
+.pk-rel{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.pk-rel button{min-height:34px;padding:3px 10px;border-radius:999px;border:2px solid var(--rc);background:var(--surface);color:var(--fg);font:13.5px var(--f-body);cursor:pointer}
+.pk-rel button[aria-pressed="true"]{background:var(--rc);color:#fff}
+.pkin{width:100%;box-sizing:border-box;font:16px var(--f-body);padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg)}
+.pkres{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;max-height:42vh;overflow:auto}
+.pkres button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:flex;gap:8px;align-items:baseline;padding:10px 6px;border-bottom:1px solid var(--line)}
+.pkres button b{font:600 16px var(--f-head)}.pkres button span{font-size:13.5px;color:var(--muted);flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pksug{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}
+.pksug button{border:2px solid var(--rc);background:color-mix(in srgb,var(--rc) 10%,var(--surface));color:var(--fg);border-radius:10px;padding:4px 9px;font:14px var(--f-body);cursor:pointer;box-shadow:0 2px 0 color-mix(in srgb,var(--rc) 45%,transparent)}
+.pksug button small{color:var(--muted);margin-left:4px}
+.bmenu{display:flex;flex-direction:column;gap:8px}
+.bmenu .row{display:flex;flex-wrap:wrap;gap:8px}
+
 /* ---------- 入口頁與歷年翻譯回顧 ---------- */
 body[data-mode=portal] #backBtn,body[data-mode=portal] #ladder,body[data-mode=portal] .ladhint,body[data-mode=portal] #combo,body[data-mode=portal] #homeBtn,body[data-mode=portal] #bookBtn,body[data-mode=portal] #syncBtn,
 body[data-mode=trans] #ladder,body[data-mode=trans] .ladhint,body[data-mode=trans] #combo,body[data-mode=trans] #bookBtn,body[data-mode=trans] #syncBtn{display:none!important}
 .portal{display:grid;gap:14px}
-@media(min-width:640px){.portal{grid-template-columns:1fr 1fr}}
+@media(min-width:640px){.portal{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}}
 .pcard{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:8px;padding:24px 22px 20px;border-radius:16px;border:1px solid color-mix(in srgb,var(--pc) 35%,var(--line));background:color-mix(in srgb,var(--pc) 9%,var(--surface));min-height:220px;min-width:0;transition:transform .15s,box-shadow .15s}
 .pcard:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.08)}
 .pcard:focus-visible{outline:3px solid var(--pc);outline-offset:2px}
@@ -361,14 +401,6 @@ button.chip:hover{border-color:var(--accent)}
 .ico svg{width:15px;height:15px;fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .lineBar{display:flex;flex-direction:column;gap:6px}
 h1 a{color:inherit;text-decoration:none}
-.movebar{display:flex;flex-direction:column;gap:8px;background:color-mix(in srgb,var(--t-phr) 14%,var(--surface));border:1px solid var(--t-phr);border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.6}
-.movebar b{font-size:15.5px}.movebar .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.movebar .mvsteps{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:3px}
-.movebar .mvlink{width:100%;box-sizing:border-box;min-height:70px;font:12px var(--f-mono);padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg)}
-.movedone{display:flex;flex-direction:column;gap:10px;border:1px solid var(--t-syn);background:color-mix(in srgb,var(--t-syn) 8%,var(--surface));border-radius:12px;padding:14px 16px;line-height:1.65}
-.movedone ol{margin:0;padding-left:22px}
-.movehint{display:flex;flex-direction:column;gap:8px;border:1px dashed var(--t-phr);border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.65}
-.movebar code{font:13px var(--f-mono);overflow-wrap:anywhere}
 .updbar{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--fg);color:var(--bg);border-radius:12px;padding:10px 12px 10px 16px;font-size:14.5px}
 .notice{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:var(--warn-bg);color:var(--warn);border-radius:10px;padding:10px 12px;font-size:14px;margin:0}
 .notice .btn{padding:5px 10px;font-size:13px}
@@ -419,7 +451,6 @@ button.part:hover{border-color:var(--accent)}
     <div class="sugg" id="sugg" role="listbox" hidden></div>
   </div>
 
-  <div class="movebar" id="moveBar" hidden role="status"></div>
   <div class="updbar" id="updBar" hidden role="status"><span>網站有新版本</span><button class="btn primary" type="button" id="updBtn">點這裡更新</button></div>
   <main id="out"></main>
   <div class="peek" id="peek" hidden role="dialog" aria-label="單字簡要解釋" aria-live="polite"></div>
@@ -676,7 +707,7 @@ function bodyHTML(key, d) {
   const ORD = ["同義字", "反義字", "衍生字", "易混淆字", "片語", "相關字"];
   const rels = Array.isArray(d.related) ? d.related.slice(0, 8).sort((a, b) => ORD.indexOf(a.type) - ORD.indexOf(b.type)) : [];
   const keyTypes = ORD.filter(t => rels.some(r => r.type === t));
-  const rel = rels.length ? `<section><h3>相關字</h3><ul class="mm-key" aria-label="線條顏色代表的類型">${keyTypes.map(t => `<li style="--tc:var(--t-${TC[t]})"><i></i>${t}</li>`).join("")}</ul><div class="mm" data-mm><svg class="mm-lines" aria-hidden="true"></svg><div class="mm-side mm-left"></div><div class="mm-center">${esc(dispKey(key))}</div><div class="mm-side mm-right">${rels.map(r => {
+  const rel = rels.length ? `<section><h3>相關字<button class="linkbtn" type="button" data-act="bkfrom" data-k="${esc(key)}" style="margin-left:10px;font-size:14px">＋ 用這個字拼聯想積木</button></h3><ul class="mm-key" aria-label="線條顏色代表的類型">${keyTypes.map(t => `<li style="--tc:var(--t-${TC[t]})"><i></i>${t}</li>`).join("")}</ul><div class="mm" data-mm><svg class="mm-lines" aria-hidden="true"></svg><div class="mm-side mm-left"></div><div class="mm-center">${esc(dispKey(key))}</div><div class="mm-side mm-right">${rels.map(r => {
     const lv = levelsOf(r.w); const inList = lv.length > 0; const t = TC[r.type] || "rel";
     const inner = `<span class="cw">${esc(r.w)}${inList ? lv.map(l => lvBadge(l)).join("") : ""}</span><span class="ct"><b>${esc(r.type)}</b>・${esc(r.zh)}</span>`;
     return inList ? `<button class="chip" type="button" style="--tc:var(--t-${t})" data-go="${esc(norm(r.w))}">${inner}</button>` : `<span class="chip" style="--tc:var(--t-${t})">${inner}</span>`;
@@ -725,7 +756,7 @@ async function fillExams(key) {
 }
 /* ---------- level word list ---------- */
 /* ---------- 上一頁：每換一個畫面就記一筆瀏覽紀錄，手機返回手勢、Android 返回鍵和「上一頁」按鈕都能用 ---------- */
-const sig = st => [st.v, st.k, st.l, st.q, st.part, st.yr, st.n].join("|");
+const sig = st => [st.v, st.k, st.l, st.q, st.part, st.yr, st.n, st.bid].join("|");
 function nav(st, url, opts = {}) {
   try {
     const cur = history.state || {};
@@ -748,6 +779,8 @@ async function renderState(st) {
   else if (st.v === "portal") showPortal(o);
   else if (st.v === "trans") await showTransList(o);
   else if (st.v === "tyear") await showTransYear(st.yr, o);
+  else if (st.v === "blocks") await showBlocksList(o);
+  else if (st.v === "board") showBoard(st.bid, o);
   else if (st.v === "tterms") await showTransTerms(o);
   else if (st.v === "transq") await showTransItem(st.yr, st.n, o);
   else goHome(o);
@@ -867,7 +900,7 @@ out.addEventListener("click", ev => {
 
 
 /* ---------- 入口頁：七千單字查詢／歷年翻譯回顧 ---------- */
-const MODE_TITLE = { portal: "學測英文複習", vocab: "學測七千單字查詢", trans: "歷年翻譯回顧" };
+const MODE_TITLE = { portal: "學測英文複習", vocab: "學測七千單字查詢", trans: "歷年翻譯回顧", blocks: "聯想積木" };
 function setMode(m) { document.body.dataset.mode = m; const h = document.getElementById("homeLink"); if (h && h.textContent !== MODE_TITLE[m]) h.textContent = MODE_TITLE[m]; }
 function showPortal(opts = {}) {
   nav({ v: "portal" }, location.pathname + location.search, opts.nopush ? opts : {});
@@ -876,13 +909,138 @@ function showPortal(opts = {}) {
   out.innerHTML = `<div class="portal">
     <button class="pcard pv" type="button" data-act="go-vocab"><span class="pk">7000</span><span class="pt">七千單字查詢</span><span class="pd">Level 1–6 單字與 591 個學測常考片語：詞義、例句、相關字、歷屆試題出處，還有單字本與字卡複習。</span>${n ? `<span class="ps">單字本 ${n} 個字${due ? `・今天要複習 ${due} 個` : ""}</span>` : ""}<span class="pgo">進入 →</span></button>
     <button class="pcard ptr" type="button" data-act="go-trans"><span class="pk">Translation</span><span class="pt">歷年翻譯回顧</span><span class="pd">108–115 學測中譯英 16 題：先自己試著翻，再看參考譯法、逐段拆解、文法重點和常見錯誤。</span><span class="pgo">進入 →</span></button>
+    <button class="pcard pbk" type="button" data-act="go-blocks"><span class="pk">Blocks</span><span class="pt">聯想積木</span><span class="pd">從一個字開始，把你聯想到的同義字、反義字、衍生字、片語一塊一塊接上去，拼出自己的單字網。</span>${bkCount() ? `<span class="ps">已經拼了 ${bkCount()} 組</span>` : ""}<span class="pgo">開始拼 →</span></button>
   </div>`;
-  const tt = tstore(), empty = !n && !Object.keys(tt.att || {}).length && !Object.keys(tt.done || {}).length;
-  if (!OLD_SITE && empty && !flags.moved && !flags.moveHintOff) out.insertAdjacentHTML("afterbegin", `<section class="movehint"><b>以前在舊網址用過單字本嗎？</b>
-    <span>網站換了新網址，舊網址存的單字本不會自動出現在這裡。請用你以前打開的方式（主畫面上的舊圖示，或舊網址 aaronhuang1006-debug.github.io/vocab-7000）打開舊網站，照最上面黃框的步驟搬過來。</span>
-    <div class="row"><a class="btn" href="https://aaronhuang1006-debug.github.io/vocab-7000/">打開舊網址</a><button class="btn" type="button" data-act="mvhintoff">我沒用過，不用搬</button></div></section>`);
   if (!opts.restore) window.scrollTo({ top: 0 });
   updateFloat();
+}
+
+
+/* ---------- 聯想積木：學生自己把聯想到的字一塊一塊接起來（存在 localStorage vocab7000.blocks.v1） ---------- */
+const BKEY = "vocab7000.blocks.v1";
+const BREL = { syn: "同義字", ant: "反義字", der: "衍生字", conf: "易混淆字", phr: "片語", rel: "相關字", own: "我的聯想" };
+const REL2CODE = { "同義字": "syn", "反義字": "ant", "衍生字": "der", "易混淆字": "conf", "片語": "phr", "相關字": "rel" };
+const bkLoad = () => { const d = lsGet(BKEY, null); return d && Array.isArray(d.boards) ? d : { boards: [] }; };
+const bkSave = d => lsSet(BKEY, d);
+const bkCount = () => bkLoad().boards.length;
+const bkId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
+const bkSize = n => 1 + (n.c || []).reduce((a, c) => a + bkSize(c), 0);
+function bkFind(n, id, parent = null) { if (n.id === id) return { n, parent }; for (const c of n.c || []) { const r = bkFind(c, id, n); if (r) return r; } return null; }
+async function bkNode(w, k, r) {
+  let z = k ? (await firstZh(k)) || "" : "";
+  if (!k) { await loadExtra(); const ek = resolveExtra(w); if (ek) z = EXTRA.get(ek).replace(/^(?:n|v|adj|adv|prep|conj|pron|aux|interj)\.(?:\/(?:n|v|adj|adv)\.)?\s*/, ""); }   // 詞表外的字用 extra.txt 的解釋
+  return { id: bkId(), w, k: k || null, z, r: r || "rel", c: [] };
+}
+async function showBlocksList(opts = {}) {
+  nav({ v: "blocks" }, "#blocks", opts);
+  session = null; backTo = null; zhBack = null; setView("blocks"); markLevel(""); hideSugg(); seq++;
+  if (!opts.restore) window.scrollTo({ top: 0 });
+  const d = bkLoad();
+  out.innerHTML = `<article class="card"><div class="lvhead"><h2>聯想積木</h2></div>
+    <p class="note">選一個字當第一塊積木，再把你想到的字一塊一塊接上去：同義字、反義字、衍生字、片語，或任何你自己的聯想。每一塊都可以再往下接，拼成一張自己的單字網。</p>
+    <div class="row"><button class="btn primary" type="button" data-act="bknew">＋ 拼一組新的</button></div>
+    ${d.boards.length ? `<section><h3>我的積木</h3><ul class="blist2">${d.boards.slice().sort((a, b) => b.u - a.u).map(b => `<li><button class="bo" type="button" data-act="bkopen" data-id="${b.id}"><b>${esc(b.root.w)}</b><span>${bkSize(b.root)} 塊・${tstamp(b.u)}</span></button><button class="bdel2" type="button" data-act="bkdelboard" data-id="${b.id}" aria-label="刪除 ${esc(b.root.w)} 這組">×</button></li>`).join("")}</ul></section>` : `<p class="none">還沒有拼過積木。按上面的按鈕，從一個字開始。</p>`}
+    <p class="note">積木只存在這台裝置的瀏覽器裡。</p></article>`;
+  updateFloat();
+}
+function bkTree(n, isRoot) {
+  const cls = isRoot ? "bkr-root" : "bkr-" + n.r;
+  const badge = n.k ? levelsOf(n.k).map(l => lvBadge(l)).join("") : "";
+  return `<li class="${cls}"><div class="blk"><button class="bb" type="button" data-act="bkmenu" data-id="${n.id}"><span class="bw">${esc(n.w)} ${badge}</span>${n.z ? `<span class="bz">${esc(n.z)}</span>` : ""}${isRoot ? "" : `<span class="btag">${BREL[n.r] || ""}</span>`}</button><button class="badd" type="button" data-act="bkadd" data-id="${n.id}" aria-label="在 ${esc(n.w)} 後面接一塊">＋</button></div>${(n.c || []).length ? `<ul class="bt">${n.c.map(c => bkTree(c, false)).join("")}</ul>` : ""}</li>`;
+}
+let curBoard = null;
+function showBoard(id, opts = {}) {
+  const d = bkLoad(), b = d.boards.find(x => x.id === id);
+  if (!b) return showBlocksList({ nopush: true });
+  nav({ v: "board", bid: id }, "#b-" + id, opts);
+  session = null; backTo = null; zhBack = null; setView("blocks"); markLevel(""); hideSugg(); seq++;
+  curBoard = id;
+  const used = [...new Set((function walk(n) { return [n.r, ...(n.c || []).flatMap(walk)]; })(b.root).slice(1))];
+  out.innerHTML = `<article class="card"><div class="lvhead"><h2>${esc(b.root.w)} 的聯想積木</h2></div>
+    <p class="note">按「＋」在那一塊後面接新的字；按字本身可以查字典、改類型或拆掉。</p>
+    ${used.length ? `<ul class="bkey2">${Object.keys(BREL).filter(r => used.includes(r)).map(r => `<li class="bkr-${r}"><i></i>${BREL[r]}</li>`).join("")}</ul>` : ""}
+    <ul class="bt" id="bkTree">${bkTree(b.root, true)}</ul>
+    <nav class="tnav"><button class="btn" type="button" data-act="go-blocks">← 我的積木</button><span class="note">共 ${bkSize(b.root)} 塊</span></nav></article>`;
+  if (!opts.restore) window.scrollTo({ top: 0 });
+  updateFloat();
+}
+function bkMutate(fn) {
+  const d = bkLoad(), b = d.boards.find(x => x.id === curBoard); if (!b) return;
+  fn(b); b.u = Date.now(); bkSave(d); showBoard(curBoard, { nopush: true, restore: true });
+}
+/* 選字面板：新積木的第一塊（parentId 為 null）或接在某塊後面 */
+let pick = null;
+async function openPicker(parentId) {
+  let parent = null, sugg = [];
+  if (parentId) {
+    const b = bkLoad().boards.find(x => x.id === curBoard); const f = b && bkFind(b.root, parentId); parent = f && f.n;
+    if (parent && parent.k) { try { const r = await fetchEntry(parent.k, IDX.get(parent.k)); sugg = ((r.data && r.data.related) || []).filter(x => levelsOf(x.w).length || /\s/.test(x.w) === false); } catch {} }
+    const have = new Set((parent && parent.c || []).map(c => norm(c.w)));
+    sugg = sugg.filter(x => !have.has(norm(x.w)));
+  }
+  pick = { parentId, r: "own" };
+  openSheet(`<h2>${parent ? `接在「${esc(parent.w)}」後面` : "選第一塊積木"}</h2>
+    ${parent ? `<p class="note" style="margin:0 0 6px">這一塊和「${esc(parent.w)}」是什麼關係？</p><div class="pk-rel">${Object.keys(BREL).map(r => `<button type="button" class="bkr-${r}" data-pr="${r}" aria-pressed="${r === "own"}">${BREL[r]}</button>`).join("")}</div>` : ""}
+    ${sugg.length ? `<p class="note" style="margin:0">網站裡「${esc(parent.w)}」的相關字，點一下直接接上：</p><div class="pksug">${sugg.map(x => `<button type="button" class="bkr-${REL2CODE[x.type] || "rel"}" data-pw="${esc(x.w)}" data-prel="${REL2CODE[x.type] || "rel"}">${esc(x.w)}<small>${esc(x.type)}</small></button>`).join("")}</div>` : ""}
+    <input class="pkin" id="pkIn" type="search" placeholder="輸入英文或中文找字，例如 happy、快樂" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="找一個字">
+    <ul class="pkres" id="pkRes"></ul>
+    <div class="row" style="margin-top:10px"><button class="btn" type="button" data-close>取消</button></div>`);
+  const inp = document.getElementById("pkIn"); inp.focus();
+  inp.addEventListener("input", () => pickSearch(inp.value));
+}
+async function pickSearch(raw) {
+  const v = norm(raw).trim(), box = document.getElementById("pkRes"); if (!box) return;
+  if (!v) { box.innerHTML = ""; return; }
+  let rows = [];
+  if (isZh(v)) { await zhIndex(); rows = (zhSearch(v) || []).slice(0, 8).map(r => [r.key, r.zh]); }
+  else rows = suggest(v, 8).map(k => [k, ""]);
+  if (norm(document.getElementById("pkIn")?.value || "").trim() !== v) return;
+  const custom = !isZh(v) && !rows.some(r => r[0] === v) ? `<li><button type="button" data-pk2="custom" data-w="${esc(raw.trim())}"><b>${esc(raw.trim())}</b><span>不在七千單字裡，直接用這個字</span></button></li>` : "";
+  box.innerHTML = rows.map(([k, z]) => `<li><button type="button" data-pk2="word" data-k="${esc(k)}"><b>${esc(dispKey(k))}</b>${levelsOf(k).map(l => lvBadge(l)).join("")}<span data-pz="${esc(k)}">${esc(z)}</span></button></li>`).join("") + custom;
+  for (const [k, z] of rows) if (!z) firstZh(k).then(t => { const el = box.querySelector(`[data-pz="${CSS.escape(k)}"]`); if (el) el.textContent = t || ""; });
+}
+async function pickDone(w, k, r) {
+  if (!pick) return; const p = pick; pick = null; closeSheet();
+  const node = await bkNode(w, k, r || p.r);
+  if (!p.parentId) {
+    const d = bkLoad(), id = bkId(); node.r = "root";
+    d.boards.push({ id, t: Date.now(), u: Date.now(), root: node }); bkSave(d); track("blocks-new", "聯想積木新增");
+    showBoard(id); return;
+  }
+  bkMutate(b => { const f = bkFind(b.root, p.parentId); if (f) (f.n.c = f.n.c || []).push(node); });
+}
+function openBlockMenu(id) {
+  const b = bkLoad().boards.find(x => x.id === curBoard), f = b && bkFind(b.root, id); if (!f) return;
+  const n = f.n, isRoot = !f.parent;
+  openSheet(`<div class="bmenu"><h2>${esc(n.w)}</h2>${n.z ? `<p class="note" style="margin:0">${esc(n.z)}</p>` : ""}
+    <div class="row">${n.k ? `<button class="btn primary" type="button" data-bm="look" data-k="${esc(n.k)}">查字典</button>${starBtn(n.k)}` : ""}<button class="btn" type="button" data-bm="add" data-id="${n.id}">＋ 往後接一塊</button></div>
+    ${isRoot ? "" : `<p class="note" style="margin:6px 0 0">改成：</p><div class="pk-rel">${Object.keys(BREL).map(r => `<button type="button" class="bkr-${r}" data-bm="rel" data-id="${n.id}" data-r="${r}" aria-pressed="${r === n.r}">${BREL[r]}</button>`).join("")}</div>`}
+    <div class="row">${isRoot ? `<button class="btn" type="button" data-bm="delboard">刪除整組積木</button>` : `<button class="btn" type="button" data-bm="del" data-id="${n.id}">拆掉這塊${(n.c || []).length ? `（連同後面 ${bkSize(n) - 1} 塊）` : ""}</button>`}<button class="btn" type="button" data-close>關閉</button></div></div>`);
+}
+document.getElementById("sheetPanel").addEventListener("click", ev => {   // sheetPanel 常數在後面才宣告
+  const pr = ev.target.closest("[data-pr]");
+  if (pr && pick) { pick.r = pr.dataset.pr; pr.parentNode.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x === pr))); return; }
+  const pw = ev.target.closest("[data-pw]"); if (pw) { const k = IDX.has(norm(pw.dataset.pw)) ? norm(pw.dataset.pw) : null; pickDone(k ? dispKey(k) : pw.dataset.pw, k, pw.dataset.prel); return; }
+  const p2 = ev.target.closest("[data-pk2]");
+  if (p2) { if (p2.dataset.pk2 === "word") pickDone(dispKey(p2.dataset.k), p2.dataset.k); else pickDone(p2.dataset.w, null); return; }
+  const st = ev.target.closest("[data-star]"); if (st) { toggleStar(st.dataset.star, st); return; }
+  const bm = ev.target.closest("[data-bm]"); if (!bm) return;
+  const a = bm.dataset.bm;
+  if (a === "look") { closeSheet(); q.value = bm.dataset.k; show(bm.dataset.k); }
+  else if (a === "add") { closeSheet(); openPicker(bm.dataset.id); }
+  else if (a === "rel") { closeSheet(); bkMutate(b => { const f = bkFind(b.root, bm.dataset.id); if (f) f.n.r = bm.dataset.r; }); }
+  else if (a === "del") { closeSheet(); bkMutate(b => { const f = bkFind(b.root, bm.dataset.id); if (f && f.parent) f.parent.c = f.parent.c.filter(c => c.id !== f.n.id); }); }
+  else if (a === "delboard") { closeSheet(); bkDeleteBoard(curBoard); }
+});
+function bkDeleteBoard(id) {
+  const d = bkLoad(), b = d.boards.find(x => x.id === id); if (!b) return;
+  if (bkSize(b.root) > 1 && !bkConfirm.has(id)) { bkConfirm.add(id); const el = out.querySelector(`[data-act="bkdelboard"][data-id="${id}"]`); if (el) { el.textContent = "確定？"; el.style.color = "var(--t-ant)"; setTimeout(() => bkConfirm.delete(id), 4000); return; } }
+  d.boards = d.boards.filter(x => x.id !== id); bkSave(d); bkConfirm.delete(id); curBoard = null; showBlocksList({ nopush: true });
+}
+const bkConfirm = new Set();
+async function startBoardFrom(k) {
+  const node = await bkNode(dispKey(k), k, "root"); const d = bkLoad(), id = bkId();
+  d.boards.push({ id, t: Date.now(), u: Date.now(), root: node }); bkSave(d); track("blocks-new", "聯想積木新增"); showBoard(id);
 }
 
 /* ---------- 歷年翻譯回顧：trans.json（題目、參考譯法、逐段拆解、單字、文法、常見錯誤） ---------- */
@@ -1323,7 +1481,7 @@ let view = "lookup";
 const bookBtn = document.getElementById("bookBtn");
 bookBtn.addEventListener("click", () => view === "book" ? (showDemoOrLast()) : showBook());
 document.getElementById("syncBtn").addEventListener("click", () => showSync());
-function setView(v) { if (typeof closePeek === "function") closePeek(); view = v; setMode(v === "portal" ? "portal" : v === "trans" ? "trans" : "vocab"); bookBtn.classList.toggle("on", v === "book" || v === "review"); document.getElementById("syncBtn")?.classList.toggle("on", v === "sync"); if (typeof updateFloat === "function") updateFloat(); }
+function setView(v) { if (typeof closePeek === "function") closePeek(); view = v; setMode(v === "portal" ? "portal" : v === "trans" ? "trans" : v === "blocks" ? "blocks" : "vocab"); bookBtn.classList.toggle("on", v === "book" || v === "review"); document.getElementById("syncBtn")?.classList.toggle("on", v === "sync"); if (typeof updateFloat === "function") updateFloat(); }
 let lastKey = null;
 function showDemoOrLast() { setView("lookup"); if (lastKey) show(lastKey); else showDemo(); }
 
@@ -1445,85 +1603,6 @@ async function showTransfer() {
   } catch { box.hidden = true; note.textContent = `共 ${n} 個字。${n > 250 ? "字太多，QR code 放不下" : "QR code 無法顯示"}，請複製下面的連結傳到另一台裝置打開。`; }
 }
 
-/* ---------- 網站搬家：舊網址（aaronhuang1006-debug.github.io/vocab-7000）→ 新網址 ----------
-   網址換了，瀏覽器會把它當成另一個網站，localStorage 不會跟過去。
-   舊網址顯示搬家提示，把單字本（V7K2 代碼）和翻譯作答紀錄打包成 #move= 連結帶到新網址，新網址確認後合併。 */
-const NEW_HOME = "https://gsat-english-review.github.io/";
-const OLD_SITE = location.hostname === "aaronhuang1006-debug.github.io" || /[?&]oldsite=1\b/.test(location.search);
-function moveLink() {
-  const t = tstore(), tr = { done: t.done || {}, att: t.att || {}, draft: t.draft || {} };
-  const hasTr = Object.keys(tr.done).length || Object.keys(tr.att).length || Object.values(tr.draft).some(Boolean);
-  return NEW_HOME + "#move=" + makeCode() + (hasTr ? "~" + b64e(JSON.stringify(tr)) : "");
-}
-function showMoveBar() {
-  if (!OLD_SITE) return;
-  track("old-site-open", "舊網址開啟");   // 統計還有多少人用舊網址
-  const bar = document.getElementById("moveBar"), n = Object.keys(book).filter(k => IDX.has(k)).length;
-  const t = tstore(), nt = Object.values(t.att || {}).reduce((a, x) => a + x.length, 0);
-  const what = n || nt ? `這台裝置有<b>單字本 ${n} 個字${nt ? `、翻譯作答 ${nt} 筆` : ""}</b>，照下面的步驟就會一起搬過去。` : "這台裝置沒有存單字本，直接改用新網址就好。";
-  const steps = STANDALONE ? [
-      "按下面的「複製搬家連結」。",
-      `打開手機的 ${IS_IOS ? "Safari" : "Chrome"}，在網址列長按 →「貼上並前往」。`,
-      "新網址會問「要加入嗎？」，按「加入」。",
-      `在新網址把網站加到主畫面（${IS_IOS ? "Safari 下方「分享」→「加入主畫面」" : "Chrome 右上「⋮」→「加到主畫面」"}）。`,
-      "確認新圖示裡有你的單字本後，再把舊的圖示刪掉。"]
-    : [
-      "按下面的「帶著我的資料前往新網址」。",
-      "新網址會問「要加入嗎？」，按「加入」。",
-      "以後都改用新網址；有加到主畫面的，也要把新網址重新加一次。"];
-  bar.innerHTML = `<b>網站搬家了！新網址：gsat-english-review.github.io</b><span>${what}</span>
-    ${n || nt ? `<ol class="mvsteps">${steps.map(t => `<li>${t}</li>`).join("")}</ol>` : ""}
-    <div class="row">${STANDALONE ? "" : `<button class="btn primary" type="button" id="moveGo">${n || nt ? "帶著我的資料前往新網址" : "前往新網址"}</button>`}<button class="btn${STANDALONE ? " primary" : ""}" type="button" id="moveCopy">複製搬家連結</button><span class="note" id="moveMsg"></span></div>
-    <textarea class="mvlink" id="moveLinkBox" readonly hidden aria-label="搬家連結"></textarea>`;
-  bar.hidden = false;
-  const go = document.getElementById("moveGo"); if (go) go.onclick = () => { track("move-go", "搬家"); location.href = moveLink(); };
-  document.getElementById("moveCopy").onclick = () => {
-    const m = document.getElementById("moveMsg"), box = document.getElementById("moveLinkBox"), u = moveLink();
-    track("move-copy", "複製搬家連結");
-    const fallback = () => { box.value = u; box.hidden = false; box.focus(); box.select(); m.textContent = "自動複製失敗，請長按下面的連結全選複製。"; };
-    try { navigator.clipboard.writeText(u).then(() => { m.textContent = "已複製！接著打開瀏覽器，在網址列貼上。"; }, fallback); } catch { fallback(); }
-  };
-}
-let pendingMove = null;
-function showMoveImport(raw) {
-  nav({ v: "portal" }, location.pathname + location.search, { nopush: true });
-  setView("portal"); session = null; hideSugg(); seq++; window.scrollTo({ top: 0 });
-  const [code, trRaw] = String(raw).split("~");
-  let bookData = {}, tr = null, err = null;
-  try { bookData = decodeCode(code); } catch (e) { err = e.message; }
-  if (trRaw) { try { tr = JSON.parse(b64d(trRaw)); } catch { tr = null; } }
-  const nb = Object.keys(bookData).filter(k => IDX.has(k)).length, nt = tr ? Object.values(tr.att || {}).reduce((a, x) => a + (x || []).length, 0) : 0;
-  pendingMove = err ? null : { bookData, tr };
-  out.innerHTML = `<article class="card imp">${err ? `<h2>搬家連結無法使用</h2><p class="none">${esc(err)}</p>` :
-    `<h2>把舊網址的資料搬過來</h2><p>這個連結裡有單字本 <b>${nb}</b> 個字${nt ? `、翻譯作答 <b>${nt}</b> 筆` : ""}。加入時會和這裡原有的資料合併，不會刪掉任何東西。</p>
-    <div class="row"><button class="btn primary" type="button" data-act="domove">加入</button><button class="btn" type="button" data-act="nomove">不要加入</button></div>
-    ${IN_LINE ? `<p class="note">你現在在 LINE 裡，請先點右上角「⋯」→「用預設瀏覽器開啟」再加入，否則資料會存在 LINE 裡。</p>` : ""}`}</article>`;
-}
-function doMove() {
-  if (!pendingMove) return;
-  const { bookData, tr } = pendingMove; pendingMove = null;
-  const r = mergeBook(bookData);
-  let nt = 0;
-  if (tr) {
-    const st = tstore(); st.done = st.done || {}; st.att = st.att || {}; st.draft = st.draft || {};
-    for (const [k, v] of Object.entries(tr.done || {})) if (!st.done[k]) st.done[k] = v;
-    for (const [k, list] of Object.entries(tr.att || {})) {
-      const mine = st.att[k] || [], seen = new Set(mine.map(a => a.t));
-      for (const a of list || []) if (a && a.text && !seen.has(a.t)) { mine.push(a); nt++; }
-      st.att[k] = mine.sort((a, b) => a.t - b.t);
-    }
-    for (const [k, v] of Object.entries(tr.draft || {})) if (v && !st.draft[k]) st.draft[k] = v;
-    lsSet(TKEY, st);
-  }
-  track("move-done", "搬家完成");
-  flags.moved = today(); lsSet(FLAG, flags);
-  showPortal({ nopush: true });
-  const canInstall = PWA && !STANDALONE && (IS_IOS || IS_ANDROID || installEvt);
-  out.insertAdjacentHTML("afterbegin", `<section class="movedone" role="status"><b>✓ 搬家完成</b><span>單字本新增 ${r.added} 個字${r.updated ? `、更新 ${r.updated} 個字的進度` : ""}${nt ? `，翻譯作答 ${nt} 筆` : ""}，資料已經在這個新網址了。</span>
-    <ol><li>以後請用這個新網址：gsat-english-review.github.io</li>${canInstall ? `<li>把新網址加到主畫面（按下面的按鈕看步驟）。</li><li>加好之後，從新圖示打開確認單字本都在，再把舊的圖示刪掉。</li>` : ""}</ol>
-    ${canInstall ? `<div class="row"><button class="btn primary" type="button" data-act="mvinstall">加到主畫面</button></div>` : ""}</section>`);
-}
-
 let pendingImport = null;
 function showImport(code) {
   nav({ v: "home" }, location.pathname + location.search, { nopush: true });
@@ -1588,12 +1667,15 @@ function finishReview() {
   updateBookBtn();
 }
 function onAct(a, el) {
-  if (a === "domove") { doMove(); return; }
-  if (a === "mvinstall") { installBtn.click(); return; }
-  if (a === "mvhintoff") { flags.moveHintOff = true; lsSet(FLAG, flags); el.closest(".movehint")?.remove(); return; }
-  if (a === "nomove") { pendingMove = null; showPortal({ nopush: true }); return; }
   if (a === "go-vocab") { goHome(); return; }
   if (a === "go-trans" || a === "tlist") { showTransList(); return; }
+  if (a === "go-blocks") { curBoard = null; showBlocksList(); return; }
+  if (a === "bknew") { curBoard = null; openPicker(null); return; }
+  if (a === "bkopen") { showBoard(el.dataset.id); return; }
+  if (a === "bkdelboard") { bkDeleteBoard(el.dataset.id); return; }
+  if (a === "bkadd") { openPicker(el.dataset.id); return; }
+  if (a === "bkmenu") { openBlockMenu(el.dataset.id); return; }
+  if (a === "bkfrom") { startBoardFrom(el.dataset.k); return; }
   if (a === "ty") { showTransYear(el.dataset.y); return; }
   if (a === "tterms") { showTransTerms(); return; }
   if (a === "tshow") { el.closest("li").classList.toggle("open"); return; }
@@ -1802,18 +1884,18 @@ function fromHash() {
   if (h.startsWith("zh=") && isZh(h.slice(3))) { showZh(h.slice(3), { nopush: true }); return true; }
   if (h === "trans") { showTransList({ nopush: true }); return true; }
   if (h === "tterms") { showTransTerms({ nopush: true }); return true; }
+  if (h === "blocks") { showBlocksList({ nopush: true }); return true; }
+  const bm2 = h.match(/^b-([a-z0-9]+)$/); if (bm2) { showBoard(bm2[1], { nopush: true }); return true; }
   const ym = h.match(/^ty(1\d\d)$/); if (ym) { showTransYear(ym[1], { nopush: true }); return true; }
   const tm = h.match(/^t(1\d\d)-([12])$/); if (tm) { showTransItem(tm[1], tm[2], { nopush: true }); return true; }
   if (h && IDX.has(norm(h))) { q.value = norm(h); show(norm(h), { keepHash: true }); return true; }
   return false;
 }
-if (location.hash.startsWith("#move=")) showMoveImport(decodeURIComponent(location.hash.slice(6)));
-else if (location.hash.startsWith("#import=")) showImport(decodeURIComponent(location.hash.slice(8)));
+if (location.hash.startsWith("#import=")) showImport(decodeURIComponent(location.hash.slice(8)));
 else if (history.state && history.state.v && history.state.v !== "review") renderState(history.state);
 else if (!fromHash()) showPortal({ nopush: true, restore: true });
 window.addEventListener("hashchange", () => { if (location.hash.startsWith("#import=")) showImport(decodeURIComponent(location.hash.slice(8))); else if (!(history.state && history.state.v)) fromHash(); });
 updBack();
-showMoveBar();
 /* 背景預載各級資料：使用者還在打字時就先下載，第一次查詢不必等 */
 const prefetchAll = () => { for (let l = 1; l <= 6; l++) loadLevel(l); loadLevel("P"); loadExams(); };
 q.addEventListener("focus", prefetchAll, { once: true });
