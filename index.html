@@ -136,6 +136,7 @@ body[data-mode=blocks] #ladder,body[data-mode=blocks] .ladhint,body[data-mode=bl
 .blist2 li{display:flex;gap:8px;align-items:stretch}
 .blist2 .bo{all:unset;box-sizing:border-box;cursor:pointer;flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
 .blist2 .bo b{font:600 18px var(--f-head)}.blist2 .bo span{font-size:13px;color:var(--muted)}
+.blist2 .bo .bt2{font-size:13px;color:var(--ink);font-weight:600}.bxnote{margin:0 0 4px;padding:10px 12px;border-left:3px solid var(--accent,#c96);background:color-mix(in srgb,var(--accent,#c96) 8%,transparent);border-radius:0 8px 8px 0;font-size:14px;line-height:1.6}
 .blist2 .bdel2{flex:none;width:44px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--muted);font-size:20px;cursor:pointer}
 .pk-rel{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
 .pk-rel button{min-height:34px;padding:3px 10px;border-radius:999px;border:2px solid var(--rc);background:var(--surface);color:var(--fg);font:13.5px var(--f-body);cursor:pointer}
@@ -781,6 +782,7 @@ async function renderState(st) {
   else if (st.v === "tyear") await showTransYear(st.yr, o);
   else if (st.v === "blocks") await showBlocksList(o);
   else if (st.v === "board") showBoard(st.bid, o);
+  else if (st.v === "bx") await showExample(+st.bid - 1, o);
   else if (st.v === "tterms") await showTransTerms(o);
   else if (st.v === "transq") await showTransItem(st.yr, st.n, o);
   else goHome(o);
@@ -931,6 +933,54 @@ async function bkNode(w, k, r) {
   if (!k) { await loadExtra(); const ek = resolveExtra(w); if (ek) z = EXTRA.get(ek).replace(/^(?:n|v|adj|adv|prep|conj|pron|aux|interj)\.(?:\/(?:n|v|adj|adv)\.)?\s*/, ""); }   // 詞表外的字用 extra.txt 的解釋
   return { id: bkId(), w, k: k || null, z, r: r || "rel", c: [] };
 }
+/* 範例積木：讓學生先看別人怎麼拼。格式 [字, 關係, [後面接的積木…]]，字要和詞表寫法一致 */
+const BKEX = [
+  { t: "情緒字：同義字＋反義字", tip: "先想「意思差不多的字」，再想「意思相反的字」，每個字還可以往下接它的衍生字或片語。寫作時想換字，就從這張網裡挑。",
+    tree: ["happy", "root", [["glad", "syn"], ["cheerful", "syn", [["cheer", "der", [["cheer up", "phr"]]]]], ["joy", "rel", [["joyful", "der"]]], ["sad", "ant", [["upset", "syn"], ["sorrow", "rel"]]]]] },
+  { t: "字根家族：一個字長出一家人", tip: "act（做、行動）加上字首、字尾，就變出一整家人。最後一塊 exact 長得像，卻不是同一家，所以標成「易混淆字」。",
+    tree: ["act", "root", [["action", "der"], ["actor", "der"], ["active", "der", [["activity", "der"], ["passive", "ant"]]], ["react", "der", [["reaction", "der"]]], ["interact", "der"], ["exact", "conf"]]] },
+  { t: "主題聯想：用「我的聯想」串成一個主題", tip: "不一定要同義或反義。想到「環境」會聯想到什麼就接上去，用「我的聯想」標記。寫作文前拼一張，就是現成的單字庫。",
+    tree: ["environment", "root", [["environmental", "der"], ["pollution", "own", [["pollute", "der"], ["waste", "own"]]], ["protect", "own", [["protection", "der"], ["conserve", "syn", [["conservation", "der"]]]]], ["recycle", "own", [["reduce", "own"]]], ["climate", "own", [["global", "own"]]]]] },
+  { t: "片語：一個動詞帶出一串片語", tip: "從常見動詞 take 接出常考片語，再替每個片語接上同義的單字或片語。翻譯、寫作時就能換著用。",
+    tree: ["take", "root", [["take part in", "phr", [["participate", "syn"]]], ["take place", "phr", [["happen", "syn", [["occur", "syn"]]]]], ["take care of", "phr", [["look after", "syn"], ["care for", "syn"]]]]] },
+  { t: "易混淆字：長得像的放在一起比", tip: "把拼法很像的字接在一起，標成「易混淆字」，再各自接上同義字或反義字，就不容易搞混。",
+    tree: ["quiet", "root", [["silent", "syn"], ["noisy", "ant"], ["quite", "conf"], ["quit", "conf"]]] },
+];
+let bxSeq = 0;
+const bxBuildCount = ([w, r, c]) => ({ c: (c || []).map(bxBuildCount) });
+function bxBuild([w, r, c]) { const n0 = norm(w), k = IDX.has(n0) ? n0 : null; return { id: "x" + (++bxSeq), w: k ? dispKey(k) : w, k, z: "", r, c: (c || []).map(bxBuild) }; }
+const bxWalk = n => [n, ...(n.c || []).flatMap(bxWalk)];
+async function bxTree(i) {
+  const ex = BKEX[i]; if (!ex) return null;
+  const root = bxBuild(ex.tree);
+  await Promise.all(bxWalk(root).map(async n => { if (n.k) n.z = (await firstZh(n.k)) || ""; }));
+  return root;
+}
+async function showExample(i, opts = {}) {
+  i = +i; const ex = BKEX[i];
+  if (!ex) return showBlocksList({ nopush: true });
+  nav({ v: "bx", bid: String(i + 1) }, "#bx-" + (i + 1), opts);
+  session = null; backTo = null; zhBack = null; setView("blocks"); markLevel(""); hideSugg(); const my = ++seq;
+  curBoard = null;
+  const root = await bxTree(i); if (my !== seq) return;
+  const used = [...new Set(bxWalk(root).slice(1).map(n => n.r))];
+  out.innerHTML = `<article class="card"><div class="lvhead"><h2>範例：${esc(root.w)}</h2></div>
+    <p class="note" style="margin:0"><b>${esc(ex.t)}</b></p>
+    <p class="bxnote">${esc(ex.tip)}</p>
+    ${used.length ? `<ul class="bkey2">${Object.keys(BREL).filter(r => used.includes(r)).map(r => `<li class="bkr-${r}"><i></i>${BREL[r]}</li>`).join("")}</ul>` : ""}
+    <ul class="bt bt-ro">${bkTree(root, true, true)}</ul>
+    <p class="note">這是範例，不能直接改。按字可以查字典；想接著拼，就複製一份到「我的積木」。</p>
+    <div class="row"><button class="btn primary" type="button" data-act="bxcopy" data-i="${i}">複製這組，接著拼</button></div>
+    <nav class="tnav"><button class="btn" type="button" data-act="go-blocks">← 聯想積木</button>${i + 1 < BKEX.length ? `<button class="btn" type="button" data-act="bxopen" data-i="${i + 1}">下一個範例 →</button>` : ""}</nav></article>`;
+  if (!opts.restore) window.scrollTo({ top: 0 });
+  updateFloat();
+}
+async function bxCopy(i) {
+  const root = await bxTree(+i); if (!root) return;
+  (function fresh(n) { n.id = bkId(); (n.c || []).forEach(fresh); })(root);
+  const d = bkLoad(), id = bkId(); d.boards.push({ id, t: Date.now(), u: Date.now(), root }); bkSave(d);
+  track("blocks-copy-" + (+i + 1), "聯想積木複製範例"); showBoard(id);
+}
 async function showBlocksList(opts = {}) {
   nav({ v: "blocks" }, "#blocks", opts);
   session = null; backTo = null; zhBack = null; setView("blocks"); markLevel(""); hideSugg(); seq++;
@@ -939,14 +989,15 @@ async function showBlocksList(opts = {}) {
   out.innerHTML = `<article class="card"><div class="lvhead"><h2>聯想積木</h2></div>
     <p class="note">選一個字當第一塊積木，再把你想到的字一塊一塊接上去：同義字、反義字、衍生字、片語，或任何你自己的聯想。每一塊都可以再往下接，拼成一張自己的單字網。</p>
     <div class="row"><button class="btn primary" type="button" data-act="bknew">＋ 拼一組新的</button></div>
-    ${d.boards.length ? `<section><h3>我的積木</h3><ul class="blist2">${d.boards.slice().sort((a, b) => b.u - a.u).map(b => `<li><button class="bo" type="button" data-act="bkopen" data-id="${b.id}"><b>${esc(b.root.w)}</b><span>${bkSize(b.root)} 塊・${tstamp(b.u)}</span></button><button class="bdel2" type="button" data-act="bkdelboard" data-id="${b.id}" aria-label="刪除 ${esc(b.root.w)} 這組">×</button></li>`).join("")}</ul></section>` : `<p class="none">還沒有拼過積木。按上面的按鈕，從一個字開始。</p>`}
+    ${d.boards.length ? `<section><h3>我的積木</h3><ul class="blist2">${d.boards.slice().sort((a, b) => b.u - a.u).map(b => `<li><button class="bo" type="button" data-act="bkopen" data-id="${b.id}"><b>${esc(b.root.w)}</b><span>${bkSize(b.root)} 塊・${tstamp(b.u)}</span></button><button class="bdel2" type="button" data-act="bkdelboard" data-id="${b.id}" aria-label="刪除 ${esc(b.root.w)} 這組">×</button></li>`).join("")}</ul></section>` : `<p class="none">還沒有拼過積木。可以先看下面的範例，再按上面的按鈕從一個字開始。</p>`}
+    <section><h3>範例：看看可以怎麼拼</h3><ul class="blist2">${BKEX.map((ex, i) => `<li><button class="bo" type="button" data-act="bxopen" data-i="${i}"><b>${esc(ex.tree[0])}</b><span class="bt2">${esc(ex.t)}</span><span>${bxWalk(bxBuildCount(ex.tree)).length} 塊</span></button></li>`).join("")}</ul></section>
     <p class="note">積木只存在這台裝置的瀏覽器裡。</p></article>`;
   updateFloat();
 }
-function bkTree(n, isRoot) {
+function bkTree(n, isRoot, ro) {
   const cls = isRoot ? "bkr-root" : "bkr-" + n.r;
   const badge = n.k ? levelsOf(n.k).map(l => lvBadge(l)).join("") : "";
-  return `<li class="${cls}"><div class="blk"><button class="bb" type="button" data-act="bkmenu" data-id="${n.id}"><span class="bw">${esc(n.w)} ${badge}</span>${n.z ? `<span class="bz">${esc(n.z)}</span>` : ""}${isRoot ? "" : `<span class="btag">${BREL[n.r] || ""}</span>`}</button><button class="badd" type="button" data-act="bkadd" data-id="${n.id}" aria-label="在 ${esc(n.w)} 後面接一塊">＋</button></div>${(n.c || []).length ? `<ul class="bt">${n.c.map(c => bkTree(c, false)).join("")}</ul>` : ""}</li>`;
+  return `<li class="${cls}"><div class="blk"><button class="bb" type="button" ${ro ? (n.k ? `data-act="bxlook" data-k="${esc(n.k)}"` : "disabled") : `data-act="bkmenu" data-id="${n.id}"`}><span class="bw">${esc(n.w)} ${badge}</span>${n.z ? `<span class="bz">${esc(n.z)}</span>` : ""}${isRoot ? "" : `<span class="btag">${BREL[n.r] || ""}</span>`}</button>${ro ? "" : `<button class="badd" type="button" data-act="bkadd" data-id="${n.id}" aria-label="在 ${esc(n.w)} 後面接一塊">＋</button>`}</div>${(n.c || []).length ? `<ul class="bt">${n.c.map(c => bkTree(c, false, ro)).join("")}</ul>` : ""}</li>`;
 }
 let curBoard = null;
 function showBoard(id, opts = {}) {
@@ -1675,6 +1726,9 @@ function onAct(a, el) {
   if (a === "bkdelboard") { bkDeleteBoard(el.dataset.id); return; }
   if (a === "bkadd") { openPicker(el.dataset.id); return; }
   if (a === "bkmenu") { openBlockMenu(el.dataset.id); return; }
+  if (a === "bxopen") { showExample(el.dataset.i); return; }
+  if (a === "bxcopy") { bxCopy(el.dataset.i); return; }
+  if (a === "bxlook") { q.value = el.dataset.k; show(el.dataset.k); return; }
   if (a === "bkfrom") { startBoardFrom(el.dataset.k); return; }
   if (a === "ty") { showTransYear(el.dataset.y); return; }
   if (a === "tterms") { showTransTerms(); return; }
@@ -1885,6 +1939,7 @@ function fromHash() {
   if (h === "trans") { showTransList({ nopush: true }); return true; }
   if (h === "tterms") { showTransTerms({ nopush: true }); return true; }
   if (h === "blocks") { showBlocksList({ nopush: true }); return true; }
+  const bx2 = h.match(/^bx-(\d+)$/); if (bx2) { showExample(+bx2[1] - 1, { nopush: true }); return true; }
   const bm2 = h.match(/^b-([a-z0-9]+)$/); if (bm2) { showBoard(bm2[1], { nopush: true }); return true; }
   const ym = h.match(/^ty(1\d\d)$/); if (ym) { showTransYear(ym[1], { nopush: true }); return true; }
   const tm = h.match(/^t(1\d\d)-([12])$/); if (tm) { showTransItem(tm[1], tm[2], { nopush: true }); return true; }
