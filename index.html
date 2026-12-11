@@ -29,7 +29,7 @@
   --l1-fg:#17262d; --l2-fg:#17262d; --l3-fg:#0f2328; --l4-fg:#ffffff; --l5-fg:#ffffff; --l6-fg:#ffffff;
   --warn:#8a5a12; --warn-bg:#fbf1df;
   --lp:#e8c37a; --lp-fg:#3d2a05;
-  --t-syn:#2f8a5b; --t-ant:#c2553d; --t-der:#2b6fa8; --t-conf:#8a55b0; --t-phr:#b8860b; --t-rel:#7a8a90;
+  --t-syn:#2f8a5b; --t-ant:#c2553d; --t-der:#2b6fa8; --t-conf:#8a55b0; --t-phr:#b8860b; --t-rel:#7a8a90; --t-col:#b0457a;
   --f-head:"Literata",Georgia,"Noto Serif TC",serif;
   --f-body:"PingFang TC","Microsoft JhengHei","Noto Sans TC","Noto Sans CJK TC",system-ui,sans-serif;
   --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
@@ -37,14 +37,14 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#0f1719; --surface:#162125; --fg:#e4ecee; --muted:#93a5ab; --line:#2a3a3f; --soft:#1d2a2e;
   --accent:#7cc4c8; --accent-fg:#0f1719;
-  --t-syn:#6cc79a; --t-ant:#f08a72; --t-der:#79b4ea; --t-conf:#c39be0; --t-phr:#e5c06a; --t-rel:#9aabb1;
+  --t-syn:#6cc79a; --t-ant:#f08a72; --t-der:#79b4ea; --t-conf:#c39be0; --t-phr:#e5c06a; --t-rel:#9aabb1; --t-col:#ec8fbf;
   --l1:#2b3f40; --l2:#2f5252; --l3:#33696a; --l4:#3c8389; --l5:#5aa3ab; --l6:#8ccbd0;
   --l1-fg:#e4ecee; --l2-fg:#e4ecee; --l3-fg:#e4ecee; --l4-fg:#ffffff; --l5-fg:#0f1719; --l6-fg:#0f1719;
   --warn:#f0c27a; --warn-bg:#2e2617; --lp:#c99a3e; --lp-fg:#1a1205; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0f1719; --surface:#162125; --fg:#e4ecee; --muted:#93a5ab; --line:#2a3a3f; --soft:#1d2a2e;
   --accent:#7cc4c8; --accent-fg:#0f1719;
-  --t-syn:#6cc79a; --t-ant:#f08a72; --t-der:#79b4ea; --t-conf:#c39be0; --t-phr:#e5c06a; --t-rel:#9aabb1;
+  --t-syn:#6cc79a; --t-ant:#f08a72; --t-der:#79b4ea; --t-conf:#c39be0; --t-phr:#e5c06a; --t-rel:#9aabb1; --t-col:#ec8fbf;
   --l1:#2b3f40; --l2:#2f5252; --l3:#33696a; --l4:#3c8389; --l5:#5aa3ab; --l6:#8ccbd0;
   --l1-fg:#e4ecee; --l2-fg:#e4ecee; --l3-fg:#e4ecee; --l4-fg:#ffffff; --l5-fg:#0f1719; --l6-fg:#0f1719;
   --warn:#f0c27a; --warn-bg:#2e2617; --lp:#c99a3e; --lp-fg:#1a1205; color-scheme:dark}
@@ -113,7 +113,7 @@ section h3{font:500 12px var(--f-mono);letter-spacing:.12em;text-transform:upper
 /* ---------- 聯想積木 ---------- */
 body[data-mode=blocks] #ladder,body[data-mode=blocks] .ladhint,body[data-mode=blocks] #combo,body[data-mode=blocks] #bookBtn,body[data-mode=blocks] #syncBtn{display:none!important}
 .pbk{--pc:var(--t-syn)}
-.bkr-syn{--rc:var(--t-syn)}.bkr-ant{--rc:var(--t-ant)}.bkr-der{--rc:var(--t-der)}.bkr-conf{--rc:var(--t-conf)}.bkr-phr{--rc:var(--t-phr)}.bkr-rel{--rc:var(--t-rel)}.bkr-own{--rc:var(--accent)}.bkr-root{--rc:var(--accent)}
+.bkr-syn{--rc:var(--t-syn)}.bkr-ant{--rc:var(--t-ant)}.bkr-der{--rc:var(--t-der)}.bkr-conf{--rc:var(--t-conf)}.bkr-phr{--rc:var(--t-phr)}.bkr-rel{--rc:var(--t-rel)}.bkr-col{--rc:var(--t-col)}.bkr-own{--rc:var(--accent)}.bkr-root{--rc:var(--accent)}
 .bt{list-style:none;margin:0;padding:0}
 .bt .bt{margin-left:14px;padding-left:18px;border-left:2px solid var(--line)}
 .bt .bt>li{position:relative}
@@ -136,7 +136,8 @@ body[data-mode=blocks] #ladder,body[data-mode=blocks] .ladhint,body[data-mode=bl
 .blist2 li{display:flex;gap:8px;align-items:stretch}
 .blist2 .bo{all:unset;box-sizing:border-box;cursor:pointer;flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
 .blist2 .bo b{font:600 18px var(--f-head)}.blist2 .bo span{font-size:13px;color:var(--muted)}
-.blist2 .bo .bt2{font-size:13px;color:var(--ink);font-weight:600}.bxnote{margin:0 0 4px;padding:10px 12px;border-left:3px solid var(--accent,#c96);background:color-mix(in srgb,var(--accent,#c96) 8%,transparent);border-radius:0 8px 8px 0;font-size:14px;line-height:1.6}
+.blist2 .bo .bt2{font-size:13px;color:var(--ink);font-weight:600}.bxtabs{margin:4px 0 2px}.bxgrp{margin:14px 0 6px;font:600 15px var(--f-head)}.bxchips{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}.bxchips i{font-style:normal;font-size:12.5px;padding:1px 7px;border-radius:6px;border:1.5px solid var(--rc);background:color-mix(in srgb,var(--rc) 12%,transparent);color:var(--fg)}
+.bxnote{margin:0 0 4px;padding:10px 12px;border-left:3px solid var(--accent,#c96);background:color-mix(in srgb,var(--accent,#c96) 8%,transparent);border-radius:0 8px 8px 0;font-size:14px;line-height:1.6}
 .blist2 .bdel2{flex:none;width:44px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--muted);font-size:20px;cursor:pointer}
 .pk-rel{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
 .pk-rel button{min-height:34px;padding:3px 10px;border-radius:999px;border:2px solid var(--rc);background:var(--surface);color:var(--fg);font:13.5px var(--f-body);cursor:pointer}
@@ -780,7 +781,7 @@ async function renderState(st) {
   else if (st.v === "portal") showPortal(o);
   else if (st.v === "trans") await showTransList(o);
   else if (st.v === "tyear") await showTransYear(st.yr, o);
-  else if (st.v === "blocks") await showBlocksList(o);
+  else if (st.v === "blocks") await showBlocksList({ ...o, tab: st.bid === "mine" ? "mine" : "" });
   else if (st.v === "board") showBoard(st.bid, o);
   else if (st.v === "bx") await showExample(+st.bid - 1, o);
   else if (st.v === "tterms") await showTransTerms(o);
@@ -911,7 +912,7 @@ function showPortal(opts = {}) {
   out.innerHTML = `<div class="portal">
     <button class="pcard pv" type="button" data-act="go-vocab"><span class="pk">7000</span><span class="pt">七千單字查詢</span><span class="pd">Level 1–6 單字與 591 個學測常考片語：詞義、例句、相關字、歷屆試題出處，還有單字本與字卡複習。</span>${n ? `<span class="ps">單字本 ${n} 個字${due ? `・今天要複習 ${due} 個` : ""}</span>` : ""}<span class="pgo">進入 →</span></button>
     <button class="pcard ptr" type="button" data-act="go-trans"><span class="pk">Translation</span><span class="pt">歷年翻譯回顧</span><span class="pd">108–115 學測中譯英 16 題：先自己試著翻，再看參考譯法、逐段拆解、文法重點和常見錯誤。</span><span class="pgo">進入 →</span></button>
-    <button class="pcard pbk" type="button" data-act="go-blocks"><span class="pk">Blocks</span><span class="pt">聯想積木</span><span class="pd">從一個字開始，把你聯想到的同義字、反義字、衍生字、片語一塊一塊接上去，拼出自己的單字網。</span>${bkCount() ? `<span class="ps">已經拼了 ${bkCount()} 組</span>` : ""}<span class="pgo">開始拼 →</span></button>
+    <button class="pcard pbk" type="button" data-act="go-blocks"><span class="pk">Blocks</span><span class="pt">聯想積木</span><span class="pd">從一個字開始，把你聯想到的同義字、反義字、衍生字、片語、搭配詞一塊一塊接上去，拼出自己的單字網。</span>${bkCount() ? `<span class="ps">已經拼了 ${bkCount()} 組</span>` : ""}<span class="pgo">開始拼 →</span></button>
   </div>`;
   if (!opts.restore) window.scrollTo({ top: 0 });
   updateFloat();
@@ -920,7 +921,7 @@ function showPortal(opts = {}) {
 
 /* ---------- 聯想積木：學生自己把聯想到的字一塊一塊接起來（存在 localStorage vocab7000.blocks.v1） ---------- */
 const BKEY = "vocab7000.blocks.v1";
-const BREL = { syn: "同義字", ant: "反義字", der: "衍生字", conf: "易混淆字", phr: "片語", rel: "相關字", own: "我的聯想" };
+const BREL = { syn: "同義字", ant: "反義字", der: "衍生字", conf: "易混淆字", phr: "片語", col: "搭配詞", rel: "相關字", own: "我的聯想" };
 const REL2CODE = { "同義字": "syn", "反義字": "ant", "衍生字": "der", "易混淆字": "conf", "片語": "phr", "相關字": "rel" };
 const bkLoad = () => { const d = lsGet(BKEY, null); return d && Array.isArray(d.boards) ? d : { boards: [] }; };
 const bkSave = d => lsSet(BKEY, d);
@@ -936,33 +937,44 @@ async function bkNode(w, k, r) {
 /* 範例積木：讓學生先看別人怎麼拼。格式 [字, 關係, [後面接的積木…]]，字要和詞表寫法一致 */
 const BKEX = [
   { t: "情緒字：同義字＋反義字", tip: "先想「意思差不多的字」，再想「意思相反的字」，每個字還可以往下接它的衍生字或片語。寫作時想換字，就從這張網裡挑。",
-    tree: ["happy", "root", [["glad", "syn"], ["cheerful", "syn", [["cheer", "der", [["cheer up", "phr"]]]]], ["joy", "rel", [["joyful", "der"]]], ["sad", "ant", [["upset", "syn"], ["sorrow", "rel"]]]]] },
+    g: "syn", tree: ["happy", "root", [["glad", "syn"], ["cheerful", "syn", [["cheer", "der", [["cheer up", "phr"]]]]], ["joy", "rel", [["joyful", "der"]]], ["sad", "ant", [["upset", "syn"], ["sorrow", "rel"]]]]] },
   { t: "字根家族：一個字長出一家人", tip: "act（做、行動）加上字首、字尾，就變出一整家人。最後一塊 exact 長得像，卻不是同一家，所以標成「易混淆字」。",
-    tree: ["act", "root", [["action", "der"], ["actor", "der"], ["active", "der", [["activity", "der"], ["passive", "ant"]]], ["react", "der", [["reaction", "der"]]], ["interact", "der"], ["exact", "conf"]]] },
+    g: "root", tree: ["act", "root", [["action", "der"], ["actor", "der"], ["active", "der", [["activity", "der"], ["passive", "ant"]]], ["react", "der", [["reaction", "der"]]], ["interact", "der"], ["exact", "conf"]]] },
   { t: "主題聯想：用「我的聯想」串成一個主題", tip: "不一定要同義或反義。想到「環境」會聯想到什麼就接上去，用「我的聯想」標記。寫作文前拼一張，就是現成的單字庫。",
-    tree: ["environment", "root", [["environmental", "der"], ["pollution", "own", [["pollute", "der"], ["waste", "own"]]], ["protect", "own", [["protection", "der"], ["conserve", "syn", [["conservation", "der"]]]]], ["recycle", "own", [["reduce", "own"]]], ["climate", "own", [["global", "own"]]]]] },
+    g: "topic", tree: ["environment", "root", [["environmental", "der"], ["pollution", "own", [["pollute", "der"], ["waste", "own"]]], ["protect", "own", [["protection", "der"], ["conserve", "syn", [["conservation", "der"]]]]], ["recycle", "own", [["reduce", "own"]]], ["climate", "own", [["global", "own"]]]]] },
   { t: "片語：一個動詞帶出一串片語", tip: "從常見動詞 take 接出常考片語，再替每個片語接上同義的單字或片語。翻譯、寫作時就能換著用。",
-    tree: ["take", "root", [["take part in", "phr", [["participate", "syn"]]], ["take place", "phr", [["happen", "syn", [["occur", "syn"]]]]], ["take care of", "phr", [["look after", "syn"], ["care for", "syn"]]]]] },
+    g: "phr", tree: ["take", "root", [["take part in", "phr", [["participate", "syn"]]], ["take place", "phr", [["happen", "syn", [["occur", "syn"]]]]], ["take care of", "phr", [["look after", "syn"], ["care for", "syn"]]]]] },
   { t: "易混淆字：長得像的放在一起比", tip: "把拼法很像的字接在一起，標成「易混淆字」，再各自接上同義字或反義字，就不容易搞混。",
-    tree: ["quiet", "root", [["silent", "syn"], ["noisy", "ant"], ["quite", "conf"], ["quit", "conf"]]] },
+    g: "conf", tree: ["quiet", "root", [["silent", "syn"], ["noisy", "ant"], ["quite", "conf"], ["quit", "conf"]]] },
   { t: "字首字尾：加一點就變新字", tip: "able（能夠的）加字尾 -ity 變名詞 ability；加字首 en-（使）變 enable「使能夠」；加 dis-（相反）變 disable「使失去能力」。看到陌生字先拆字首字尾，常常猜得出意思。",
-    tree: ["able", "root", [["ability", "der"], ["enable", "der"], ["disable", "ant"]]] },
+    g: "root", tree: ["able", "root", [["ability", "der"], ["enable", "der"], ["disable", "ant"]]] },
   { t: "字根：port（拿、運送）", tip: "port 本來是「運送、拿」：im-（進來）＋port＝進口，ex-（出去）＋port＝出口，trans-（橫越）＋port＝運輸，re-（回來）＋port＝帶回消息→報告。同字根的字可以放在一起記。",
-    tree: ["port", "root", [["import", "rel", [["export", "ant"]]], ["transport", "rel", [["portable", "rel"]]], ["report", "rel"], ["support", "rel"]]] },
+    g: "root", tree: ["port", "root", [["import", "rel", [["export", "ant"]]], ["transport", "rel", [["portable", "rel"]]], ["report", "rel"], ["support", "rel"]]] },
   { t: "主題聯想：健康", tip: "寫「運動、飲食、生病」相關的作文前，先把會用到的字拼成一張網。每一塊都是自己想到的，所以用「我的聯想」。",
-    tree: ["health", "root", [["healthy", "der"], ["exercise", "own", [["muscle", "own"]]], ["diet", "own"], ["disease", "own", [["cure", "own"]]]]] },
+    g: "topic", tree: ["health", "root", [["healthy", "der"], ["exercise", "own", [["muscle", "own"]]], ["diet", "own"], ["disease", "own", [["cure", "own"]]]]] },
   { t: "主題聯想：天氣", tip: "從 weather 接出各種天氣：形容詞（rainy、sunny…）一串，颱風相關的字一串。描述場景、寫日記都用得到。",
-    tree: ["weather", "root", [["rainy", "own"], ["sunny", "own"], ["cloudy", "own"], ["humid", "own"], ["typhoon", "own", [["storm", "syn", [["thunder", "own"], ["lightning", "own"]]]]], ["forecast", "own"]]] },
+    g: "topic", tree: ["weather", "root", [["rainy", "own"], ["sunny", "own"], ["cloudy", "own"], ["humid", "own"], ["typhoon", "own", [["storm", "syn", [["thunder", "own"], ["lightning", "own"]]]]], ["forecast", "own"]]] },
   { t: "情緒字：生氣的程度", tip: "同樣是生氣，mad、upset 比較口語，furious 是「非常生氣」。把同義字接在一起時，順便想想程度差在哪；最後接一個反義字 calm。",
-    tree: ["angry", "root", [["anger", "der"], ["mad", "syn"], ["upset", "syn"], ["furious", "syn"], ["calm", "ant"]]] },
+    g: "syn", tree: ["angry", "root", [["anger", "der"], ["mad", "syn"], ["upset", "syn"], ["furious", "syn"], ["calm", "ant"]]] },
   { t: "片語：make 的常考片語", tip: "make 跟不同的字搭配，意思差很多。片語後面再接上同義的單字，例如 make up one's mind＝decide，翻譯時就有兩種說法可以換。",
-    tree: ["make", "root", [["make up", "phr"], ["make sense", "phr"], ["make up one's mind", "phr", [["decide", "syn", [["decision", "der"]]]]]]] },
+    g: "phr", tree: ["make", "root", [["make up", "phr"], ["make sense", "phr"], ["make up one's mind", "phr", [["decide", "syn", [["decision", "der"]]]]]]] },
   { t: "一個字同時接三種關係", tip: "lose 的反義字是 win，名詞是 loss，還有一個長得很像的 loose（鬆的）。同一塊積木可以同時接反義字、衍生字和易混淆字。",
-    tree: ["lose", "root", [["win", "ant"], ["loss", "der"], ["loose", "conf"]]] },
+    g: "conf", tree: ["lose", "root", [["win", "ant"], ["loss", "der"], ["loose", "conf"]]] },
+  { t: "搭配詞：decision 跟哪些字一起用", tip: "中文說「做決定」，英文要說 make a decision，不說 do a decision。這種「固定跟誰一起出現」的組合就是搭配詞（collocation），翻譯和寫作最常考。",
+    g: "phr", tree: ["decision", "root", [["decide", "der"], ["make a decision", "col", [], "做決定"], ["reach a decision", "col", [], "達成決定"], ["final decision", "col", [], "最終決定"]]] },
+  { t: "搭配詞：雨很大是 heavy rain", tip: "中文說「大雨」，英文不說 big rain，要說 heavy rain；小雨是 light rain。形容詞和名詞的搭配要整組記。",
+    g: "phr", tree: ["rain", "root", [["heavy rain", "col", [], "大雨"], ["light rain", "col", [], "小雨"], ["rainy", "der", [["rainy season", "col", [], "雨季"]]]]] },
+  { t: "搭配詞：attention 前面接什麼動詞", tip: "「注意」是 pay attention to，「吸引注意」是 attract attention。同一個名詞，前面的動詞不同，意思就不同。",
+    g: "phr", tree: ["attention", "root", [["pay attention to", "phr"], ["attract attention", "col", [], "吸引注意"], ["draw attention to", "col", [], "使人注意到⋯"]]] },
+  { t: "搭配詞：犯錯是 make a mistake", tip: "「犯錯」用 make，不用 do。再接一個常見的形容詞搭配和一個片語，最後接同義字 error。",
+    g: "phr", tree: ["mistake", "root", [["make a mistake", "col", [], "犯錯"], ["common mistake", "col", [], "常見的錯誤"], ["by mistake", "col", [], "不小心；誤"], ["error", "syn"]]] },
+  { t: "搭配詞：problem 的動詞和形容詞", tip: "解決問題是 solve a problem，造成問題是 cause a problem，嚴重的問題是 serious problem。處理問題也可以用片語 deal with。",
+    g: "phr", tree: ["problem", "root", [["solve a problem", "col", [], "解決問題"], ["cause a problem", "col", [], "造成問題"], ["serious problem", "col", [], "嚴重的問題"], ["deal with", "phr"]]] },
 ];
+const BXG = [["syn", "同義・反義"], ["root", "字首・字根"], ["topic", "主題聯想"], ["phr", "片語・搭配詞"], ["conf", "易混淆"]];
 let bxSeq = 0;
 const bxBuildCount = ([w, r, c]) => ({ c: (c || []).map(bxBuildCount) });
-function bxBuild([w, r, c]) { const n0 = norm(w), k = IDX.has(n0) ? n0 : null; return { id: "x" + (++bxSeq), w: k ? dispKey(k) : w, k, z: "", r, c: (c || []).map(bxBuild) }; }
+function bxBuild([w, r, c, z]) { const n0 = norm(w), k = IDX.has(n0) ? n0 : null; return { id: "x" + (++bxSeq), w: k ? dispKey(k) : w, k, z: z || "", r, c: (c || []).map(bxBuild) }; }
 const bxWalk = n => [n, ...(n.c || []).flatMap(bxWalk)];
 async function bxTree(i) {
   const ex = BKEX[i]; if (!ex) return null;
@@ -985,7 +997,7 @@ async function showExample(i, opts = {}) {
     <ul class="bt bt-ro">${bkTree(root, true, true)}</ul>
     <p class="note">這是範例，不能直接改。按字可以查字典；想接著拼，就複製一份到「我的積木」。</p>
     <div class="row"><button class="btn primary" type="button" data-act="bxcopy" data-i="${i}">複製這組，接著拼</button></div>
-    <nav class="tnav"><button class="btn" type="button" data-act="go-blocks">← 聯想積木</button>${i + 1 < BKEX.length ? `<button class="btn" type="button" data-act="bxopen" data-i="${i + 1}">下一個範例 →</button>` : ""}</nav></article>`;
+    <nav class="tnav"><button class="btn" type="button" data-act="go-blocks">← 看範例</button>${(() => { const ord = BXG.flatMap(([g]) => BKEX.map((x, j) => [x, j]).filter(([x]) => x.g === g).map(([, j]) => j)), nx = ord[ord.indexOf(i) + 1]; return nx != null ? `<button class="btn" type="button" data-act="bxopen" data-i="${nx}">下一個範例 →</button>` : ""; })()}</nav></article>`;
   if (!opts.restore) window.scrollTo({ top: 0 });
   updateFloat();
 }
@@ -995,17 +1007,23 @@ async function bxCopy(i) {
   const d = bkLoad(), id = bkId(); d.boards.push({ id, t: Date.now(), u: Date.now(), root }); bkSave(d);
   track("blocks-copy-" + (+i + 1), "聯想積木複製範例"); showBoard(id);
 }
-async function showBlocksList(opts = {}) {
-  nav({ v: "blocks" }, "#blocks", opts);
+async function showBlocksList(opts = {}) {   // 預設先看範例；tab:"mine" 是自己的積木
+  const mine = opts.tab === "mine";
+  nav({ v: "blocks", bid: mine ? "mine" : "" }, mine ? "#bmine" : "#blocks", opts);
   session = null; backTo = null; zhBack = null; setView("blocks"); markLevel(""); hideSugg(); seq++;
+  curBoard = null;
   if (!opts.restore) window.scrollTo({ top: 0 });
   const d = bkLoad();
-  out.innerHTML = `<article class="card"><div class="lvhead"><h2>聯想積木</h2></div>
-    <p class="note">選一個字當第一塊積木，再把你想到的字一塊一塊接上去：同義字、反義字、衍生字、片語，或任何你自己的聯想。每一塊都可以再往下接，拼成一張自己的單字網。</p>
-    <div class="row"><button class="btn primary" type="button" data-act="bknew">＋ 拼一組新的</button></div>
-    ${d.boards.length ? `<section><h3>我的積木</h3><ul class="blist2">${d.boards.slice().sort((a, b) => b.u - a.u).map(b => `<li><button class="bo" type="button" data-act="bkopen" data-id="${b.id}"><b>${esc(b.root.w)}</b><span>${bkSize(b.root)} 塊・${tstamp(b.u)}</span></button><button class="bdel2" type="button" data-act="bkdelboard" data-id="${b.id}" aria-label="刪除 ${esc(b.root.w)} 這組">×</button></li>`).join("")}</ul></section>` : `<p class="none">還沒有拼過積木。可以先看下面的範例，再按上面的按鈕從一個字開始。</p>`}
-    <section><h3>範例：看看可以怎麼拼</h3><ul class="blist2">${BKEX.map((ex, i) => `<li><button class="bo" type="button" data-act="bxopen" data-i="${i}"><b>${esc(ex.tree[0])}</b><span class="bt2">${esc(ex.t)}</span><span>${bxWalk(bxBuildCount(ex.tree)).length} 塊</span></button></li>`).join("")}</ul></section>
-    <p class="note">積木只存在這台裝置的瀏覽器裡。</p></article>`;
+  const tabs = `<div class="blvs bxtabs"><button type="button" data-act="go-blocks" aria-pressed="${!mine}">看範例</button><button type="button" data-act="bkmine" aria-pressed="${mine}">我的積木<span class="n">${d.boards.length}</span></button></div>`;
+  const card = (ex, i) => `<li><button class="bo" type="button" data-act="bxopen" data-i="${i}"><b>${esc(ex.tree[0])}</b><span class="bt2">${esc(ex.t)}</span><span class="bxchips">${ex.tree[2].slice(0, 4).map(c => `<i class="bkr-${c[1]}">${esc(c[0])}</i>`).join("")}${ex.tree[2].length > 4 ? "<i class=\"bkr-rel\">⋯</i>" : ""}</span></button></li>`;
+  out.innerHTML = `<article class="card"><div class="lvhead"><h2>聯想積木</h2></div>${tabs}` + (mine
+    ? `<p class="note">選一個字當第一塊積木，再把你想到的字一塊一塊接上去。每一塊都可以再往下接，拼成一張自己的單字網。</p>
+      <div class="row"><button class="btn primary" type="button" data-act="bknew">＋ 拼一組新的</button></div>
+      ${d.boards.length ? `<ul class="blist2">${d.boards.slice().sort((a, b) => b.u - a.u).map(b => `<li><button class="bo" type="button" data-act="bkopen" data-id="${b.id}"><b>${esc(b.root.w)}</b><span>${bkSize(b.root)} 塊・${tstamp(b.u)}</span></button><button class="bdel2" type="button" data-act="bkdelboard" data-id="${b.id}" aria-label="刪除 ${esc(b.root.w)} 這組">×</button></li>`).join("")}</ul>` : `<p class="none">還沒有拼過積木。可以先到「看範例」看別人怎麼拼，或按上面的按鈕從一個字開始。</p>`}
+      <p class="note">積木只存在這台裝置的瀏覽器裡。</p>`
+    : `<p class="note">先看看這些範例：同一個字可以接出同義字、反義字、衍生字、片語和搭配詞。點開一組看完整的積木，喜歡的話可以複製一份接著拼。</p>
+      ${BXG.map(([g, name]) => { const xs = BKEX.map((ex, i) => [ex, i]).filter(([ex]) => ex.g === g); return xs.length ? `<h3 class="bxgrp">${name}</h3><ul class="blist2">${xs.map(([ex, i]) => card(ex, i)).join("")}</ul>` : ""; }).join("")}
+      <div class="row" style="margin-top:14px"><button class="btn primary" type="button" data-act="bkmine">去拼我自己的積木 →</button></div>`) + `</article>`;
   updateFloat();
 }
 function bkTree(n, isRoot, ro) {
@@ -1016,7 +1034,7 @@ function bkTree(n, isRoot, ro) {
 let curBoard = null;
 function showBoard(id, opts = {}) {
   const d = bkLoad(), b = d.boards.find(x => x.id === id);
-  if (!b) return showBlocksList({ nopush: true });
+  if (!b) return showBlocksList({ nopush: true, tab: "mine" });
   nav({ v: "board", bid: id }, "#b-" + id, opts);
   session = null; backTo = null; zhBack = null; setView("blocks"); markLevel(""); hideSugg(); seq++;
   curBoard = id;
@@ -1025,7 +1043,7 @@ function showBoard(id, opts = {}) {
     <p class="note">按「＋」在那一塊後面接新的字；按字本身可以查字典、改類型或拆掉。</p>
     ${used.length ? `<ul class="bkey2">${Object.keys(BREL).filter(r => used.includes(r)).map(r => `<li class="bkr-${r}"><i></i>${BREL[r]}</li>`).join("")}</ul>` : ""}
     <ul class="bt" id="bkTree">${bkTree(b.root, true)}</ul>
-    <nav class="tnav"><button class="btn" type="button" data-act="go-blocks">← 我的積木</button><span class="note">共 ${bkSize(b.root)} 塊</span></nav></article>`;
+    <nav class="tnav"><button class="btn" type="button" data-act="bkmine">← 我的積木</button><span class="note">共 ${bkSize(b.root)} 塊</span></nav></article>`;
   if (!opts.restore) window.scrollTo({ top: 0 });
   updateFloat();
 }
@@ -1060,7 +1078,7 @@ async function pickSearch(raw) {
   if (isZh(v)) { await zhIndex(); rows = (zhSearch(v) || []).slice(0, 8).map(r => [r.key, r.zh]); }
   else rows = suggest(v, 8).map(k => [k, ""]);
   if (norm(document.getElementById("pkIn")?.value || "").trim() !== v) return;
-  const custom = !isZh(v) && !rows.some(r => r[0] === v) ? `<li><button type="button" data-pk2="custom" data-w="${esc(raw.trim())}"><b>${esc(raw.trim())}</b><span>不在七千單字裡，直接用這個字</span></button></li>` : "";
+  const custom = !isZh(v) && !rows.some(r => r[0] === v) ? `<li><button type="button" data-pk2="custom" data-w="${esc(raw.trim())}"><b>${esc(raw.trim())}</b><span>不在七千單字裡，直接用（搭配詞如 heavy rain 也可以，中文之後點積木補寫）</span></button></li>` : "";
   box.innerHTML = rows.map(([k, z]) => `<li><button type="button" data-pk2="word" data-k="${esc(k)}"><b>${esc(dispKey(k))}</b>${levelsOf(k).map(l => lvBadge(l)).join("")}<span data-pz="${esc(k)}">${esc(z)}</span></button></li>`).join("") + custom;
   for (const [k, z] of rows) if (!z) firstZh(k).then(t => { const el = box.querySelector(`[data-pz="${CSS.escape(k)}"]`); if (el) el.textContent = t || ""; });
 }
@@ -1077,7 +1095,7 @@ async function pickDone(w, k, r) {
 function openBlockMenu(id) {
   const b = bkLoad().boards.find(x => x.id === curBoard), f = b && bkFind(b.root, id); if (!f) return;
   const n = f.n, isRoot = !f.parent;
-  openSheet(`<div class="bmenu"><h2>${esc(n.w)}</h2>${n.z ? `<p class="note" style="margin:0">${esc(n.z)}</p>` : ""}
+  openSheet(`<div class="bmenu"><h2>${esc(n.w)}</h2>${n.k ? (n.z ? `<p class="note" style="margin:0">${esc(n.z)}</p>` : "") : `<label class="note" style="display:block;margin:0">中文（自己寫，例如搭配詞的意思）<input class="pkin" id="bmZh" type="text" value="${esc(n.z || "")}" placeholder="例如：大雨" data-id="${n.id}"></label><div class="row"><button class="btn" type="button" data-bm="zh" data-id="${n.id}">儲存中文</button></div>`}
     <div class="row">${n.k ? `<button class="btn primary" type="button" data-bm="look" data-k="${esc(n.k)}">查字典</button>${starBtn(n.k)}` : ""}<button class="btn" type="button" data-bm="add" data-id="${n.id}">＋ 往後接一塊</button></div>
     ${isRoot ? "" : `<p class="note" style="margin:6px 0 0">改成：</p><div class="pk-rel">${Object.keys(BREL).map(r => `<button type="button" class="bkr-${r}" data-bm="rel" data-id="${n.id}" data-r="${r}" aria-pressed="${r === n.r}">${BREL[r]}</button>`).join("")}</div>`}
     <div class="row">${isRoot ? `<button class="btn" type="button" data-bm="delboard">刪除整組積木</button>` : `<button class="btn" type="button" data-bm="del" data-id="${n.id}">拆掉這塊${(n.c || []).length ? `（連同後面 ${bkSize(n) - 1} 塊）` : ""}</button>`}<button class="btn" type="button" data-close>關閉</button></div></div>`);
@@ -1094,13 +1112,14 @@ document.getElementById("sheetPanel").addEventListener("click", ev => {   // she
   if (a === "look") { closeSheet(); q.value = bm.dataset.k; show(bm.dataset.k); }
   else if (a === "add") { closeSheet(); openPicker(bm.dataset.id); }
   else if (a === "rel") { closeSheet(); bkMutate(b => { const f = bkFind(b.root, bm.dataset.id); if (f) f.n.r = bm.dataset.r; }); }
+  else if (a === "zh") { const v = (document.getElementById("bmZh")?.value || "").trim().slice(0, 60); closeSheet(); bkMutate(b => { const f = bkFind(b.root, bm.dataset.id); if (f) f.n.z = v; }); }
   else if (a === "del") { closeSheet(); bkMutate(b => { const f = bkFind(b.root, bm.dataset.id); if (f && f.parent) f.parent.c = f.parent.c.filter(c => c.id !== f.n.id); }); }
   else if (a === "delboard") { closeSheet(); bkDeleteBoard(curBoard); }
 });
 function bkDeleteBoard(id) {
   const d = bkLoad(), b = d.boards.find(x => x.id === id); if (!b) return;
   if (bkSize(b.root) > 1 && !bkConfirm.has(id)) { bkConfirm.add(id); const el = out.querySelector(`[data-act="bkdelboard"][data-id="${id}"]`); if (el) { el.textContent = "確定？"; el.style.color = "var(--t-ant)"; setTimeout(() => bkConfirm.delete(id), 4000); return; } }
-  d.boards = d.boards.filter(x => x.id !== id); bkSave(d); bkConfirm.delete(id); curBoard = null; showBlocksList({ nopush: true });
+  d.boards = d.boards.filter(x => x.id !== id); bkSave(d); bkConfirm.delete(id); curBoard = null; showBlocksList({ nopush: true, tab: "mine" });
 }
 const bkConfirm = new Set();
 async function startBoardFrom(k) {
@@ -1735,6 +1754,7 @@ function onAct(a, el) {
   if (a === "go-vocab") { goHome(); return; }
   if (a === "go-trans" || a === "tlist") { showTransList(); return; }
   if (a === "go-blocks") { curBoard = null; showBlocksList(); return; }
+  if (a === "bkmine") { curBoard = null; showBlocksList({ tab: "mine" }); return; }
   if (a === "bknew") { curBoard = null; openPicker(null); return; }
   if (a === "bkopen") { showBoard(el.dataset.id); return; }
   if (a === "bkdelboard") { bkDeleteBoard(el.dataset.id); return; }
@@ -1953,6 +1973,7 @@ function fromHash() {
   if (h === "trans") { showTransList({ nopush: true }); return true; }
   if (h === "tterms") { showTransTerms({ nopush: true }); return true; }
   if (h === "blocks") { showBlocksList({ nopush: true }); return true; }
+  if (h === "bmine") { showBlocksList({ nopush: true, tab: "mine" }); return true; }
   const bx2 = h.match(/^bx-(\d+)$/); if (bx2) { showExample(+bx2[1] - 1, { nopush: true }); return true; }
   const bm2 = h.match(/^b-([a-z0-9]+)$/); if (bm2) { showBoard(bm2[1], { nopush: true }); return true; }
   const ym = h.match(/^ty(1\d\d)$/); if (ym) { showTransYear(ym[1], { nopush: true }); return true; }
