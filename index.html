@@ -1539,7 +1539,7 @@ function showDemoOrLast() { setView("lookup"); if (lastKey) show(lastKey); else 
 async function firstZh(key) {
   const entries = IDX.get(key); if (!entries) return "";
   const r = await fetchEntry(key, entries);
-  return r.data ? r.data.senses.slice(0, 2).map(s => s.zh).join("；") : "";
+  return r.data ? [...new Set(r.data.senses.slice(0, 2).flatMap(s => s.zh.split("；")).map(t => t.trim()).filter(Boolean))].join("；") : "";   // 兩個詞性的中文相同時（如 waste 的「浪費」）只留一次
 }
 async function showBook(msg, opts = {}) {
   nav({ v: "book" }, location.pathname + location.search, opts);
