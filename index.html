@@ -945,6 +945,20 @@ const BKEX = [
     tree: ["take", "root", [["take part in", "phr", [["participate", "syn"]]], ["take place", "phr", [["happen", "syn", [["occur", "syn"]]]]], ["take care of", "phr", [["look after", "syn"], ["care for", "syn"]]]]] },
   { t: "易混淆字：長得像的放在一起比", tip: "把拼法很像的字接在一起，標成「易混淆字」，再各自接上同義字或反義字，就不容易搞混。",
     tree: ["quiet", "root", [["silent", "syn"], ["noisy", "ant"], ["quite", "conf"], ["quit", "conf"]]] },
+  { t: "字首字尾：加一點就變新字", tip: "able（能夠的）加字尾 -ity 變名詞 ability；加字首 en-（使）變 enable「使能夠」；加 dis-（相反）變 disable「使失去能力」。看到陌生字先拆字首字尾，常常猜得出意思。",
+    tree: ["able", "root", [["ability", "der"], ["enable", "der"], ["disable", "ant"]]] },
+  { t: "字根：port（拿、運送）", tip: "port 本來是「運送、拿」：im-（進來）＋port＝進口，ex-（出去）＋port＝出口，trans-（橫越）＋port＝運輸，re-（回來）＋port＝帶回消息→報告。同字根的字可以放在一起記。",
+    tree: ["port", "root", [["import", "rel", [["export", "ant"]]], ["transport", "rel", [["portable", "rel"]]], ["report", "rel"], ["support", "rel"]]] },
+  { t: "主題聯想：健康", tip: "寫「運動、飲食、生病」相關的作文前，先把會用到的字拼成一張網。每一塊都是自己想到的，所以用「我的聯想」。",
+    tree: ["health", "root", [["healthy", "der"], ["exercise", "own", [["muscle", "own"]]], ["diet", "own"], ["disease", "own", [["cure", "own"]]]]] },
+  { t: "主題聯想：天氣", tip: "從 weather 接出各種天氣：形容詞（rainy、sunny…）一串，颱風相關的字一串。描述場景、寫日記都用得到。",
+    tree: ["weather", "root", [["rainy", "own"], ["sunny", "own"], ["cloudy", "own"], ["humid", "own"], ["typhoon", "own", [["storm", "syn", [["thunder", "own"], ["lightning", "own"]]]]], ["forecast", "own"]]] },
+  { t: "情緒字：生氣的程度", tip: "同樣是生氣，mad、upset 比較口語，furious 是「非常生氣」。把同義字接在一起時，順便想想程度差在哪；最後接一個反義字 calm。",
+    tree: ["angry", "root", [["anger", "der"], ["mad", "syn"], ["upset", "syn"], ["furious", "syn"], ["calm", "ant"]]] },
+  { t: "片語：make 的常考片語", tip: "make 跟不同的字搭配，意思差很多。片語後面再接上同義的單字，例如 make up one's mind＝decide，翻譯時就有兩種說法可以換。",
+    tree: ["make", "root", [["make up", "phr"], ["make sense", "phr"], ["make up one's mind", "phr", [["decide", "syn", [["decision", "der"]]]]]]] },
+  { t: "一個字同時接三種關係", tip: "lose 的反義字是 win，名詞是 loss，還有一個長得很像的 loose（鬆的）。同一塊積木可以同時接反義字、衍生字和易混淆字。",
+    tree: ["lose", "root", [["win", "ant"], ["loss", "der"], ["loose", "conf"]]] },
 ];
 let bxSeq = 0;
 const bxBuildCount = ([w, r, c]) => ({ c: (c || []).map(bxBuildCount) });
