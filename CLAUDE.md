@@ -1,6 +1,6 @@
 # 英霸 Wordloom（原名：學測七千單字查詢）
 
-網站名稱：中文「英霸」、英文「Wordloom」；入口頁標語「搶救學測大作戰！」。分頁標題、主畫面名稱（manifest、apple-mobile-web-app-title）都用這個名字；七千單字區的標題仍是「學測七千單字查詢」。網址不改。
+網站名稱：中文「英霸」、英文「Wordloom」；入口頁標題「學測英文複習」、標語「搶救學測大作戰！」。分頁標題、主畫面名稱（manifest、apple-mobile-web-app-title）都用這個名字；七千單字區的標題仍是「學測七千單字查詢」。網址不改。
 
 給台灣準備學測的高中生查單字的靜態網站，部署在 GitHub Pages：https://gsat-english-review.github.io/
 作者是英文家教黃咨翰。回覆一律用台灣繁體中文。
