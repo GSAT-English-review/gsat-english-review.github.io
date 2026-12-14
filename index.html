@@ -210,6 +210,7 @@ body[data-mode=trans] #ladder,body[data-mode=trans] .ladhint,body[data-mode=tran
 .gself{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
 .gself li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding-bottom:10px;border-bottom:1px solid var(--line)}
 .gself li:last-child{border-bottom:0;padding-bottom:0}
+.gtag{display:inline-block;margin:0 0 0 8px;padding:1px 7px;border-radius:999px;font:600 11.5px var(--f-body);vertical-align:2px}.gs-t .gtag{align-self:flex-start;margin:2px 0}.gt-ok{background:color-mix(in srgb,var(--t-syn) 16%,transparent);color:var(--t-syn)}.gt-part{background:color-mix(in srgb,var(--t-phr) 18%,transparent);color:var(--t-phr)}.gt-ask{background:color-mix(in srgb,var(--t-ant) 14%,transparent);color:var(--t-ant)}.gt-self{background:var(--line);color:var(--fg)}.gself li.gs-ask{background:color-mix(in srgb,var(--t-ant) 5%,transparent);border-radius:8px;padding:8px}
 .gs-t{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1 1 200px}.gs-t span{color:var(--accent);font-size:14.5px}
 .gs-b{display:flex;gap:4px;flex:none}
 .gs-b button{min-height:38px;padding:4px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);font:14px var(--f-body);cursor:pointer}
@@ -1242,12 +1243,41 @@ function revealTrans(quiet) {
 /* ---------- 作答紀錄與批改：自動檢查（常見錯誤、重點字、大小寫標點、長度）＋依意群自評，換算 4 分 ---------- */
 const tnorm = t => " " + String(t).toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9'\s-]/g, " ").replace(/\s+/g, " ").trim() + " ";
 const stemRe = w => new RegExp("\\b" + w.toLowerCase().split(/\s+/).map(t => { const b = t.length > 4 ? t.replace(/(e|y|ies|es|s)$/, "") : t; return b.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "[a-z]*"; }).join("\\s+") + "\\b");
+/* 意群比對樣式（trans.json 的 ok）：字之間空一格；a/b 擇一；字尾 ? 可省略；!x 後面不能接 x；* 任意字尾；_ 連成多字；~ 中間可隔 0–4 個字、~~ 0–8 個字 */
+const okCache = new Map();
+function okRe(p) {
+  if (okCache.has(p)) return okCache.get(p);
+  const esc1 = w => w.replace(/[.+^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[a-z0-9'-]*").replace(/\?/g, "");
+  let src = "";
+  for (let t of p.trim().split(/\s+/)) {
+    if (t === "~") { src += "(?:\\s+\\S+){0,4}"; continue; }
+    if (t === "~~") { src += "(?:\\s+\\S+){0,8}"; continue; }
+    const neg = t.startsWith("!") && t.length > 1; if (neg) t = t.slice(1);
+    const opt = t.endsWith("?") && t.length > 1; if (opt) t = t.slice(0, -1);
+    const core = t.toLowerCase().split("/").map(a => a.split("_").map(esc1).join("\\s+")).join("|");
+    src += neg ? `(?!\\s+(?:${core}))` : opt ? `(?:\\s+(?:${core}))?` : `\\s+(?:${core})`;
+  }
+  const re = new RegExp(src + "(?=\\s)"); okCache.set(p, re); return re;
+}
+/* 各意群自動判定：對到可接受說法 2；有這一段的常見錯誤 1；都對不到 null（請學生自評） */
+function autoMarks(x, text, errs) {
+  const tn = tnorm(text);
+  return x.seg.map((_, j) => {
+    const bad = errs.some(e => e.seg === j);
+    const hit = ((x.ok || [])[j] || []).some(p => okRe(p).test(tn));
+    return bad ? 1 : hit ? 2 : null;
+  });
+}
+const finalMarks = (x, a) => { const au = autoMarks(x, a.text, autoCheck(x, a.text).errs); return a.m.map((v, j) => v != null ? v : au[j]); };
 function autoCheck(x, text) {
   const tn = tnorm(text), out = [];
-  for (const [wrong, right, why] of x.errs) {
-    const w = tnorm(wrong.split("…")[0]);
-    if (w.trim().split(" ").length >= 2 && tn.includes(w)) out.push({ k: "err", wrong, right, why });
-  }
+  x.errs.forEach(([wrong, right, why], i) => {
+    const w = tnorm(wrong.split("…").sort((a, b) => b.length - a.length)[0]);
+    const one = w.trim().split(" ").length < 2;
+    if (one && w.trim().length < 6) return;   // 單字型錯誤（如 creation）太短的不比對，避免誤判
+    const atStart = /^[A-Z]/.test(wrong) && !/^I\b/.test(wrong);   // 大寫開頭的錯誤寫法只比對句首
+    if (atStart ? tn.startsWith(w) : tn.includes(w)) out.push({ k: "err", wrong, right, why, seg: (x.es || [])[i] });
+  });
   const keys = x.words.map(([w]) => [w, stemRe(w).test(tn)]);
   const mech = [];
   if (/[㐀-鿿]/.test(text)) mech.push("譯文裡還有中文字。");
@@ -1260,6 +1290,7 @@ function autoCheck(x, text) {
 }
 const tstamp = t => { const d = new Date(t); return `${d.getMonth() + 1}/${d.getDate()} ${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`; };
 const tscore = m => m && m.length && m.every(v => v != null) ? Math.round(m.reduce((a, b) => a + b, 0) / (2 * m.length) * 8) / 2 : null;
+const scoreOf = a => curTrans ? tscore(finalMarks(curTrans, a)) : tscore(a.m);
 function transAtts() { const card = out.querySelector(".tq"); const st = tstore(); st.att = st.att || {}; const key = card.dataset.key; st.att[key] = st.att[key] || []; return { st, key, list: st.att[key] }; }
 function submitTrans() {
   const text = (document.getElementById("tDraft").value || "").trim(), msg = document.getElementById("tMsg");
@@ -1274,34 +1305,41 @@ function submitTrans() {
 }
 function renderGrade(i) {
   const { list } = transAtts(), a = list[i], g = document.getElementById("tGrade"); if (!a || !g) return;
-  const x = curTrans, r = autoCheck(x, a.text), sc = tscore(a.m);
+  const x = curTrans, r = autoCheck(x, a.text), au = autoMarks(x, a.text, r.errs), fm = a.m.map((v, j) => v != null ? v : au[j]), sc = tscore(fm);
+  const left = fm.filter(v => v == null).length, nAuto = au.filter((v, j) => v != null && a.m[j] == null).length;
   const MK = [[2, "✓ 對"], [1, "△ 部分"], [0, "✗ 錯"]];
   g.hidden = false; g.dataset.i = i;
-  g.innerHTML = `<div class="gh"><h3>批改：第 ${i + 1} 次作答<span class="taphint">${tstamp(a.t)}</span></h3><span class="gsc" id="tScore">${sc == null ? "自評完成後顯示分數" : `自評 <b>${sc}</b> / 4 分`}</span></div>
+  g.innerHTML = `<div class="gh"><h3>批改：第 ${i + 1} 次作答<span class="taphint">${tstamp(a.t)}</span></h3><span class="gsc" id="tScore">${scoreLabel(fm, au, a.m)}</span></div>
     <p class="tmine">${esc(a.text)}</p>
     <div class="gbox"><h4>自動檢查</h4>
       ${r.errs.length ? `<ul class="terr">${r.errs.map(e => `<li><div><span class="tx">✗</span><s>${esc(e.wrong)}</s></div><div><span class="to">✓</span>${esc(e.right)}</div><p>${esc(e.why)}</p></li>`).join("")}</ul>` : `<p class="gok">沒有發現這題列出的常見錯誤。</p>`}
       ${r.mech.length ? `<ul class="gmech">${r.mech.map(m => `<li>${esc(m)}</li>`).join("")}</ul>` : ""}
       <p class="note" style="margin:8px 0 4px">參考譯法的重點字（有 ✓ 代表你的譯文用到了；用了意思相同的其他字也可以）：</p>
       <div class="gkeys">${r.keys.map(([w, hit]) => `<span class="${hit ? "hit" : "miss"}">${hit ? "✓" : "・"} ${esc(w)}</span>`).join("")}</div>
-      <p class="note" style="margin:8px 0 0">自動檢查只能抓到固定的錯誤和漏字，看不出文法、時態是否通順，所以分數以下面的自評為準。</p></div>
-    <div class="gbox"><h4>對照參考譯法自評</h4><p class="note" style="margin:0 0 8px">每一段意思都翻對了嗎？文法或用字有小錯選「部分」，漏翻或意思錯選「錯」。</p>
-      <ol class="gself">${x.seg.map((sg, j) => `<li><div class="gs-t"><b>${esc(sg[0])}</b><span class="exsen">${esc(sg[1])}</span></div><div class="gs-b" role="group" aria-label="${esc(sg[0])}">${MK.map(([v, l]) => `<button type="button" data-act="tmark" data-s="${j}" data-v="${v}" aria-pressed="${a.m[j] === v}">${l}</button>`).join("")}</div></li>`).join("")}</ol></div>`;
+</div>
+    <div class="gbox"><h4>逐段判分</h4><p class="note" style="margin:0 0 8px">${left ? `系統自動判了 ${nAuto} 段；標「請自評」的 ${left} 段，系統對不到你的寫法（可能是錯，也可能是另一種正確說法），請對照參考說法自己判斷：文法或用字有小錯選「部分」，漏翻或意思錯選「錯」。` : `每一段都自動判好了。覺得系統判得不對，可以直接按按鈕改。`}</p>
+      <ol class="gself">${x.seg.map((sg, j) => { const self = a.m[j] != null, v = fm[j], tag = self ? `<span class="gtag gt-self">自己判定</span>` : au[j] === 2 ? `<span class="gtag gt-ok">自動判定</span>` : au[j] === 1 ? `<span class="gtag gt-part">自動判定：有常見錯誤</span>` : `<span class="gtag gt-ask">請自評</span>`; return `<li class="${v == null ? "gs-ask" : ""}"><div class="gs-t"><b>${esc(sg[0])}</b>${tag}<span class="exsen">${esc(sg[1])}</span></div><div class="gs-b" role="group" aria-label="${esc(sg[0])}">${MK.map(([mv, l]) => `<button type="button" data-act="tmark" data-s="${j}" data-v="${mv}" aria-pressed="${v === mv}">${l}</button>`).join("")}</div></li>`; }).join("")}</ol>
+      <p class="note" style="margin:8px 0 0">自動判定是比對「說法」，看不出整句文法是否通順，分數只是估計；實際考試以閱卷老師的判斷為準。</p></div>`;
+}
+function scoreLabel(fm, au, m) {
+  const sc = tscore(fm), left = fm.filter(v => v == null).length;
+  if (sc == null) return `還有 ${left} 段要自評`;
+  const allSelf = m.every(v => v != null);
+  return `${allSelf ? "自評" : "估計"} <b>${sc}</b> / 4 分`;
 }
 function markTrans(el) {
   const g = document.getElementById("tGrade"), i = +g.dataset.i, { st, list } = transAtts(), a = list[i]; if (!a) return;
   a.m[+el.dataset.s] = +el.dataset.v; lsSet(TKEY, st);
   el.parentNode.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b === el)));
-  const sc = tscore(a.m); document.getElementById("tScore").innerHTML = sc == null ? "自評完成後顯示分數" : `自評 <b>${sc}</b> / 4 分`;
-  renderTransHist();
+  renderGrade(i); renderTransHist();
 }
 function renderTransHist() {
   const { list } = transAtts(), h = document.getElementById("tHist"); if (!h) return;
   if (!list.length) { h.hidden = true; h.innerHTML = ""; return; }
   h.hidden = false;
-  const scores = list.map(a => tscore(a.m)).filter(v => v != null), best = scores.length ? Math.max(...scores) : null;
-  h.innerHTML = `<h3>作答紀錄<span class="taphint">共 ${list.length} 次${best != null ? `・最高自評 ${best} 分` : ""}</span></h3>
-    <ol class="ghist">${list.map((a, i) => ({ a, i })).reverse().map(({ a, i }) => { const sc = tscore(a.m); return `<li><div class="gh-top"><b>第 ${i + 1} 次</b><span class="note">${tstamp(a.t)}</span><span class="gh-sc">${sc == null ? "未自評" : sc + " / 4"}</span></div><p>${esc(a.text)}</p><div class="row"><button class="btn" type="button" data-act="tgrade" data-i="${i}">批改這次</button><button class="btn" type="button" data-act="tdel" data-i="${i}">刪除</button></div></li>`; }).join("")}</ol>`;
+  const scores = list.map(a => scoreOf(a)).filter(v => v != null), best = scores.length ? Math.max(...scores) : null;
+  h.innerHTML = `<h3>作答紀錄<span class="taphint">共 ${list.length} 次${best != null ? `・最高 ${best} 分` : ""}</span></h3>
+    <ol class="ghist">${list.map((a, i) => ({ a, i })).reverse().map(({ a, i }) => { const sc = scoreOf(a); return `<li><div class="gh-top"><b>第 ${i + 1} 次</b><span class="note">${tstamp(a.t)}</span><span class="gh-sc">${sc == null ? "待自評" : sc + " / 4"}</span></div><p>${esc(a.text)}</p><div class="row"><button class="btn" type="button" data-act="tgrade" data-i="${i}">批改這次</button><button class="btn" type="button" data-act="tdel" data-i="${i}">刪除</button></div></li>`; }).join("")}</ol>`;
 }
 function delTransAtt(i) {
   const { st, list } = transAtts(); if (!list[i]) return;
