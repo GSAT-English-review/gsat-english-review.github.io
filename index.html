@@ -210,6 +210,16 @@ body[data-mode=trans] #ladder,body[data-mode=trans] .ladhint,body[data-mode=tran
 .gself{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
 .gself li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding-bottom:10px;border-bottom:1px solid var(--line)}
 .gself li:last-child{border-bottom:0;padding-bottom:0}
+.gtop{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:6px}.gbig{font:700 34px/1 var(--f-head);color:var(--accent)}.gbig small{font:600 15px var(--f-body);color:var(--muted,var(--fg))}
+.grows{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.gr{border:1px solid var(--line);border-radius:10px;padding:0;overflow:hidden;background:var(--surface)}
+.gr-h{display:flex;align-items:center;gap:10px;width:100%;padding:10px 12px;border:0;background:none;color:var(--fg);font:15px var(--f-body);text-align:left;cursor:pointer}
+.gr-i{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#fff;background:var(--rc,var(--t-rel))}
+.gr-ok{--rc:var(--t-syn)}.gr-part{--rc:var(--t-phr)}.gr-bad{--rc:var(--t-ant)}.gr-ask{--rc:var(--t-conf);border-color:var(--t-conf)}
+.gr-z{flex:1}.gr-st{font-size:12.5px;color:var(--muted,var(--fg));opacity:.75}.gr-ask .gr-st{opacity:1;color:var(--t-conf);font-weight:600}
+.gr-err{margin:0 12px 10px 48px;font-size:14px;line-height:1.55}.gr-err s{color:var(--t-ant)}.gr-err b{color:var(--t-syn)}.gr-err span{display:block;font-size:13px;opacity:.8}
+.gr-more{display:none;padding:0 12px 12px 48px}.gr.open .gr-more{display:block}.gr-ref{font-size:14px;margin-bottom:8px}.gr-q{margin:0 0 8px;font-size:13.5px}
+.gother{margin-top:12px;font-size:14px}.gother .gr-err{margin:6px 0}.gfoot{margin-top:10px;font-size:12.5px}
 .gtag{display:inline-block;margin:0 0 0 8px;padding:1px 7px;border-radius:999px;font:600 11.5px var(--f-body);vertical-align:2px}.gs-t .gtag{align-self:flex-start;margin:2px 0}.gt-ok{background:color-mix(in srgb,var(--t-syn) 16%,transparent);color:var(--t-syn)}.gt-part{background:color-mix(in srgb,var(--t-phr) 18%,transparent);color:var(--t-phr)}.gt-ask{background:color-mix(in srgb,var(--t-ant) 14%,transparent);color:var(--t-ant)}.gt-self{background:var(--line);color:var(--fg)}.gself li.gs-ask{background:color-mix(in srgb,var(--t-ant) 5%,transparent);border-radius:8px;padding:8px}
 .gs-t{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1 1 200px}.gs-t span{color:var(--accent);font-size:14.5px}
 .gs-b{display:flex;gap:4px;flex:none}
@@ -1305,27 +1315,24 @@ function submitTrans() {
 }
 function renderGrade(i) {
   const { list } = transAtts(), a = list[i], g = document.getElementById("tGrade"); if (!a || !g) return;
-  const x = curTrans, r = autoCheck(x, a.text), au = autoMarks(x, a.text, r.errs), fm = a.m.map((v, j) => v != null ? v : au[j]), sc = tscore(fm);
-  const left = fm.filter(v => v == null).length, nAuto = au.filter((v, j) => v != null && a.m[j] == null).length;
-  const MK = [[2, "✓ 對"], [1, "△ 部分"], [0, "✗ 錯"]];
+  const x = curTrans, r = autoCheck(x, a.text), au = autoMarks(x, a.text, r.errs), fm = a.m.map((v, j) => v != null ? v : au[j]);
+  const MK = [[2, "✓ 對"], [1, "△ 部分"], [0, "✗ 錯"]], IC = { 2: "✓", 1: "△", 0: "✗" }, CL = { 2: "ok", 1: "part", 0: "bad" };
+  const other = r.errs.filter(e => e.seg == null);
   g.hidden = false; g.dataset.i = i;
-  g.innerHTML = `<div class="gh"><h3>批改：第 ${i + 1} 次作答<span class="taphint">${tstamp(a.t)}</span></h3><span class="gsc" id="tScore">${scoreLabel(fm, au, a.m)}</span></div>
+  const errHtml = e => `<div class="gr-err"><s>${esc(e.wrong)}</s> → <b>${esc(e.right)}</b><span>${esc(e.why)}</span></div>`;
+  g.innerHTML = `<div class="gtop"><div class="gbig" id="tScore">${scoreLabel(fm, au, a.m)}</div><span class="note">第 ${i + 1} 次作答・${tstamp(a.t)}</span></div>
     <p class="tmine">${esc(a.text)}</p>
-    <div class="gbox"><h4>自動檢查</h4>
-      ${r.errs.length ? `<ul class="terr">${r.errs.map(e => `<li><div><span class="tx">✗</span><s>${esc(e.wrong)}</s></div><div><span class="to">✓</span>${esc(e.right)}</div><p>${esc(e.why)}</p></li>`).join("")}</ul>` : `<p class="gok">沒有發現這題列出的常見錯誤。</p>`}
-      ${r.mech.length ? `<ul class="gmech">${r.mech.map(m => `<li>${esc(m)}</li>`).join("")}</ul>` : ""}
-      <p class="note" style="margin:8px 0 4px">參考譯法的重點字（有 ✓ 代表你的譯文用到了；用了意思相同的其他字也可以）：</p>
-      <div class="gkeys">${r.keys.map(([w, hit]) => `<span class="${hit ? "hit" : "miss"}">${hit ? "✓" : "・"} ${esc(w)}</span>`).join("")}</div>
-</div>
-    <div class="gbox"><h4>逐段判分</h4><p class="note" style="margin:0 0 8px">${left ? `系統自動判了 ${nAuto} 段；標「請自評」的 ${left} 段，系統對不到你的寫法（可能是錯，也可能是另一種正確說法），請對照參考說法自己判斷：文法或用字有小錯選「部分」，漏翻或意思錯選「錯」。` : `每一段都自動判好了。覺得系統判得不對，可以直接按按鈕改。`}</p>
-      <ol class="gself">${x.seg.map((sg, j) => { const self = a.m[j] != null, v = fm[j], tag = self ? `<span class="gtag gt-self">自己判定</span>` : au[j] === 2 ? `<span class="gtag gt-ok">自動判定</span>` : au[j] === 1 ? `<span class="gtag gt-part">自動判定：有常見錯誤</span>` : `<span class="gtag gt-ask">請自評</span>`; return `<li class="${v == null ? "gs-ask" : ""}"><div class="gs-t"><b>${esc(sg[0])}</b>${tag}<span class="exsen">${esc(sg[1])}</span></div><div class="gs-b" role="group" aria-label="${esc(sg[0])}">${MK.map(([mv, l]) => `<button type="button" data-act="tmark" data-s="${j}" data-v="${mv}" aria-pressed="${v === mv}">${l}</button>`).join("")}</div></li>`; }).join("")}</ol>
-      <p class="note" style="margin:8px 0 0">自動判定是比對「說法」，看不出整句文法是否通順，分數只是估計；實際考試以閱卷老師的判斷為準。</p></div>`;
+    <ol class="grows">${x.seg.map((sg, j) => { const v = fm[j], self = a.m[j] != null, eh = r.errs.filter(e => e.seg === j);
+      return `<li class="gr gr-${v == null ? "ask open" : CL[v]}"><button class="gr-h" type="button" data-act="tsegtog" aria-expanded="${v == null}"><span class="gr-i">${v == null ? "?" : IC[v]}</span><span class="gr-z">${esc(sg[0])}</span><span class="gr-st">${v == null ? "請你判斷" : self ? "你改過" : "改"}</span></button>
+        ${eh.map(errHtml).join("")}
+        <div class="gr-more"><div class="gr-ref">參考說法：<span class="exsen">${esc(sg[1])}</span></div>${v == null ? `<p class="gr-q">系統對不到你這段的寫法。對照參考說法，你這段翻得如何？</p>` : ""}<div class="gs-b" role="group" aria-label="${esc(sg[0])}">${MK.map(([mv, l]) => `<button type="button" data-act="tmark" data-s="${j}" data-v="${mv}" aria-pressed="${v === mv}">${l}</button>`).join("")}</div></div></li>`; }).join("")}</ol>
+    ${other.length || r.mech.length ? `<div class="gother"><b>其他提醒</b>${other.map(errHtml).join("")}${r.mech.length ? `<ul class="gmech">${r.mech.map(m => `<li>${esc(m)}</li>`).join("")}</ul>` : ""}</div>` : ""}
+    <p class="note gfoot">分數是系統比對「說法」估出來的，看不出整句文法是否通順；覺得判錯了，點那一段就能改。</p>`;
 }
 function scoreLabel(fm, au, m) {
   const sc = tscore(fm), left = fm.filter(v => v == null).length;
-  if (sc == null) return `還有 ${left} 段要自評`;
-  const allSelf = m.every(v => v != null);
-  return `${allSelf ? "自評" : "估計"} <b>${sc}</b> / 4 分`;
+  if (sc == null) return `<small>還差 ${left} 段要你判斷</small>`;
+  return `<b>${sc}</b><small> / 4 分</small>`;
 }
 function markTrans(el) {
   const g = document.getElementById("tGrade"), i = +g.dataset.i, { st, list } = transAtts(), a = list[i]; if (!a) return;
@@ -1809,6 +1816,7 @@ function onAct(a, el) {
   if (a === "tq") { showTransItem(el.dataset.y, el.dataset.n); return; }
   if (a === "treveal") { revealTrans(); return; }
   if (a === "tsubmit") { submitTrans(); return; }
+  if (a === "tsegtog") { const li = el.closest(".gr"); const o = li.classList.toggle("open"); el.setAttribute("aria-expanded", String(o)); return; }
   if (a === "tmark") { markTrans(el); return; }
   if (a === "tgrade") { renderGrade(+el.dataset.i); document.getElementById("tGrade").scrollIntoView({ block: "start" }); return; }
   if (a === "tdel") { delTransAtt(+el.dataset.i); return; }
