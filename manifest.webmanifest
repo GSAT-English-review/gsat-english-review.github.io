@@ -1,7 +1,7 @@
 {
-  "name": "學測七千單字查詢",
-  "short_name": "七千單字",
-  "description": "大考中心高中英文參考詞彙表 Level 1–6：級別、詞義、例句、相關字、字根與單字本複習。",
+  "name": "英霸 Wordloom",
+  "short_name": "英霸",
+  "description": "搶救學測大作戰！七千單字查詢、歷年翻譯回顧、聯想積木與單字本複習。",
   "lang": "zh-Hant-TW",
   "start_url": "./",
   "scope": "./",
