@@ -434,7 +434,7 @@ button.part:hover{border-color:var(--accent)}
 <body>
 <div class="wrap">
   <header>
-    <h1><a href="./" id="homeLink">學測七千單字查詢</a></h1>
+    <h1><a href="./" id="homeLink">搶救學測大作戰！</a></h1>
     <div class="ladder" id="ladder" role="group" aria-label="各級單字表"></div>
     <p class="ladhint">點 L1–L6 看該級完整單字表，點「片語」看學測常考片語</p>
     <div class="tools">
@@ -903,7 +903,7 @@ out.addEventListener("click", ev => {
 
 
 /* ---------- 入口頁：七千單字查詢／歷年翻譯回顧 ---------- */
-const MODE_TITLE = { portal: "學測英文複習", vocab: "學測七千單字查詢", trans: "歷年翻譯回顧", blocks: "聯想積木" };
+const MODE_TITLE = { portal: "搶救學測大作戰！", vocab: "學測七千單字查詢", trans: "歷年翻譯回顧", blocks: "聯想積木" };
 function setMode(m) { document.body.dataset.mode = m; const h = document.getElementById("homeLink"); if (h && h.textContent !== MODE_TITLE[m]) h.textContent = MODE_TITLE[m]; }
 function showPortal(opts = {}) {
   nav({ v: "portal" }, location.pathname + location.search, opts.nopush ? opts : {});
