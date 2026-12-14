@@ -1,7 +1,7 @@
 {
   "name": "英霸 Wordloom",
   "short_name": "英霸",
-  "description": "搶救學測大作戰！七千單字查詢、歷年翻譯回顧、聯想積木與單字本複習。",
+  "description": "學測英文複習：七千單字查詢、歷年翻譯回顧、聯想積木與單字本複習。",
   "lang": "zh-Hant-TW",
   "start_url": "./",
   "scope": "./",

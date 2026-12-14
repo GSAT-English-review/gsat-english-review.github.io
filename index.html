@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="大考中心高中英文參考詞彙表 Level 1–6 共 6,371 詞條：級別、一字多義、例句、相關字、字根，還能存單字本用字卡複習。">
-<meta property="og:title" content="英霸 Wordloom｜搶救學測大作戰！">
+<meta property="og:title" content="英霸 Wordloom｜學測英文複習">
 <meta property="og:description" content="學測英文複習：七千單字查詢、歷年翻譯回顧、聯想積木。">
 <meta name="theme-color" content="#1d5a6b">
 <link rel="manifest" href="manifest.webmanifest">
@@ -909,7 +909,7 @@ function showPortal(opts = {}) {
   nav({ v: "portal" }, location.pathname + location.search, opts.nopush ? opts : {});
   session = null; backTo = null; zhBack = null; setView("portal"); markLevel(""); q.value = ""; hideSugg(); seq++;
   const n = Object.keys(book).filter(k => IDX.has(k)).length, due = dueKeys().length;
-  out.innerHTML = `<p class="pslogan">搶救學測大作戰！</p><div class="portal">
+  out.innerHTML = `<div class="portal">
     <button class="pcard pv" type="button" data-act="go-vocab"><span class="pk">7000</span><span class="pt">七千單字查詢</span><span class="pd">Level 1–6 單字與 591 個學測常考片語：詞義、例句、相關字、歷屆試題出處，還有單字本與字卡複習。</span>${n ? `<span class="ps">單字本 ${n} 個字${due ? `・今天要複習 ${due} 個` : ""}</span>` : ""}<span class="pgo">進入 →</span></button>
     <button class="pcard ptr" type="button" data-act="go-trans"><span class="pk">Translation</span><span class="pt">歷年翻譯回顧</span><span class="pd">108–115 學測中譯英 16 題：先自己試著翻，再看參考譯法、逐段拆解、文法重點和常見錯誤。</span><span class="pgo">進入 →</span></button>
     <button class="pcard pbk" type="button" data-act="go-blocks"><span class="pk">Blocks</span><span class="pt">聯想積木</span><span class="pd">從一個字開始，把你聯想到的同義字、反義字、衍生字、片語、搭配詞一塊一塊接上去，拼出自己的單字網。</span>${bkCount() ? `<span class="ps">已經拼了 ${bkCount()} 組</span>` : ""}<span class="pgo">開始拼 →</span></button>
