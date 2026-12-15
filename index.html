@@ -196,8 +196,8 @@ body[data-mode=trans] #ladder,body[data-mode=trans] .ladhint,body[data-mode=tran
 .tst{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
 .tst li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;align-items:baseline;padding:8px 10px;border-left:4px solid var(--rc);border-radius:6px;background:color-mix(in srgb,var(--rc) 7%,var(--surface))}
 .tst .rt{font-weight:700;font-size:13.5px;color:var(--rc);white-space:nowrap}
-.tst .re{font-family:var(--f-head);font-size:16px;overflow-wrap:anywhere}
-.tst .rn{font-size:13.5px;color:var(--muted);line-height:1.55}
+.tst .re{font-family:var(--f-head);font-size:16px;overflow-wrap:break-word;min-width:0}
+.tst .rn{grid-column:2;font-size:13.5px;color:var(--muted);line-height:1.55}
 #tGrade,#tHist{display:flex;flex-direction:column;gap:12px}#tGrade[hidden],#tHist[hidden]{display:none}
 .gh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 12px}.gh h3{margin:0}
 .gsc{font-size:14px;color:var(--muted)}.gsc b{font:700 22px var(--f-head);color:var(--accent)}
