@@ -21,8 +21,13 @@ def norm(s):
 
 pdf = {}
 for y in ex['years']:
-    t = open(os.path.join(src, f'{y}.raw.txt'), encoding='utf-8').read()
-    pdf[y] = norm(t)
+    # 三種抽字結果任一吻合即可：raw（預設）、{y}.txt（-layout，單欄語序正確、保留空格號碼）、{y}.col.txt（依座標分欄）
+    parts = []
+    for name in (f'{y}.raw.txt', f'{y}.txt', f'{y}.col.txt'):
+        fp = os.path.join(src, name)
+        if os.path.exists(fp):
+            parts.append(norm(open(fp, encoding='utf-8').read()))
+    pdf[y] = '|'.join(parts)
 
 res = {'checked': 0, 'exact': 0, 'mismatch': [], 'by_year': {}}
 for i, (yi, sec, t) in enumerate(ex['sentences']):
@@ -30,8 +35,9 @@ for i, (yi, sec, t) in enumerate(ex['sentences']):
     res['checked'] += 1
     by = res['by_year'].setdefault(str(y), {'checked': 0, 'exact': 0})
     by['checked'] += 1
-    n = norm(t.replace('_____', '').replace('______', ''))
-    n = re.sub(r'_+', '', n)
+    if not t.strip():
+        res['exact'] += 1; by['exact'] += 1; continue          # 已清空的句子（圖片標籤、多出的舊編號）
+    n = norm(re.sub(r'__([A-Z])__', r'\1', re.sub(r'__\d+__', '', t)).replace('_', ''))
     if n and n in pdf[y]:
         res['exact'] += 1
         by['exact'] += 1

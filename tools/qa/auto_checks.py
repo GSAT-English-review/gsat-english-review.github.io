@@ -677,6 +677,8 @@ def exam_checks(ex, raw_keys, only):
                      'exams.json 只記年度與大題，沒有題號，無法依題號回查原卷；「題號對應」無法驗證', 'high', check='X01'))
         for i, s in enumerate(S):
             y, sec, t = s
+            if not t.strip():
+                continue                                   # 已清空的句子（圖片標籤、重建後多出的舊編號）
             if not (0 <= y < len(years)) or not (0 <= sec < len(secs)):
                 R.append(rec('(exams.json)', '-', f'sentence#{i}', json.dumps(s, ensure_ascii=False), 'exam_bad_index', 'Critical', '年度或大題索引超出範圍', 'high', check='X02'))
             # PDF 抽字殘留：句中出現孤立的行號／頁碼
@@ -695,7 +697,7 @@ def exam_checks(ex, raw_keys, only):
         R.append(rec('(exams.json)', '-', 'sentences', f'{nb} 句', 'exam_cloze_blank_display', 'Minor',
                      f'綜合測驗／文意選填的空格在 exams.json 裡是裸數字（例：my father cared 40 about…），共 {nb} 句；網頁直接顯示，學生可能看不懂。題號資訊其實就在這裡，可改顯示成「__40__」', 'high', check='X10'))
         # 重複句
-        c = Counter((s[0], s[2]) for s in S)
+        c = Counter((s[0], s[2]) for s in S if s[2].strip())
         for (y, t), n in c.items():
             if n > 1:
                 R.append(rec('(exams.json)', years[y], 'sentence', t, 'exam_duplicate_sentence', 'Minor', f'同年度同一句出現 {n} 次', 'high', check='X06'))

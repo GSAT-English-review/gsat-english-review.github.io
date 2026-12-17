@@ -1,0 +1,44 @@
+{
+ "auto_definite": {
+  "E03 duplicate_example": 50,
+  "R03 self_reference": 3,
+  "R06 relation_type": 1,
+  "X01 exam_no_question_number": 1,
+  "X06 exam_duplicate_sentence": 1,
+  "X10 exam_cloze_blank_display": 1
+ },
+ "auto_uncertain": {
+  "C05 cross_level_duplicate": 1,
+  "E02 example_missing_target": 11,
+  "E04 example_length": 6,
+  "L01 level_anomaly": 43,
+  "R03b homograph_self_link": 7,
+  "S01 shared_root_labeled_synonym": 14,
+  "S02 synonym_pos_mismatch": 101,
+  "S03 synonym_gloss_no_overlap": 2278,
+  "S04 derivative_no_morph_base": 58,
+  "S06 confusable_dissimilar": 73,
+  "S08 relation_asymmetric": 426,
+  "S09 compound_labeled_derivative": 129,
+  "S10 compound_type_unsupported": 1,
+  "T06 root_family_no_shared_part": 390,
+  "T07 root_split_mismatch": 22,
+  "T08 root_family_affix_only": 76,
+  "X03 exam_bare_number": 9,
+  "X05 exam_text_fragment": 5,
+  "X08 exam_index_no_match": 6,
+  "X09 exam_lemma_ambiguity": 1
+ },
+ "xcheck": {
+  "例句沒用到該字": 35,
+  "例句重複": 50,
+  "例句長度": 37,
+  "字根格式": 229,
+  "相關字": 10,
+  "相關字中文與該字詞義無交集": 174,
+  "相關字類型": 4,
+  "簡體字": 743,
+  "衍生字不像衍生": 182,
+  "類型不一致": 554
+ }
+}
