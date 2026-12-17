@@ -68,7 +68,7 @@ v. 占（比例） | account for + 百分比／比例：Women account for 60% of
 accuse sb of | P
 v. 指控某人；指責某人 | accuse sb of + N／V-ing；被動 be accused of；易混淆：charge sb with 也是「控告」，介系詞不同
 例: The manager accused the clerk of stealing money from the cash register. | 經理指控那名店員從收銀機偷錢。
-相關: charge sb with(同義字,控告) / blame sb for(同義字,責怪) / accusation(相關字,指控)
+相關: charge sb with(同義字,控告) / blame sb for(易混淆字,責怪) / accusation(相關字,指控)
 
 adapt to | P
 v. 適應 | adapt (oneself) to + N／V-ing（to 是介系詞）；= adjust to；易混淆：adopt 採用、領養
@@ -168,7 +168,7 @@ prep. 由於；因為⋯的結果 | as a result of + N／V-ing（原因）；= b
 as a whole | P
 adv. 整體而言；全部 | 常放在名詞後：society as a whole（整個社會）；也可放句首；= overall
 例: The plan may have some problems, but as a whole, it is quite practical. | 這個計畫或許有些問題，但整體而言相當可行。
-相關: on the whole(同義字,大體上) / overall(同義字,整體的) / in general(相關字,一般來說)
+相關: on the whole(易混淆字,大體上) / overall(同義字,整體的) / in general(相關字,一般來說)
 
 as far as | P
 conj. 就⋯而言；到⋯的程度 | as far as + 子句：as far as I know（據我所知）、as far as sth is concerned（就某事而言）；也可指距離「遠到⋯」
@@ -345,7 +345,7 @@ adj. 專心於；全神貫注於 | be absorbed in + N／V-ing；= be lost in, co
 be accompanied by | P
 adj. 由⋯陪同；伴隨著 | be accompanied by + N（人或事物）；主動 accompany sb 陪伴某人（不加 with）
 例: Children under twelve must be accompanied by an adult in the swimming pool. | 十二歲以下的兒童在游泳池必須由大人陪同。
-相關: go with(同義字,伴隨) / escort(同義字,護送) / accompany(相關字,陪伴；伴奏)
+相關: go with(同義字,伴隨) / escort(相關字,護送) / accompany(相關字,陪伴；伴奏)
 
 be accustomed to | P
 adj. 習慣於 | be／get accustomed to + N／V-ing（to 是介系詞）；= be used to；易錯：不可接原形動詞
@@ -1950,7 +1950,7 @@ v. 幫忙 | lend (sb) a hand with + N；lend a hand + (in) V-ing；= help out、
 let alone | P
 conj. 更別說；遑論 | 用在否定句後：S + 否定 ..., let alone + N／原形V；= not to mention、much less；易錯：let alone 前面多為否定句，後接更難或更不可能的事
 例: He can't even ride a bicycle, let alone drive a car. | 他連腳踏車都不會騎，更別說開車了。
-相關: not to mention(同義字,更不用說) / much less(同義字,更不用說) / still less(同義字,更別提) / leave alone(易混淆字,不打擾)
+相關: not to mention(易混淆字,更不用說) / much less(同義字,更不用說) / still less(同義字,更別提) / leave alone(易混淆字,不打擾)
 
 let go of | P
 v. 放手；鬆開 | let go of + N；= release；也可說 let sb／sth go
@@ -1981,7 +1981,7 @@ v. 照顧；照料 | look after + N；= take care of、care for；易錯：look 
 look back on | P
 v. 回顧；回想 | look back on + N（one's childhood／school days）；= recall、reflect on
 例: When I look back on my high school days, I remember the friends who supported me. | 回想高中時光，我記得那些支持我的朋友。
-相關: recall(同義字,回想) / reflect on(同義字,反思) / look ahead(反義字,展望未來) / look forward to(易混淆字,期待)
+相關: recall(同義字,回想) / reflect on(同義字,反思) / look ahead(反義字,展望未來) / look forward to(反義字,期待)
 
 look down on | P
 v. 瞧不起；輕視 | look down on + 人；= despise、look down upon
@@ -2741,7 +2741,7 @@ v. 成功做到 | succeed in + N／V-ing；易錯：不可寫 succeed to V（suc
 such as | P
 prep. 例如；像是 | such as + N（舉例，接在名詞之後）；= like；易混淆：for example 可放句首並加逗號，such as 不可放句首單獨使用
 例: Taiwan is famous for its night market snacks, such as stinky tofu and bubble tea. | 台灣以夜市小吃聞名，例如臭豆腐和珍珠奶茶。
-相關: for example(易混淆字,例如) / like(同義字,像是) / including(同義字,包括) / for instance(同義字,例如)
+相關: for example(易混淆字,例如) / like(同義字,像是) / including(同義字,包括) / for instance(易混淆字,例如)
 
 suffer from | P
 v. 受⋯之苦；罹患 | suffer from + 疾病／問題（持續性）；易混淆：suffer + 損失（不加 from）：suffer heavy losses

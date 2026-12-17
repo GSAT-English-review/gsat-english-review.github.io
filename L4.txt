@@ -724,7 +724,7 @@ n. 候選人；應試者 | a candidate for 某職位的候選人
 capacity | L4
 n. 容量；能力；身分 | have a capacity for 有⋯的能力；seating capacity 座位數；in one's capacity as 以⋯的身分
 例: The stadium has a seating capacity of forty thousand people. | 這座體育場可容納四萬名觀眾。
-相關: capable(衍生字,有能力的) / ability(同義字,能力) / volume(同義字,容積) / capability(衍生字,能力)
+相關: capable(衍生字,有能力的) / ability(同義字,能力) / volume(同義字,容積) / capability(易混淆字,能力)
 字根: cap(拿；容納) + -acity(名詞字尾) | 能容納的量 | capable, capture
 
 cape | L4
@@ -1064,7 +1064,7 @@ n. 專心；集中；濃度 | lose concentration 分心；concentration camp 集
 concept | L4
 n. 概念；觀念 | the concept of 某事的概念
 例: It took me a long time to understand the concept of gravity. | 我花了很久才理解重力的概念。
-相關: conception(衍生字,構想) / conceptual(衍生字,概念的) / idea(同義字,想法) / notion(同義字,觀念)
+相關: conception(同義字,構想) / conceptual(衍生字,概念的) / idea(同義字,想法) / notion(同義字,觀念)
 字根: con-(完全) + cept(拿取) | 在心中完全掌握的東西 | accept, except
 
 concerning | L4
@@ -1160,7 +1160,7 @@ conservative | L4
 adj. 保守的；守舊的 | conservative views 保守的觀點
 n. 保守的人 |
 例: My grandparents have rather conservative ideas about marriage. | 我祖父母對婚姻的觀念相當保守。
-相關: conserve(衍生字,保存) / conservation(衍生字,保育) / traditional(同義字,傳統的) / liberal(反義字,開明的)
+相關: conserve(衍生字,保存) / conservation(易混淆字,保育) / traditional(同義字,傳統的) / liberal(反義字,開明的)
 字根: con-(完全) + serv(保存) + -ative(形容詞字尾) | 完整保存舊有的 | preserve, reserve
 
 consist | L4
@@ -1836,7 +1836,7 @@ v. 解散；解僱；不予考慮 | dismiss a class 下課；dismiss sb. from a 
 disorder | L4
 n. 混亂；失調；疾病 | eating disorder 飲食失調；in disorder 雜亂無章
 例: After the party, the living room was in complete disorder. | 派對過後，客廳一片凌亂。
-相關: order(反義字,秩序) / chaos(同義字,混亂) / mess(同義字,凌亂) / illness(同義字,疾病)
+相關: order(衍生字,秩序) / chaos(同義字,混亂) / mess(同義字,凌亂) / illness(同義字,疾病)
 
 dispute | L4
 n. 爭論；糾紛 | in dispute 爭論中；a dispute over 對⋯的糾紛
@@ -2303,7 +2303,7 @@ n. 擴張；擴大；膨脹 |
 experimental | L4
 adj. 實驗的；實驗性的 | experimental music 實驗音樂
 例: The new medicine is still at an experimental stage. | 這種新藥仍處於實驗階段。
-相關: experiment(衍生字,實驗) / trial(同義字,試驗的) / test(同義字,測試) / scientific(相關字,科學的)
+相關: experiment(衍生字,實驗) / trial(相關字,試驗的) / test(相關字,測試) / scientific(相關字,科學的)
 
 explanation | L4
 n. 解釋；說明 | give an explanation for 對⋯提出解釋
@@ -3034,7 +3034,7 @@ adj. 完全相同的；同一的 | be identical to／with 與⋯完全相同；i
 identification/ID | L4
 n. 身分證明；識別；認同 | identification card／ID card 身分證；identification with 對⋯的認同
 例: Please show your identification before entering the exam room. | 進入考場前請出示身分證明。
-相關: identify(衍生字,辨認) / identity(複合字,身分) / passport(相關字,護照) / recognition(同義字,識別)
+相關: identify(衍生字,辨認) / identity(衍生字,身分) / passport(相關字,護照) / recognition(同義字,識別)
 字根: ident(相同) + -fic(做) + -ation(名詞字尾) | 確認某人就是同一人 | identity, identical
 
 identify | L4
@@ -3189,7 +3189,7 @@ v. 感染；傳染 | be infected with 感染了⋯
 infection | L4
 n. 感染；傳染病 | an ear infection 耳朵感染；risk of infection 感染風險
 例: Washing your hands often can help prevent infection. | 常洗手有助於預防感染。
-相關: infect(衍生字,感染) / infectious(衍生字,傳染的) / disease(同義字,疾病) / contagious(同義字,接觸傳染的)
+相關: infect(衍生字,感染) / infectious(衍生字,傳染的) / disease(同義字,疾病) / contagious(相關字,接觸傳染的)
 字根: in-(進入) + fect(做) + -ion(名詞字尾) | 病菌進入作用 | infect, affection
 
 inflation | L4
@@ -3468,7 +3468,7 @@ itch | L4
 v. 發癢；渴望 | be itching to V 渴望做⋯
 n. 癢 | have an itch 發癢
 例: The mosquito bites on my leg itch terribly. | 我腿上被蚊子叮的地方癢得要命。
-相關: itchy(衍生字,癢的) / scratch(相關字,抓) / rash(相關字,疹子) / eager(同義字,渴望的)
+相關: itchy(衍生字,癢的) / scratch(相關字,抓) / rash(相關字,疹子) / eager(相關字,渴望的)
 
 jealousy | L4
 n. 嫉妒；吃醋 | out of jealousy 出於嫉妒
@@ -3964,7 +3964,7 @@ v. 激發；激勵；成為⋯的動機 | motivate sb to V 激勵某人做⋯；
 motivation | L4
 n. 動機；積極性；誘因 | lack motivation 缺乏動力；motivation to V 做⋯的動力
 例: Many students lose motivation after the exam is over. | 許多學生在考試結束後就失去動力。
-相關: motivate(衍生字,激勵) / motive(同義字,動機) / incentive(同義字,誘因) / drive(同義字,幹勁)
+相關: motivate(衍生字,激勵) / motive(衍生字,動機) / incentive(同義字,誘因) / drive(同義字,幹勁)
 字根: mot(動) + -iv + -ation(名詞字尾) | 讓人行動的力量 | motion, emotion
 
 mountainous | L4
@@ -4302,7 +4302,7 @@ n. 氧；氧氣 | oxygen mask 氧氣面罩
 p.m./pm/P.M./PM | L4
 adv. 午後（中午十二點到午夜） | 放在時間後：3 p.m. 下午三點；9 p.m. 晚上九點（不與 o'clock 連用）
 例: The school bus leaves at 4:30 p.m. every day. | 校車每天下午四點半出發。
-相關: a.m.(相關字,上午) / afternoon(同義字,下午) / evening(相關字,晚上) / noon(相關字,中午)
+相關: a.m.(相關字,上午) / afternoon(相關字,下午) / evening(相關字,晚上) / noon(相關字,中午)
 字根: post(在⋯之後) + meridiem(正午) | 拉丁文 post meridiem 的縮寫 | postpone, a.m.
 
 pace | L4
@@ -5248,7 +5248,7 @@ revision | L4
 n. 修訂；修改 | make revisions to 修訂⋯
 n. 複習（英式用法） |
 例: The teacher asked me to make a few revisions to my report. | 老師要求我對報告做些修改。
-相關: revise(衍生字,修改) / correction(同義字,更正) / edit(同義字,編輯) / review(同義字,複習)
+相關: revise(衍生字,修改) / correction(同義字,更正) / edit(相關字,編輯) / review(同義字,複習)
 字根: re-(再) + vis(看) + -ion(名詞字尾) | 再看一次 | revise, vision
 
 revolution | L4

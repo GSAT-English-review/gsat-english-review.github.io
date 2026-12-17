@@ -108,7 +108,7 @@ n. 建議；勸告（不可數） | a piece of advice 一則建議；take one's 
 advise | L3
 v. 建議；勸告 | advise sb to V 建議某人做⋯；advise that S (should) V
 例: The doctor advised me to drink more water and sleep earlier. | 醫生建議我多喝水、早點睡。
-相關: advice(衍生字,建議〔名詞〕) / adviser(衍生字,顧問) / suggest(同義字,建議) / recommend(同義字,推薦)
+相關: advice(易混淆字,建議〔名詞〕) / adviser(衍生字,顧問) / suggest(同義字,建議) / recommend(同義字,推薦)
 
 adviser/advisor | L3
 n. 顧問；指導老師 | a financial adviser 理財顧問；an academic adviser 指導教授
@@ -119,7 +119,7 @@ affect | L3
 v. 影響 | be affected by 受⋯影響；affect + 受詞（不加 on）
 v. 感動 | be deeply affected 深受感動
 例: Using your phone late at night can affect the quality of your sleep. | 深夜使用手機會影響睡眠品質。
-相關: effect(易混淆字,影響〔名詞〕) / influence(同義字,影響) / affection(衍生字,喜愛) / have an effect on(片語,對⋯有影響)
+相關: effect(易混淆字,影響〔名詞〕) / influence(同義字,影響) / affection(易混淆字,喜愛) / have an effect on(片語,對⋯有影響)
 
 afford | L3
 v. 負擔得起；買得起 | can afford to V 負擔得起⋯；can't afford sth 買不起
@@ -202,13 +202,13 @@ appreciate | L3
 v. 感激 | appreciate + 事物／V-ing（不接人）；I'd appreciate it if 如果⋯我會很感激
 v. 欣賞；了解 | appreciate art 欣賞藝術
 例: I really appreciate your help with my English homework. | 很感謝你幫我做英文作業。
-相關: appreciation(衍生字,感激；欣賞) / grateful(同義字,感激的) / thank(同義字,感謝) / value(同義字,重視)
+相關: appreciation(衍生字,感激；欣賞) / grateful(相關字,感激的) / thank(同義字,感謝) / value(同義字,重視)
 
 approach | L3
 v. 接近；靠近 | approach + 受詞（不加 to）
 n. 方法；途徑 | an approach to + N／V-ing ⋯的方法
 例: As the exam approaches, students spend more time in the library. | 隨著考試接近，學生花更多時間待在圖書館。
-相關: approachable(衍生字,平易近人的) / method(同義字,方法) / way(同義字,方法) / near(同義字,接近)
+相關: approachable(衍生字,平易近人的) / method(同義字,方法) / way(同義字,方法) / near(相關字,接近)
 
 approve | L3
 v. 贊成；認可 | approve of 贊成⋯
@@ -322,7 +322,7 @@ awake | L3
 adj. 醒著的 | stay awake 保持清醒；wide awake 完全清醒
 v. 醒來；喚醒 | 三態 awake／awoke／awoken
 例: I drank coffee to stay awake while studying for the exam. | 我喝咖啡讓自己在準備考試時保持清醒。
-相關: wake(同義字,醒來) / asleep(反義字,睡著的) / awaken(衍生字,喚醒) / alert(同義字,警覺的)
+相關: wake(衍生字,醒來) / asleep(反義字,睡著的) / awaken(衍生字,喚醒) / alert(同義字,警覺的)
 
 awaken | L3
 v. 喚醒；使覺醒 | awaken sb to sth 使某人意識到⋯
@@ -528,7 +528,7 @@ bless | L3
 v. 保佑；祝福 | God bless you. 願上帝保佑你；Bless you!（對打噴嚏的人說）
 v. 使有幸擁有 | be blessed with 有幸擁有⋯
 例: She is blessed with a loving family and good friends. | 她很幸運擁有充滿愛的家庭和好朋友。
-相關: blessing(衍生字,祝福) / curse(反義字,詛咒) / pray(相關字,祈禱) / fortunate(同義字,幸運的)
+相關: blessing(衍生字,祝福) / curse(反義字,詛咒) / pray(相關字,祈禱) / fortunate(相關字,幸運的)
 
 blouse | L3
 n. 女用襯衫 | a silk blouse 絲質女襯衫
@@ -1438,7 +1438,7 @@ detail | L3
 n. 細節 | in detail 詳細地；pay attention to details 注意細節
 v. 詳述 | detail a plan 詳述計畫
 例: Please explain your plan in detail. | 請詳細說明你的計畫。
-相關: detailed(衍生字,詳細的) / particular(同義字,細節) / specific(相關字,具體的) / in detail(片語,詳細地)
+相關: detailed(衍生字,詳細的) / particular(相關字,細節) / specific(相關字,具體的) / in detail(片語,詳細地)
 
 determine | L3
 v. 決定；下定決心 | be determined to V 決心要⋯；determine to V 決定⋯
@@ -1799,7 +1799,7 @@ envy | L3
 v. 羨慕；嫉妒 | envy sb sth 羨慕某人的⋯
 n. 羨慕；嫉妒 | be green with envy 非常嫉妒；the envy of 被⋯羨慕的對象
 例: I envy my sister for her ability to speak three languages. | 我羨慕姊姊會說三種語言。
-相關: envious(衍生字,羨慕的) / jealous(同義字,嫉妒的) / jealousy(同義字,嫉妒) / admire(相關字,欽佩)
+相關: envious(衍生字,羨慕的) / jealous(相關字,嫉妒的) / jealousy(同義字,嫉妒) / admire(相關字,欽佩)
 
 erase | L3
 v. 擦掉；抹去 | erase sth from 從⋯抹去
@@ -2083,7 +2083,7 @@ fond | L3
 adj. 喜歡的；喜愛的 | be fond of + N／V-ing 喜歡⋯
 adj. 溫馨的；深情的 | fond memories 美好的回憶
 例: My grandfather is fond of growing vegetables in his garden. | 爺爺喜歡在他的花園種菜。
-相關: fondness(衍生字,喜愛) / like(同義字,喜歡) / keen(同義字,喜愛的) / dislike(反義字,不喜歡)
+相關: fondness(衍生字,喜愛) / like(相關字,喜歡) / keen(同義字,喜愛的) / dislike(反義字,不喜歡)
 
 forehead/brow | L3
 n. 額頭；前額 | wipe one's forehead 擦額頭
@@ -2205,7 +2205,7 @@ glance | L3
 v. 瞥；看一眼 | glance at 瞥了⋯一眼
 n. 一瞥 | at a glance 一眼就；at first glance 乍看之下
 例: She glanced at her watch and realized she was late. | 她瞥了一眼手錶，發現自己遲到了。
-相關: glimpse(同義字,一瞥) / look(同義字,看) / stare(反義字,凝視) / gaze(相關字,注視)
+相關: glimpse(易混淆字,一瞥) / look(同義字,看) / stare(反義字,凝視) / gaze(相關字,注視)
 
 global | L3
 adj. 全球的；全世界的 | global warming 全球暖化；global economy 全球經濟
@@ -2327,12 +2327,12 @@ n. 美髮師 | go to the hairdresser's 去美髮店
 hallway | L3
 n. 走廊；玄關 | in the hallway 在走廊上
 例: Please don't run in the hallway. | 請不要在走廊上奔跑。
-相關: hall(同義字,大廳；走廊) / corridor(同義字,走廊) / lobby(相關字,大廳) / passage(同義字,通道)
+相關: hall(複合字,大廳；走廊) / corridor(同義字,走廊) / lobby(相關字,大廳) / passage(同義字,通道)
 
 handful | L3
 n. 一把；少數 | a handful of 少數的；一把的
 例: Only a handful of students came to school during the typhoon. | 颱風期間只有少數學生到校。
-相關: hand(衍生字,手) / few(同義字,少數) / several(相關字,幾個) / a handful of(片語,少數的)
+相關: hand(衍生字,手) / few(相關字,少數) / several(相關字,幾個) / a handful of(片語,少數的)
 
 handy | L3
 adj. 方便的；便利的 | come in handy 派上用場
@@ -2737,7 +2737,7 @@ n. 顎；下巴 | the upper／lower jaw 上／下顎；one's jaw drops 驚訝得
 jealous | L3
 adj. 嫉妒的；吃醋的 | be jealous of 嫉妒⋯
 例: She was jealous of her sister's good grades. | 她嫉妒妹妹的好成績。
-相關: jealousy(衍生字,嫉妒) / envious(同義字,羨慕的) / envy(同義字,嫉妒) / green with envy(片語,非常嫉妒)
+相關: jealousy(衍生字,嫉妒) / envious(同義字,羨慕的) / envy(相關字,嫉妒) / green with envy(片語,非常嫉妒)
 
 jelly | L3
 n. 果凍；果醬 | peanut butter and jelly 花生醬果醬三明治
@@ -3049,7 +3049,7 @@ n. 上帝；主（the Lord） | Good Lord! 天啊！
 loudspeaker | L3
 n. 擴音器；喇叭 | announce over the loudspeaker 用擴音器廣播
 例: The principal's voice came through the loudspeaker during the morning assembly. | 朝會時，校長的聲音從擴音器傳出來。
-相關: speaker(同義字,喇叭；演講者) / microphone(相關字,麥克風) / announce(相關字,宣布) / volume(相關字,音量)
+相關: speaker(複合字,喇叭；演講者) / microphone(相關字,麥克風) / announce(相關字,宣布) / volume(相關字,音量)
 
 luggage | L3
 n. 行李 | 不可數；a piece of luggage 一件行李；carry-on luggage 隨身行李
@@ -3092,7 +3092,7 @@ v. 主修 | major in 主修⋯
 majority | L3
 n. 多數；大多數 | the majority of + 複數名詞 + 複數動詞；a majority vote 多數決
 例: The majority of students in our class take the MRT to school. | 我們班大多數學生搭捷運上學。
-相關: major(衍生字,主要的) / minority(反義字,少數) / most(同義字,大部分) / majority rule(片語,多數決原則)
+相關: major(衍生字,主要的) / minority(反義字,少數) / most(相關字,大部分) / majority rule(片語,多數決原則)
 
 mall | L3
 n. 購物中心 | go to the mall 去購物中心；shopping mall 購物中心
@@ -3541,7 +3541,7 @@ adj. 奇數的；不成對的 | odd numbers 奇數；an odd sock 單隻襪子
 n. 可能性（odds） | the odds are that... 很可能⋯；against all odds 儘管困難重重
 adj. 零星的；臨時的；（數字後）⋯多 | odd jobs 零工；thirty-odd people 三十多人
 例: It's odd that he hasn't replied to my message all day. | 他一整天都沒回我訊息，真奇怪。
-相關: strange(同義字,奇怪的) / weird(同義字,怪異的) / even(反義字,偶數的) / odds(衍生字,可能性)
+相關: strange(同義字,奇怪的) / weird(同義字,怪異的) / even(反義字,偶數的) / odds(易混淆字,可能性)
 
 onto | L3
 prep. 到⋯之上 | jump onto the bed 跳到床上；be onto sb 察覺某人的企圖
@@ -5033,7 +5033,7 @@ spite | L3
 n. 惡意；怨恨 | out of spite 出於惡意
 n. 儘管（in spite of） | in spite of + N／V-ing = despite 儘管
 例: In spite of the heavy rain, the game went on as planned. | 儘管下大雨，比賽仍照計畫進行。
-相關: despite(同義字,儘管) / in spite of(片語,儘管) / malice(同義字,惡意) / spiteful(衍生字,懷恨的)
+相關: despite(相關字,儘管) / in spite of(片語,儘管) / malice(同義字,惡意) / spiteful(衍生字,懷恨的)
 
 splash | L3
 v. 濺；潑 | splash water on 把水潑在⋯上；splash around 嬉水
@@ -5117,7 +5117,7 @@ starve | L3
 v. 挨餓；餓死 | starve to death 餓死；be starving 餓壞了
 v. 渴望 | be starved of/for 渴望⋯
 例: I skipped lunch, so I'm starving now. | 我沒吃午餐，現在餓壞了。
-相關: starvation(衍生字,飢餓) / hungry(同義字,餓的) / famine(相關字,饑荒) / feed(反義字,餵養)
+相關: starvation(衍生字,飢餓) / hungry(相關字,餓的) / famine(相關字,饑荒) / feed(反義字,餵養)
 
 statue | L3
 n. 雕像；塑像 | the Statue of Liberty 自由女神像
@@ -5955,7 +5955,7 @@ n. 手推車；兒童拖車 |
 waken | L3
 v. 醒來；喚醒 | 同 wake；較正式
 例: She was wakened by the sound of birds singing. | 她被鳥叫聲喚醒。
-相關: wake(同義字,醒來) / awaken(同義字,喚醒) / awake(衍生字,醒著的) / sleep(反義字,睡覺)
+相關: wake(衍生字,醒來) / awaken(同義字,喚醒) / awake(衍生字,醒著的) / sleep(反義字,睡覺)
 
 wander | L3
 v. 閒逛；漫遊；徘徊 | wander around 四處閒逛

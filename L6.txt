@@ -150,7 +150,7 @@ acquisition | L6
 n. 獲得；習得 | language acquisition 語言習得
 n. 收購；購得之物 | mergers and acquisitions 併購
 例: Children's language acquisition is faster than that of adults. | 兒童習得語言的速度比成人快。
-相關: acquire(衍生字,獲得) / obtain(同義字,取得) / purchase(同義字,購買) / loss(反義字,失去)
+相關: acquire(衍生字,獲得) / obtain(相關字,取得) / purchase(同義字,購買) / loss(反義字,失去)
 字根: ac-(朝向) + quis(尋求) + -ition(名詞) | 尋求而得到 | acquire, inquire
 
 activist | L6
@@ -758,7 +758,7 @@ n. 畫布；油畫 | paint on canvas 在畫布上作畫
 capability | L6
 n. 能力；性能 | have the capability to V 有能力做⋯；beyond one's capability 超出能力
 例: This new phone has the capability to translate speech in real time. | 這支新手機具備即時翻譯語音的能力。
-相關: capable(衍生字,有能力的) / ability(同義字,能力) / capacity(同義字,能力；容量) / competence(同義字,能力) / inability(反義字,無能)
+相關: capable(衍生字,有能力的) / ability(同義字,能力) / capacity(易混淆字,能力；容量) / competence(同義字,能力) / inability(反義字,無能)
 字根: cap(拿；抓) + -ability(能力) | 能抓住、掌握 | capable, capture
 
 capsule | L6
@@ -1810,7 +1810,7 @@ n. （電腦）目錄 |
 disability | L6
 n. 殘疾；身心障礙 | people with disabilities 身心障礙者；learning disability 學習障礙
 例: The school offers extra help to students with learning disabilities. | 學校為有學習障礙的學生提供額外協助。
-相關: disable(衍生字,使殘疾) / disabled(衍生字,身心障礙的) / handicap(同義字,殘障) / impairment(同義字,損傷) / ability(反義字,能力)
+相關: disable(衍生字,使殘疾) / disabled(衍生字,身心障礙的) / handicap(同義字,殘障) / impairment(同義字,損傷) / ability(衍生字,能力)
 
 disable | L6
 v. 使失去能力；使殘疾 | be disabled 身心障礙的
@@ -1960,7 +1960,7 @@ dissolve | L6
 v. 溶解 | dissolve in water 溶於水
 v. 解散；結束 | dissolve the parliament 解散國會
 例: Sugar dissolves quickly in hot water. | 糖在熱水裡溶解得很快。
-相關: solution(相關字,溶液) / melt(同義字,融化) / disband(同義字,解散) / solve(易混淆字,解決) / soluble(相關字,可溶的)
+相關: solution(相關字,溶液) / melt(易混淆字,融化) / disband(同義字,解散) / solve(易混淆字,解決) / soluble(相關字,可溶的)
 字根: dis-(分開) + solv(鬆開) | 鬆開分散 | solve, resolve
 
 dissuade | L6
@@ -2200,13 +2200,13 @@ v. 開始；從事 | embark on/upon 著手；開始
 emigrant | L6
 n. （移出的）移民 |
 例: Many emigrants left Europe for America in the 19th century. | 十九世紀時，許多移民離開歐洲前往美洲。
-相關: emigrate(衍生字,移居外國) / immigrant(易混淆字,移入的移民) / migrant(同義字,移居者) / refugee(相關字,難民)
+相關: emigrate(衍生字,移居外國) / immigrant(易混淆字,移入的移民) / migrant(易混淆字,移居者) / refugee(相關字,難民)
 字根: e-(出) + migr(遷移) + -ant(人) | 往外遷移的人 | migrate, immigrant
 
 emigrate | L6
 v. 移居外國 | emigrate from A to B 從 A 移民到 B
 例: His family emigrated from Taiwan to Canada when he was ten. | 他十歲時全家從台灣移民到加拿大。
-相關: emigration(衍生字,移居外國) / immigrate(易混淆字,移入) / migrate(同義字,遷移) / relocate(同義字,遷移)
+相關: emigration(衍生字,移居外國) / immigrate(易混淆字,移入) / migrate(易混淆字,遷移) / relocate(同義字,遷移)
 字根: e-(出) + migr(遷移) + -ate(動詞) | 往外遷移 | migrate, immigrate
 
 emigration | L6
@@ -2327,7 +2327,7 @@ eternity | L6
 n. 永恆；無窮 | for eternity 永遠
 n. 似乎無止盡的時間 | seem like an eternity 彷彿過了好久
 例: Waiting for the exam results felt like an eternity. | 等考試成績的時間彷彿無比漫長。
-相關: eternal(衍生字,永恆的) / infinity(同義字,無限) / forever(同義字,永遠) / immortality(同義字,不朽)
+相關: eternal(衍生字,永恆的) / infinity(同義字,無限) / forever(相關字,永遠) / immortality(同義字,不朽)
 
 ethical | L6
 adj. 倫理的；道德的 | ethical issues 倫理議題
@@ -3238,7 +3238,7 @@ n. 入侵者；闖入者 |
 invaluable | L6
 adj. 無價的；極其寶貴的 | be invaluable to 對⋯極為寶貴
 例: Your advice has been invaluable to me. | 你的建議對我來說極為寶貴。
-相關: priceless(同義字,無價的) / precious(同義字,珍貴的) / valuable(同義字,寶貴的) / worthless(反義字,沒價值的) / valueless(反義字,無價值的)
+相關: priceless(同義字,無價的) / precious(同義字,珍貴的) / valuable(易混淆字,寶貴的) / worthless(反義字,沒價值的) / valueless(反義字,無價值的)
 
 inventory | L6
 n. 存貨；庫存 | take inventory 盤點存貨
@@ -4117,7 +4117,7 @@ peddle | L6
 v. 沿街叫賣；兜售 | peddle drugs 販毒
 v. 散播（想法、謠言） | peddle lies 散播謊言
 例: An old man peddled sweet potatoes from his cart on the street corner. | 一位老先生在街角推車叫賣地瓜。
-相關: peddler(衍生字,小販) / sell(同義字,販售) / hawk(同義字,叫賣) / pedal(易混淆字,踏板)
+相關: peddler(衍生字,小販) / sell(同義字,販售) / hawk(相關字,叫賣) / pedal(易混淆字,踏板)
 
 pedestrian | L6
 n. 行人 | pedestrian crossing 行人穿越道；pedestrian zone 行人徒步區
@@ -4303,7 +4303,7 @@ posture | L6
 n. 姿勢；體態 | good／bad posture 良好／不良的姿勢
 n. 態度；立場 |
 例: Sitting with poor posture for hours can cause back pain. | 長時間姿勢不良地坐著可能會導致背痛。
-相關: pose(衍生字,姿勢) / position(同義字,姿勢) / stance(同義字,立場) / attitude(同義字,態度)
+相關: pose(同義字,姿勢) / position(同義字,姿勢) / stance(同義字,立場) / attitude(同義字,態度)
 字根: post(放置) + -ure(名詞字尾) | 身體擺放的方式 | position, pose, posit
 
 precede | L6
@@ -4710,7 +4710,7 @@ v. 使接受；使甘心 | be reconciled to 甘於接受⋯
 recreational | L6
 adj. 娛樂的；消遣的 | recreational activities 休閒活動；recreational vehicle (RV) 露營車
 例: The park offers many recreational activities, such as biking and fishing. | 這座公園提供許多休閒活動，例如騎單車和釣魚。
-相關: recreation(衍生字,娛樂) / leisure(同義字,休閒) / entertaining(同義字,娛樂的) / amusing(同義字,好玩的)
+相關: recreation(衍生字,娛樂) / leisure(相關字,休閒) / entertaining(同義字,娛樂的) / amusing(同義字,好玩的)
 字根: re(再) + creat(創造) + -ion + -al | 使身心重新恢復活力的 | create, creation
 
 recruit | L6
@@ -4762,7 +4762,7 @@ v. 退還（款項） | refund the money 退錢
 regardless | L6
 adv. 不管；不顧 | regardless of 不管⋯；不論⋯
 例: Everyone is welcome to join, regardless of age or experience. | 不論年齡或經驗，歡迎所有人加入。
-相關: regardless of(片語,不管) / despite(同義字,儘管) / irrespective of(片語,不論) / regard(衍生字,關注)
+相關: regardless of(片語,不管) / despite(相關字,儘管) / irrespective of(片語,不論) / regard(衍生字,關注)
 
 regime | L6
 n. 政權；政體（常含貶義） | a military regime 軍事政權
@@ -5294,7 +5294,7 @@ v. 過度給予（愛） | smother sb with love 對某人過度溺愛
 smuggle | L6
 v. 走私；偷帶 | smuggle A into／out of B 把 A 偷運進／出 B
 例: The man was arrested for trying to smuggle drugs into the country. | 那名男子因企圖走私毒品入境而被捕。
-相關: smuggler(衍生字,走私者) / smuggling(衍生字,走私) / traffic(同義字,非法買賣) / sneak(同義字,偷偷帶)
+相關: smuggler(衍生字,走私者) / smuggling(衍生字,走私) / traffic(相關字,非法買賣) / sneak(同義字,偷偷帶)
 
 snare | L6
 n. 陷阱；圈套 | set a snare 設陷阱
@@ -5858,7 +5858,7 @@ n. 紡織品；紡織業 | the textile industry 紡織業
 texture | L6
 n. 質地；口感；紋理 | a smooth／rough texture 光滑／粗糙的質地
 例: Taiwanese people love the chewy texture of tapioca pearls. | 台灣人很愛粉圓 Q 彈的口感。
-相關: textured(衍生字,有紋理的) / feel(同義字,觸感) / grain(同義字,紋理) / consistency(同義字,濃稠度)
+相關: textured(衍生字,有紋理的) / feel(相關字,觸感) / grain(同義字,紋理) / consistency(同義字,濃稠度)
 字根: text(編織) + -ure | 編織出來的質感 | textile, text, context
 
 theatrical | L6
@@ -6513,7 +6513,7 @@ woo | L6
 v. 爭取；拉攏 | woo voters／customers 拉攏選民／顧客
 v. 求愛；追求 |
 例: The candidates are trying hard to woo young voters. | 候選人正努力拉攏年輕選民。
-相關: court(同義字,追求) / attract(同義字,吸引) / pursue(同義字,追求) / win over(片語,爭取)
+相關: court(相關字,追求) / attract(同義字,吸引) / pursue(同義字,追求) / win over(片語,爭取)
 
 wrench | L6
 n. 扳手 | 英式為 spanner

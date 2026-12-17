@@ -39,7 +39,7 @@ addition | L2
 n. 加；附加；增加的人或物 | in addition 此外；in addition to N／V-ing 除了⋯之外還有
 n. 加法 |
 例: In addition to English, he can speak Japanese and Korean. | 除了英文之外，他還會說日文和韓文。
-相關: add(衍生字,增加) / additional(衍生字,額外的) / subtraction(反義字,減法) / besides(同義字,此外)
+相關: add(衍生字,增加) / additional(衍生字,額外的) / subtraction(反義字,減法) / besides(相關字,此外)
 字根: ad-(朝向) + dit(給) + -ion(名詞字尾) | 再給上去 | add, edition
 
 advance | L2
@@ -155,7 +155,7 @@ adv. 隨便地；草率地 |
 anytime | L2
 adv. 任何時候 | Call me anytime. 隨時打給我
 例: You can visit us anytime you come to Kaohsiung. | 你來高雄的時候隨時都可以來找我們。
-相關: whenever(同義字,無論何時) / always(相關字,總是) / any time(易混淆字,任何時間，分寫) / at any time(片語,隨時)
+相關: whenever(相關字,無論何時) / always(相關字,總是) / any time(易混淆字,任何時間，分寫) / at any time(片語,隨時)
 
 anyway | L2
 adv. 無論如何；反正；（轉換話題）總之 | Anyway, ... 總之⋯
@@ -299,7 +299,7 @@ adj. 向後的；落後的 | a backward glance 回頭一瞥；a backward country
 backward(s) | L2
 adv. 向後；倒著 | backward(s) and forward(s) 來回地；know N backward(s) 對⋯滾瓜爛熟
 例: He took a step backward when he saw the snake. | 他看到蛇時往後退了一步。
-相關: forwards(反義字,向前) / back(同義字,向後) / in reverse(片語,倒著) / upside down(相關字,上下顛倒)
+相關: forwards(反義字,向前) / back(衍生字,向後) / in reverse(片語,倒著) / upside down(相關字,上下顛倒)
 
 bake | L2
 v. 烘；烤（麵包、蛋糕等） | bake a cake 烤蛋糕
@@ -481,7 +481,7 @@ adj. 苦的；痛苦的；怨恨的 | a bitter lesson 慘痛的教訓；bitter c
 blackboard | L2
 n. 黑板 | write on the blackboard 在黑板上寫字
 例: The teacher wrote the new words on the blackboard. | 老師把新單字寫在黑板上。
-相關: chalk(相關字,粉筆) / whiteboard(相關字,白板) / eraser(相關字,板擦) / board(同義字,板)
+相關: chalk(相關字,粉筆) / whiteboard(相關字,白板) / eraser(相關字,板擦) / board(複合字,板)
 
 blank | L2
 adj. 空白的；茫然的 | a blank page 空白頁；go blank 腦袋一片空白
@@ -1272,7 +1272,7 @@ custom | L2
 n. 習俗；慣例；習慣 | It is the custom to V ⋯是習俗
 n. 海關（customs，複數） | go through customs 通過海關
 例: It is a Taiwanese custom to give red envelopes during the Lunar New Year. | 農曆新年發紅包是臺灣的習俗。
-相關: customs(衍生字,海關) / tradition(同義字,傳統) / habit(易混淆字,個人習慣) / customary(衍生字,慣例的)
+相關: customs(易混淆字,海關) / tradition(同義字,傳統) / habit(易混淆字,個人習慣) / customary(衍生字,慣例的)
 
 customer | L2
 n. 顧客；客戶 | regular customer 常客
@@ -1563,7 +1563,7 @@ adj. 兩倍的；雙的 | double room 雙人房
 v. 加倍；使加倍 |
 n. 兩倍；替身 |
 例: The price of vegetables almost doubled after the typhoon. | 颱風過後菜價幾乎翻倍。
-相關: single(反義字,單一的) / twice(同義字,兩倍) / triple(相關字,三倍的) / pair(相關字,一對)
+相關: single(反義字,單一的) / twice(相關字,兩倍) / triple(相關字,三倍的) / pair(相關字,一對)
 
 doubt | L2
 n. 懷疑；疑問 | no doubt 無疑地；without (a) doubt 毫無疑問
@@ -2550,7 +2550,7 @@ v. 使謙卑 |
 humid | L2
 adj. 潮溼的；溼熱的 |
 例: Summers in Taiwan are hot and humid. | 臺灣的夏天又熱又潮溼。
-相關: humidity(衍生字,溼度) / damp(同義字,潮溼的) / moist(同義字,溼潤的) / dry(反義字,乾燥的)
+相關: humidity(衍生字,溼度) / damp(易混淆字,潮溼的) / moist(同義字,溼潤的) / dry(反義字,乾燥的)
 
 humor | L2
 n. 幽默；幽默感 | a sense of humor 幽默感
@@ -2582,7 +2582,7 @@ n. 匆忙 | in a hurry 匆忙地
 ignore | L2
 v. 忽視；不理睬 |
 例: He ignored my advice and went swimming in the typhoon. | 他不理會我的勸告，颱風天跑去游泳。
-相關: ignorant(衍生字,無知的) / ignorance(衍生字,無知) / neglect(同義字,忽略) / notice(反義字,注意到)
+相關: ignorant(易混淆字,無知的) / ignorance(易混淆字,無知) / neglect(同義字,忽略) / notice(反義字,注意到)
 
 ill | L2
 adj. 生病的（不放名詞前）；壞的 | fall ill 生病；be ill in bed 臥病在床
@@ -2604,7 +2604,7 @@ improve(ment) | L2
 v. 改善；改進；進步 | improve one's English 提升英文能力
 n. 改善；進步（improvement） | make improvements 做改進；room for improvement 改進空間
 例: Watching English movies can help you improve your listening skills. | 看英文電影可以幫助你提升聽力。
-相關: better(同義字,改善) / enhance(同義字,增進) / worsen(反義字,惡化)
+相關: better(相關字,改善) / enhance(同義字,增進) / worsen(反義字,惡化)
 
 include | L2
 v. 包括；包含 | including N 包括⋯
@@ -3370,7 +3370,7 @@ adv. 在附近 | live nearby 住在附近
 nearly | L2
 adv. 幾乎；差不多 | nearly all 幾乎全部；not nearly 遠不及
 例: It's nearly midnight, so you should go to bed. | 快半夜了，你該去睡覺了。
-相關: almost(同義字,幾乎) / near(衍生字,接近) / approximately(同義字,大約) / closely(易混淆字,密切地)
+相關: almost(同義字,幾乎) / near(易混淆字,接近) / approximately(同義字,大約) / closely(易混淆字,密切地)
 
 neat | L2
 adj. 整潔的；整齊的 | neat and tidy 乾淨整齊
@@ -3747,7 +3747,7 @@ n. 甜椒；辣椒 | green pepper 青椒；chili pepper 辣椒
 per | L2
 prep. 每；每一 | per hour 每小時；per person 每人；per cent 百分之
 例: The tickets cost five hundred dollars per person. | 門票每人五百元。
-相關: percent(衍生字,百分比) / each(同義字,每個) / a(同義字,每一) / every(同義字,每)
+相關: percent(衍生字,百分比) / each(相關字,每個) / a(相關字,每一) / every(相關字,每)
 
 perfect | L2
 adj. 完美的；完全的 | be perfect for 非常適合⋯；Practice makes perfect. 熟能生巧
@@ -3911,7 +3911,7 @@ poison | L2
 n. 毒；毒藥 | rat poison 老鼠藥
 v. 下毒；毒害 | food poisoning 食物中毒
 例: Some mushrooms contain poison, so don't eat wild ones. | 有些菇類含有毒素，所以不要吃野生的。
-相關: poisonous(衍生字,有毒的) / toxic(同義字,有毒的) / poisoning(衍生字,中毒)
+相關: poisonous(衍生字,有毒的) / toxic(相關字,有毒的) / poisoning(衍生字,中毒)
 
 policy | L2
 n. 政策；方針 | foreign policy 外交政策；Honesty is the best policy. 誠實為上策
@@ -4013,7 +4013,7 @@ v. 祈禱；祈求 | pray for 為⋯祈禱
 prefer | L2
 v. 比較喜歡；寧願 | prefer A to B 喜歡 A 勝過 B；prefer to V rather than V
 例: I prefer tea to coffee. | 比起咖啡，我比較喜歡茶。
-相關: preference(衍生字,偏好) / preferable(衍生字,較好的) / favor(同義字,偏愛) / would rather(同義字,寧願)
+相關: preference(衍生字,偏好) / preferable(衍生字,較好的) / favor(同義字,偏愛) / would rather(易混淆字,寧願)
 字根: pre-(前) + fer(帶、拿) | 拿到前面來 | refer, offer, transfer
 
 presence | L2
@@ -4272,7 +4272,7 @@ rather | L2
 adv. 相當；頗 | rather difficult 相當困難
 adv. 寧願；與其⋯不如 | would rather A than B 寧願 A 也不 B；A rather than B 是 A 而不是 B
 例: I would rather stay home than go out in the rain. | 我寧願待在家也不要冒雨出門。
-相關: quite(同義字,相當) / fairly(同義字,相當) / prefer(同義字,寧願) / instead(相關字,反而)
+相關: quite(同義字,相當) / fairly(同義字,相當) / prefer(相關字,寧願) / instead(相關字,反而)
 
 reality | L2
 n. 現實；真實 | in reality 事實上；virtual reality 虛擬實境；face reality 面對現實
@@ -5465,7 +5465,7 @@ v. 請客 | treat sb to sth 請某人吃⋯；It's my treat. 我請客
 n. 治療；對待（treatment） | receive treatment 接受治療；medical treatment 醫療
 n. 請客；款待；樂事 | It's my treat. 我請客；a special treat 難得的享受
 例: Let me treat you to dinner to thank you for your help. | 讓我請你吃晚餐謝謝你的幫忙。
-相關: cure(同義字,治療) / handle(同義字,對待) / Trick or treat(片語,不給糖就搗蛋)
+相關: cure(易混淆字,治療) / handle(同義字,對待) / Trick or treat(片語,不給糖就搗蛋)
 
 trial | L2
 n. 審判 | be on trial 受審
@@ -5531,7 +5531,7 @@ n. 火雞；火雞肉 | turkey rice 火雞肉飯
 turtle | L2
 n. 烏龜；海龜 | sea turtle 海龜
 例: Many sea turtles die after eating plastic bags. | 許多海龜因誤食塑膠袋而死。
-相關: tortoise(同義字,陸龜) / shell(相關字,殼) / slow(相關字,慢的)
+相關: tortoise(易混淆字,陸龜) / shell(相關字,殼) / slow(相關字,慢的)
 
 type | L2
 n. 類型；種類 | blood type 血型；a type of 一種⋯

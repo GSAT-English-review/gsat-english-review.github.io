@@ -180,7 +180,7 @@ alternate | L5
 v. 交替；輪流 | alternate between A and B 在 A 和 B 之間交替；alternate with 與⋯輪流
 adj. 交替的；隔一的；替代的 | on alternate days 每隔一天
 例: The weather alternated between sunshine and rain all week. | 整個星期天氣時晴時雨。
-相關: alternative(衍生字,替代方案) / alternately(衍生字,交替地) / rotate(同義字,輪流) / alter(相關字,改變)
+相關: alternative(易混淆字,替代方案) / alternately(衍生字,交替地) / rotate(同義字,輪流) / alter(相關字,改變)
 字根: alter(其他的) + -ate(動詞) | 輪到另一個 | alter, alternative
 
 altitude | L5
@@ -192,7 +192,7 @@ n. 高度；海拔 | at an altitude of 在海拔⋯；high altitude 高海拔
 ample | L5
 adj. 充裕的；足夠的 | ample time／space 充裕的時間／空間；ample evidence 充分證據
 例: There is ample time to finish the test, so don't rush. | 有充裕的時間完成考試，所以別急。
-相關: amply(衍生字,充分地) / plenty(同義字,充足) / sufficient(同義字,足夠的) / insufficient(反義字,不足的)
+相關: amply(衍生字,充分地) / plenty(相關字,充足) / sufficient(同義字,足夠的) / insufficient(反義字,不足的)
 
 anchor | L5
 n. 錨；（新聞）主播；支柱 | drop anchor 下錨；a news anchor 新聞主播
@@ -335,7 +335,7 @@ adv. 一會兒；片刻 | stay awhile 待一會兒
 bachelor | L5
 n. 單身漢；學士 | bachelor's degree 學士學位
 例: She received her bachelor's degree in economics from National Taiwan University. | 她在台灣大學取得經濟學學士學位。
-相關: master(相關字,碩士) / doctor(相關字,博士) / single(同義字,單身的) / spinster(相關字,未婚女子)
+相關: master(相關字,碩士) / doctor(相關字,博士) / single(相關字,單身的) / spinster(相關字,未婚女子)
 
 backbone | L5
 n. 脊椎；骨幹；骨氣 | the backbone of ⋯的支柱
@@ -727,7 +727,7 @@ n. 書法 | Chinese calligraphy 中國書法
 canal | L5
 n. 運河；（人體）管道 | the Panama Canal 巴拿馬運河
 例: Tourists enjoy taking boat rides along the canals of Venice. | 觀光客喜歡在威尼斯的運河上搭船遊覽。
-相關: channel(同義字,水道) / river(相關字,河流) / waterway(同義字,水道) / ditch(相關字,水溝)
+相關: channel(易混淆字,水道) / river(相關字,河流) / waterway(同義字,水道) / ditch(相關字,水溝)
 
 cannon | L5
 n. 大砲 | fire a cannon 開砲
@@ -874,7 +874,7 @@ n. 支票簿 |
 checkup | L5
 n. 健康檢查；檢查 | have a checkup 做健康檢查；a dental checkup 牙齒檢查
 例: You should go to the dentist for a checkup every six months. | 你應該每半年去看牙醫做檢查。
-相關: examination(同義字,檢查) / physical(同義字,體檢) / inspection(同義字,檢查) / check up on(片語,查看)
+相關: examination(同義字,檢查) / physical(相關字,體檢) / inspection(同義字,檢查) / check up on(片語,查看)
 
 chef | L5
 n. 主廚；廚師 | head chef 主廚
@@ -1344,7 +1344,7 @@ n. 優惠券；折價券 | a discount coupon 折價券
 courtyard | L5
 n. 庭院；天井 |
 例: The traditional house has a courtyard in the middle. | 那棟傳統房屋中間有個庭院。
-相關: yard(同義字,院子) / court(相關字,庭院) / garden(相關字,花園) / patio(相關字,露台)
+相關: yard(複合字,院子) / court(相關字,庭院) / garden(相關字,花園) / patio(相關字,露台)
 
 cowardly | L5
 adj. 膽小的；懦弱的 | a cowardly act 懦弱的行為
@@ -1402,7 +1402,7 @@ crunch | L5
 v. 嘎吱地咬嚼；發出碎裂聲 | crunch numbers 大量計算數據
 n. 嘎吱聲；緊要關頭 | when it comes to the crunch 到了緊要關頭
 例: The dry leaves crunched under our feet as we walked through the park. | 我們穿過公園時，乾葉在腳下沙沙作響。
-相關: crunchy(衍生字,脆的) / crush(易混淆字,壓碎) / chew(相關字,咀嚼) / crisp(同義字,脆的)
+相關: crunchy(衍生字,脆的) / crush(易混淆字,壓碎) / chew(相關字,咀嚼) / crisp(相關字,脆的)
 
 crystal | L5
 n. 水晶；結晶 | crystal clear 清澈透明的；非常清楚的
@@ -2505,7 +2505,7 @@ n. 蹄（複數 hooves／hoofs） |
 horizontal | L5
 adj. 水平的；橫的 | a horizontal line 水平線
 例: Draw a horizontal line across the middle of the page. | 在頁面中間畫一條水平線。
-相關: horizon(複合字,地平線) / vertical(反義字,垂直的) / level(同義字,水平的) / flat(同義字,平的)
+相關: horizon(衍生字,地平線) / vertical(反義字,垂直的) / level(同義字,水平的) / flat(同義字,平的)
 
 hostage | L5
 n. 人質 | take／hold sb hostage 挾持某人為人質
@@ -3968,7 +3968,7 @@ plow | L5
 n. 犁 |
 v. 犁田；耕作 | plow through 費力地前進；啃完
 例: In the past, farmers used water buffaloes to plow the rice fields. | 過去農夫用水牛犁稻田。
-相關: plough(同義字,犁的英式拼法) / till(同義字,耕種) / cultivate(同義字,耕作) / harvest(相關字,收穫)
+相關: plough(同義字,犁的英式拼法) / till(相關字,耕種) / cultivate(同義字,耕作) / harvest(相關字,收穫)
 
 pluck | L5
 v. 拔；摘；彈撥 | pluck a guitar 撥吉他；pluck up one's courage 鼓起勇氣
@@ -4184,7 +4184,7 @@ n. 江湖郎中；密醫 | a quack doctor 庸醫
 qualify | L5
 v. 使具有資格；取得資格 | qualify for 有⋯的資格；qualify as 取得⋯的資格
 例: Our team qualified for the national finals after winning the regional match. | 我們隊贏得區域賽後取得全國決賽資格。
-相關: qualified(衍生字,合格的) / qualification(衍生字,資格) / eligible(同義字,有資格的) / disqualify(反義字,取消資格)
+相關: qualified(衍生字,合格的) / qualification(衍生字,資格) / eligible(相關字,有資格的) / disqualify(反義字,取消資格)
 字根: qual(什麼樣的) + -ify(使) | 使具有某種性質 | quality, qualification
 
 quart | L5
@@ -5776,7 +5776,7 @@ adj. 向上的；上升的 | an upward trend 上升趨勢
 upward(s) | L5
 adv. 向上；以上 | upwards of 超過⋯
 例: The balloon floated upwards into the clear blue sky. | 氣球向上飄進晴朗的藍天。
-相關: up(同義字,向上) / skyward(同義字,向天空) / downward(反義字,向下) / upwards of(片語,超過)
+相關: up(衍生字,向上) / skyward(同義字,向天空) / downward(反義字,向下) / upwards of(片語,超過)
 
 utter | L5
 adj. 完全的；徹底的 | utter nonsense 一派胡言；in utter silence 一片寂靜
@@ -5997,7 +5997,7 @@ adv. 在哪裡 |
 whereas | L5
 conj. 然而；反之 |
 例: My brother loves math, whereas I prefer languages. | 我哥哥熱愛數學，而我比較喜歡語言。
-相關: while(同義字,然而) / however(同義字,然而) / on the other hand(片語,另一方面) / although(相關字,雖然)
+相關: while(同義字,然而) / however(相關字,然而) / on the other hand(片語,另一方面) / although(相關字,雖然)
 
 whine | L5
 v. 抱怨；發牢騷；哀鳴 | whine about 抱怨⋯

@@ -1,7 +1,7 @@
 a/an | L1
 art. 一（個）；每一 | a 用在子音開頭的字前，an 用在母音發音開頭的字前（an hour, a university）
 例: I saw an owl and a rabbit in the forest last night. | 我昨晚在森林裡看到一隻貓頭鷹和一隻兔子。
-相關: the(易混淆字,定冠詞，指特定的人事物) / one(同義字,一) / per(同義字,每一)
+相關: the(易混淆字,定冠詞，指特定的人事物) / one(相關字,一) / per(相關字,每一)
 
 able | L1
 adj. 能夠的；有能力的 | be able to V 能夠做⋯
@@ -24,7 +24,7 @@ adv. 在上面；上述地 |
 according to | L1
 prep. 根據；依照 | according to + 來源，後面不接 me／my opinion
 例: According to the weather report, it will rain this afternoon. | 根據氣象報告，今天下午會下雨。
-相關: accordingly(衍生字,因此；相應地) / based on(同義字,根據) / in accordance with(片語,依照)
+相關: accordingly(易混淆字,因此；相應地) / based on(同義字,根據) / in accordance with(片語,依照)
 
 across | L1
 prep. 橫越；在⋯對面 | across from 在⋯對面；across the country 全國各地
@@ -94,7 +94,7 @@ adv. 再一次；又 | again and again 一再；once again 再一次
 against | L1
 prep. 反對；對抗；倚靠；以⋯為背景 | be against 反對；lean against 靠著
 例: Many residents are against the plan to build a factory near the river. | 許多居民反對在河邊蓋工廠的計畫。
-相關: for(反義字,贊成) / oppose(同義字,反對) / versus(同義字,對抗) / lean against(片語,靠著)
+相關: for(反義字,贊成) / oppose(相關字,反對) / versus(同義字,對抗) / lean against(片語,靠著)
 
 age | L1
 n. 年齡；時代 | at the age of 在⋯歲時；the Stone Age 石器時代
@@ -338,7 +338,7 @@ n. 秋天 | autumn 多為英式，fall 多為美式
 away | L1
 adv. 離開；在遠處；不在 | far away 遙遠；right away 立刻；go away 走開
 例: The station is only five minutes away from my house. | 車站離我家只要五分鐘。
-相關: absent(同義字,不在的) / distant(同義字,遙遠的) / right away(片語,立刻) / give away(片語,贈送；洩露)
+相關: absent(相關字,不在的) / distant(相關字,遙遠的) / right away(片語,立刻) / give away(片語,贈送；洩露)
 
 baby | L1
 n. 嬰兒 | have a baby 生小孩
@@ -560,7 +560,7 @@ better | L1
 adj. 更好的 | good 的比較級；get better 好轉
 adv. 更好地 | had better V 最好做⋯
 例: You had better take an umbrella with you; it looks like rain. | 你最好帶把傘，看起來要下雨了。
-相關: best(衍生字,最好的) / good(衍生字,好的) / worse(反義字,更差的) / improve(同義字,改善)
+相關: best(衍生字,最好的) / good(衍生字,好的) / worse(反義字,更差的) / improve(相關字,改善)
 
 between | L1
 prep. 在（兩者）之間 | between A and B；between you and me 私下說
@@ -592,7 +592,7 @@ n. 出生；誕生；出身 | give birth to 生下；by birth 天生地
 bit | L1
 n. 一點點；小片 | a bit 有點；bit by bit 一點一點地
 例: I'm a bit tired, so I'll take a short nap. | 我有點累，所以要小睡一下。
-相關: piece(同義字,片) / little(同義字,少許) / slightly(相關字,稍微；a bit＝slightly) / bite(易混淆字,咬)
+相關: piece(同義字,片) / little(相關字,少許) / slightly(相關字,稍微；a bit＝slightly) / bite(易混淆字,咬)
 
 bite | L1
 v. 咬；叮 | bite one's nails 咬指甲
@@ -764,7 +764,7 @@ but | L1
 conj. 但是 | not A but B 不是 A 而是 B
 prep. 除了 | all but 幾乎；nothing but 只有
 例: The test was difficult, but most students passed it. | 考試很難，但大部分學生都通過了。
-相關: however(同義字,然而) / yet(同義字,然而) / except(同義字,除了) / although(相關字,雖然)
+相關: however(相關字,然而) / yet(同義字,然而) / except(同義字,除了) / although(相關字,雖然)
 
 butter | L1
 n. 奶油 |
@@ -825,7 +825,7 @@ can | L1
 aux. 能；可以；可能 | can't help V-ing 忍不住
 n. 罐頭；金屬罐 | a can of soda 一罐汽水
 例: Can you open this can of soup for me? | 你可以幫我打開這罐湯嗎？
-相關: could(衍生字,can 的過去式) / able(同義字,能夠的) / may(同義字,可以) / canned(衍生字,罐裝的)
+相關: could(衍生字,can 的過去式) / able(相關字,能夠的) / may(同義字,可以) / canned(衍生字,罐裝的)
 
 candy/sweet | L1
 n. 糖果 | candy 多為美式，sweet 多為英式
@@ -1512,7 +1512,7 @@ n. 十一 |
 else | L1
 adv. 其他；另外 | or else 否則；what else 還有什麼
 例: Hurry up, or else you'll miss the train. | 快一點，否則你會錯過火車。
-相關: other(同義字,其他的) / otherwise(同義字,否則) / elsewhere(複合字,在別處) / or else(片語,否則)
+相關: other(相關字,其他的) / otherwise(同義字,否則) / elsewhere(複合字,在別處) / or else(片語,否則)
 
 end | L1
 n. 結束；末端；目的 | in the end 最後；at the end of 在⋯的末端；make ends meet 收支平衡
@@ -1917,7 +1917,7 @@ fun | L1
 n. 樂趣；有趣的事 | have fun 玩得愉快；make fun of 取笑
 adj. 有趣的 |
 例: It's not nice to make fun of other people's mistakes. | 取笑別人的錯誤是不好的。
-相關: funny(衍生字,好笑的) / enjoyment(同義字,樂趣) / boring(反義字,無聊的) / make fun of(片語,取笑)
+相關: funny(易混淆字,好笑的) / enjoyment(同義字,樂趣) / boring(反義字,無聊的) / make fun of(片語,取笑)
 
 funny | L1
 adj. 好笑的；奇怪的 |
@@ -2798,7 +2798,7 @@ live | L1
 v. 住；生活；活著 | live on 以⋯為生；live up to 不辜負
 adj. 活的；現場的 | a live concert 現場演唱會
 例: We watched a live broadcast of the baseball game. | 我們看了棒球比賽的現場轉播。
-相關: life(衍生字,生命) / alive(衍生字,活著的) / lively(衍生字,活潑的) / live up to(片語,不辜負)
+相關: life(衍生字,生命) / alive(易混淆字,活著的) / lively(衍生字,活潑的) / live up to(片語,不辜負)
 
 long | L1
 adj. 長的；長久的 | as long as 只要；no longer 不再
@@ -2817,13 +2817,13 @@ lot | L1
 n. 很多；籤；一塊地 | a lot of／lots of 許多；parking lot 停車場
 adv. 很；非常 | a lot 很多
 例: There are a lot of cars in the parking lot. | 停車場裡有很多車。
-相關: plenty(同義字,許多) / many(同義字,很多) / much(同義字,很多)
+相關: plenty(同義字,許多) / many(相關字,很多) / much(同義字,很多)
 
 loud | L1
 adj. 大聲的；吵鬧的 |
 adv. 大聲地 | out loud 出聲地
 例: Please read the passage out loud. | 請把這段文章唸出來。
-相關: loudly(衍生字,大聲地) / noisy(同義字,吵鬧的) / quiet(反義字,安靜的) / aloud(同義字,出聲地)
+相關: loudly(衍生字,大聲地) / noisy(同義字,吵鬧的) / quiet(反義字,安靜的) / aloud(易混淆字,出聲地)
 
 love | L1
 v. 愛；喜愛 | love to V／V-ing
@@ -2912,7 +2912,7 @@ n. 比賽；對手 | be no match for 不是⋯的對手
 n. 火柴 |
 v. 相配；匹配 | A match(es) B A 與 B 相配；match A with B 把 A 與 B 配對
 例: Your shoes don't match your dress. | 你的鞋子跟洋裝不搭。
-相關: game(同義字,比賽) / suit(同義字,適合) / fit(易混淆字,合身)
+相關: game(同義字,比賽) / suit(易混淆字,適合) / fit(易混淆字,合身)
 
 matter | L1
 n. 事情；問題；物質 | What's the matter? 怎麼了？；no matter what 無論如何
@@ -3132,7 +3132,7 @@ must | L1
 aux. 必須；一定 | must not 禁止；must have p.p. 一定已經
 n. 必需品；必做的事 | a must 必看／必做的事
 例: Taroko Gorge is a must for anyone visiting Hualien. | 太魯閣是遊花蓮必去的景點。
-相關: have to(同義字,必須) / should(相關字,應該) / necessary(同義字,必要的)
+相關: have to(同義字,必須) / should(相關字,應該) / necessary(相關字,必要的)
 
 my | L1
 pron. 我的 | on my own 靠我自己
@@ -3398,7 +3398,7 @@ adj. 開著的；開放的；坦率的 | be open to 願意接受
 or | L1
 conj. 或；否則 | either A or B 不是 A 就是 B；or else 否則
 例: Hurry up, or you'll be late for school. | 快一點，否則你上學會遲到。
-相關: and(相關字,和) / otherwise(同義字,否則) / nor(相關字,也不)
+相關: and(相關字,和) / otherwise(相關字,否則) / nor(相關字,也不)
 
 orange | L1
 n. 柳橙；橘色 |
@@ -3416,7 +3416,7 @@ other | L1
 adj. 其他的；另外的 | the other 兩者中的另一個；every other day 每隔一天
 pron. 其他人／物 | others 別人
 例: Some students like math, while others prefer history. | 有些學生喜歡數學，有些則比較喜歡歷史。
-相關: another(易混淆字,另一個，接單數) / otherwise(衍生字,否則) / else(同義字,其他)
+相關: another(易混淆字,另一個，接單數) / otherwise(衍生字,否則) / else(相關字,其他)
 
 our(s) | L1
 pron. 我們的；我們的東西（ours） |
@@ -3706,7 +3706,7 @@ v. 練習；實行 | practice V-ing 練習做⋯
 prepare | L1
 v. 準備 | prepare for 為⋯做準備；be prepared to V 準備好要
 例: The students are busy preparing for the final exam. | 學生們正忙著準備期末考。
-相關: preparation(衍生字,準備) / prepared(衍生字,有準備的) / ready(同義字,準備好的) / arrange(同義字,安排)
+相關: preparation(衍生字,準備) / prepared(衍生字,有準備的) / ready(相關字,準備好的) / arrange(同義字,安排)
 字根: pre-(事先) + pare(安排) | 事先安排好 | repair, separate
 
 pretty | L1
@@ -4576,7 +4576,7 @@ adv. 不久；很快；早 | as soon as 一⋯就；sooner or later 遲早
 sorry | L1
 adj. 抱歉的；難過的；遺憾的 | be sorry for 為⋯感到抱歉；feel sorry for 同情
 例: I feel sorry for the people who lost their homes in the flood. | 我很同情在水災中失去家園的人。
-相關: sorrow(衍生字,悲傷) / apologize(相關字,道歉) / regret(同義字,遺憾)
+相關: sorrow(衍生字,悲傷) / apologize(相關字,道歉) / regret(相關字,遺憾)
 
 soul | L1
 n. 靈魂；心靈；人 | not a soul 一個人也沒有
@@ -4772,7 +4772,7 @@ adj. 愚笨的 |
 such | L1
 adj. 如此的；這樣的 | such a／an + 形容詞 + 名詞；such as 例如；such⋯that 如此⋯以致於
 例: It was such a hot day that we stayed indoors. | 那天實在太熱了，我們都待在室內。
-相關: so(相關字,如此) / like(同義字,像) / such as(片語,例如)
+相關: so(相關字,如此) / like(相關字,像) / such as(片語,例如)
 
 sugar | L1
 n. 糖 |
@@ -4913,7 +4913,7 @@ thank | L1
 v. 感謝 | thank sb for N／V-ing；Thank you. 謝謝
 n. 感謝（複數 thanks） | thanks to 多虧
 例: Thanks to your help, we finished the work on time. | 多虧你的幫忙，我們準時完成了工作。
-相關: thankful(衍生字,感謝的) / grateful(同義字,感激的) / appreciate(同義字,感激) / thanks to(片語,多虧)
+相關: thankful(衍生字,感謝的) / grateful(相關字,感激的) / appreciate(同義字,感激) / thanks to(片語,多虧)
 
 that | L1
 pron. 那；那個；（關係代名詞） |
@@ -4926,7 +4926,7 @@ adv. 那麼 | not that bad 沒那麼糟
 the | L1
 art. 這；那；（定冠詞） | the + 形容詞 = 那一類人（the rich 有錢人）
 例: The rich should help the poor. | 有錢人應該幫助窮人。
-相關: a(相關字,一個，不定冠詞) / this(同義字,這個) / that(同義字,那個)
+相關: a(相關字,一個，不定冠詞) / this(相關字,這個) / that(相關字,那個)
 
 their(s) | L1
 pron. 他們的；他們的東西（theirs） | their（所有格）≠ there（那裡）≠ they're（they are）
@@ -4957,7 +4957,7 @@ adj. 這些的 | these days 最近
 they | L1
 pron. 他們；她們；它們；人們 | They say that⋯ 據說
 例: They say that the new restaurant downtown is very good. | 據說市區那家新餐廳很好吃。
-相關: them(衍生字,他們，受格) / their(衍生字,他們的) / people(同義字,人們)
+相關: them(衍生字,他們，受格) / their(衍生字,他們的) / people(相關字,人們)
 
 thing | L1
 n. 東西；事情；（複數）情況 | first thing 首先；Things are getting better. 情況正在好轉
@@ -5002,7 +5002,7 @@ though | L1
 conj. 雖然；儘管 | even though 即使；as though 彷彿
 adv. 不過；可是（放句尾） |
 例: Though it was raining, they went hiking anyway. | 雖然下雨，他們還是去健行了。
-相關: although(同義字,雖然) / however(同義字,然而) / despite(同義字,儘管，接名詞)
+相關: although(同義字,雖然) / however(同義字,然而) / despite(相關字,儘管，接名詞)
 
 thought | L1
 n. 想法；思考 | on second thought 再想一想
@@ -5209,7 +5209,7 @@ n. 二十 | in one's twenties 在二十多歲時
 twice | L1
 adv. 兩次；兩倍 | twice as + 原級 + as 是⋯的兩倍
 例: This apartment is twice as big as my old one. | 這間公寓是我以前那間的兩倍大。
-相關: once(相關字,一次) / double(同義字,兩倍) / two(衍生字,二)
+相關: once(相關字,一次) / double(相關字,兩倍) / two(衍生字,二)
 
 two | L1
 n. 二 |
@@ -5329,7 +5329,7 @@ n. 需要；缺乏 | for want of 因缺乏
 war | L1
 n. 戰爭 | at war 交戰中；World War II 第二次世界大戰
 例: Millions of people died in World War II. | 數百萬人死於第二次世界大戰。
-相關: warfare(複合字,戰爭) / battle(同義字,戰役) / peace(反義字,和平) / conflict(同義字,衝突)
+相關: warfare(複合字,戰爭) / battle(易混淆字,戰役) / peace(反義字,和平) / conflict(同義字,衝突)
 
 warm | L1
 adj. 溫暖的；熱情的 | a warm welcome 熱烈歡迎
@@ -5603,7 +5603,7 @@ worry | L1
 v. 擔心；使擔心 | worry about 擔心
 n. 擔心；憂慮 |
 例: Don't worry about the test; you've prepared well. | 別擔心考試，你準備得很好。
-相關: worried(衍生字,擔心的) / anxious(同義字,焦慮的) / concern(同義字,擔憂) / relax(反義字,放鬆)
+相關: worried(衍生字,擔心的) / anxious(相關字,焦慮的) / concern(同義字,擔憂) / relax(反義字,放鬆)
 
 worse | L1
 adj. 更糟的 | bad 的比較級；get worse 惡化
@@ -5643,7 +5643,7 @@ n. 番薯；地瓜 |
 year | L1
 n. 年；年紀 | all year round 一年到頭；for years 好幾年
 例: I haven't seen him for years. | 我好幾年沒見到他了。
-相關: yearly(衍生字,每年的) / annual(同義字,每年的) / month(相關字,月)
+相關: yearly(衍生字,每年的) / annual(相關字,每年的) / month(相關字,月)
 
 yellow | L1
 adj. 黃色的 |
@@ -5697,7 +5697,7 @@ adj. 好吃的（口語） |
 zero | L1
 n. 零 | below zero 零度以下
 例: The temperature fell below zero last night. | 昨晚氣溫降到零度以下。
-相關: nothing(同義字,無) / none(同義字,沒有) / number(相關字,數字)
+相關: nothing(相關字,無) / none(相關字,沒有) / number(相關字,數字)
 
 zoo | L1
 n. 動物園 |
