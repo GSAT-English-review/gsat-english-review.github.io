@@ -158,6 +158,16 @@ body[data-mode=trans] #ladder,body[data-mode=trans] .ladhint,body[data-mode=tran
 body[data-mode=write] #ladder,body[data-mode=write] .ladhint,body[data-mode=write] #combo,body[data-mode=write] #bookBtn,body[data-mode=write] #syncBtn{display:none!important}
 /* 作文架構與句型 */
 .pwr{--pc:var(--t-der)}
+.wl1{--lc:var(--t-syn)}.wl2{--lc:var(--t-der)}.wl3{--lc:var(--t-col)}
+.wlvbar{display:flex;flex-direction:column;gap:6px;padding:12px 14px;border-radius:10px;background:var(--soft)}
+.wlvbar .blvs{margin:0}.wlvd{line-height:1.7;margin:0}.wlvd b{color:var(--lc);margin-right:4px}
+.wlvp{display:inline-block;font:600 11px var(--f-body);color:var(--lc);border:1px solid color-mix(in srgb,var(--lc) 45%,transparent);border-radius:999px;padding:0 7px;margin-bottom:3px}
+.wmv{display:flex;flex-direction:column;gap:6px}.wmv+.wmv{margin-top:14px}
+.wmv h4{margin:0;font:700 14px var(--f-body);color:var(--lc)}
+.wlvf[data-wlv="1"] .wsent:not([data-l="1"]),.wlvf[data-wlv="1"] .wmv:not([data-l="1"]),
+.wlvf[data-wlv="2"] .wsent:not([data-l="2"]),.wlvf[data-wlv="2"] .wmv:not([data-l="2"]),
+.wlvf[data-wlv="3"] .wsent:not([data-l="3"]),.wlvf[data-wlv="3"] .wmv:not([data-l="3"]),.wsg.wempty{display:none}
+.wlvf[data-wlv="1"] .wmv,.wlvf[data-wlv="2"] .wmv,.wlvf[data-wlv="3"] .wmv{margin-top:0}
 .wsteps{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:4px;line-height:1.65}
 .wmods{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
 .wmod{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:3px;padding:14px;border-radius:12px;border:1px solid color-mix(in srgb,var(--wc) 35%,var(--line));background:color-mix(in srgb,var(--wc) 8%,var(--surface));min-width:0}
@@ -972,7 +982,7 @@ function showPortal(opts = {}) {
     <button class="pcard pv" type="button" data-act="go-vocab"><span class="pk">7000</span><span class="pt">七千單字查詢</span><span class="pd">Level 1–6 單字與 591 個學測常考片語：詞義、例句、相關字、歷屆試題出處，還有單字本與字卡複習。</span>${n ? `<span class="ps">單字本 ${n} 個字${due ? `・今天要複習 ${due} 個` : ""}</span>` : ""}<span class="pgo">進入 →</span></button>
     <button class="pcard ptr" type="button" data-act="go-trans"><span class="pk">Translation</span><span class="pt">歷年翻譯回顧</span><span class="pd">108–115 學測中譯英 16 題：先自己試著翻，再看參考譯法、逐段拆解、文法重點和常見錯誤。</span><span class="pgo">進入 →</span></button>
     <button class="pcard pbk" type="button" data-act="go-blocks"><span class="pk">Blocks</span><span class="pt">聯想積木</span><span class="pd">從一個字開始，把你聯想到的同義字、反義字、衍生字、片語、搭配詞一塊一塊接上去，拼出自己的單字網。</span>${bkCount() ? `<span class="ps">已經拼了 ${bkCount()} 組</span>` : ""}<span class="pgo">開始拼 →</span></button>
-    <button class="pcard pwr" type="button" data-act="go-write"><span class="pk">Writing</span><span class="pt">作文架構與句型</span><span class="pd">把 108–115 學測作文題目拆成段落任務：描述圖片、說明原因、表達看法⋯⋯每個任務都有萬用架構、搭配句和範例段落。</span>${Object.keys(wstore().fav).length ? `<span class="ps">收藏了 ${Object.keys(wstore().fav).length} 句</span>` : ""}<span class="pgo">進入 →</span></button>
+    <button class="pcard pwr" type="button" data-act="go-write"><span class="pk">Writing</span><span class="pt">作文架構與句型</span><span class="pd">把 108–115 學測作文題目拆成段落任務：描述圖片、說明原因、表達看法⋯⋯每個任務都有萬用架構、分三種程度的搭配句和範例段落。</span>${Object.keys(wstore().fav).length ? `<span class="ps">收藏了 ${Object.keys(wstore().fav).length} 句</span>` : ""}<span class="pgo">進入 →</span></button>
   </div>`;
   if (!opts.restore) window.scrollTo({ top: 0 });
   updateFloat();
@@ -985,6 +995,9 @@ const loadWrite = () => WRITE ? Promise.resolve(WRITE) : fetch("writing.json").t
 const WKEY = "vocab7000.write.v1";
 const wstore = () => { const d = lsGet(WKEY, null); return d && d.fav ? d : { fav: {} }; };
 const WNOTE = `<p class="note">架構、句型、範例段落與拆題重點由本站整理撰寫，題目為摘要，不是大考中心原文。萬用的是架構和句型，內容一定要照題目要求自己寫。</p>`;
+const WLV = ["全部", "基礎", "進階", "高分"];
+const wlvBar = d => { const v = +(flags.wLv || 0); return `<div class="wlvbar"><div class="blvs" role="group" aria-label="句子程度">${WLV.map((t, i) => `<button type="button" data-act="wlv" data-lv="${i}" aria-pressed="${v === i}">${t}</button>`).join("")}</div><p class="note wlvd">${d.levels.map(l => `<b class="wl${l[0]}">${l[1]}</b>${esc(l[2])}`).join("<br>")}</p></div>`; };
+const wByLv = (a, b) => a[1][4] - b[1][4];
 const wslot = s => esc(s).replace(/\[([^\]]+)\]/g, '<span class="wslot">$1</span>');
 const wModColor = i => `--wc:var(${["--t-der", "--t-phr", "--t-syn", "--t-col", "--t-ant", "--t-conf", "--accent", "--t-der", "--t-syn"][i % 9]})`;
 async function writeStart(st, url, opts) {
@@ -996,7 +1009,7 @@ async function writeStart(st, url, opts) {
 }
 function wSent(m, i, s, fav) {
   const id = m.id + "-" + i, on = !!fav[id];
-  return `<li class="wsent" data-id="${id}"><button class="wstar" type="button" data-act="wfav" data-id="${id}" aria-pressed="${on}" aria-label="${on ? "取消收藏" : "收藏這句"}">${on ? "★" : "☆"}</button><div class="wsb"><p class="wen exsen">${wslot(s[0])}</p><p class="wzh">${esc(s[1])}</p>${s[2] ? `<p class="wnt">${esc(s[2])}</p>` : ""}</div></li>`;
+  return `<li class="wsent" data-id="${id}" data-l="${s[4]}"><button class="wstar" type="button" data-act="wfav" data-id="${id}" aria-pressed="${on}" aria-label="${on ? "取消收藏" : "收藏這句"}">${on ? "★" : "☆"}</button><div class="wsb"><span class="wlvp wl${s[4]}">${WLV[s[4]]}</span><p class="wen exsen">${wslot(s[0])}</p><p class="wzh">${esc(s[1])}</p>${s[2] ? `<p class="wnt">${esc(s[2])}</p>` : ""}</div></li>`;
 }
 async function showWriteHome(opts = {}) {
   const d = await writeStart({ v: "write" }, "#write", opts); if (!d) return;
@@ -1004,9 +1017,10 @@ async function showWriteHome(opts = {}) {
   out.innerHTML = `<article class="card"><div class="lvhead"><h2>作文架構與句型</h2></div>
     <p class="note">108–115 學測作文每年都是「文分兩段」，每段題目都指定要做的事。先把題目的要求拆成「段落任務」，每個任務照架構一步一步寫，每一步都有搭配的句型可以用。</p>
     <ol class="wsteps"><li><b>拆題</b>：把題目每一段的要求圈出來</li><li><b>對任務</b>：每個要求對到下面的一個段落任務</li><li><b>套架構</b>：照步驟寫，每一步挑一句句型、填入自己的內容</li></ol>
+    <p class="note">每一步的句型都分<b class="wl1" style="color:var(--lc)">基礎</b>、<b class="wl2" style="color:var(--lc)">進階</b>、<b class="wl3" style="color:var(--lc)">高分</b>三種程度，範例段落也有三個版本。先把基礎句寫對，再往上換；沒把握的高分句寫錯，分數反而比基礎句低。</p>
     <section><h3>歷屆拆題</h3><div class="tyears">${d.prompts.map(p => `<button class="tycard wy" type="button" data-act="wyear" data-y="${p.y}"><span class="tyy">${p.y}</span><span class="tyl">學年度</span><span class="tyz">${esc(p.topic)}</span><span class="typ">${p.p.map(x => x.m.map(id => d.mods.find(m => m.id === id).name).join("＋")).join("｜")}</span></button>`).join("")}</div></section>
     <section><h3>段落任務</h3><div class="wmods">${d.mods.map((m, i) => `<button class="wmod" type="button" data-act="wmod" data-id="${m.id}" style="${wModColor(i)}"><span class="wmn">${esc(m.name)}</span><span class="wme">${esc(m.en)}</span><span class="wmy">考過：${m.ys.slice().sort().join("、")}</span></button>`).join("")}</div></section>
-    <div class="wentries"><button class="tterm-entry" type="button" data-act="wsent"><b>句型總覽</b><span>全部 ${ns} 句，可用中文或英文搜尋、依段落任務篩選。</span><span class="pgo">打開 →</span></button>
+    <div class="wentries"><button class="tterm-entry" type="button" data-act="wsent"><b>句型總覽</b><span>全部 ${ns} 句，分基礎、進階、高分三種程度，可用中文或英文搜尋。</span><span class="pgo">打開 →</span></button>
     <button class="tterm-entry" type="button" data-act="wsent" data-fav="1"><b>我收藏的句子</b><span>${nf ? `已收藏 ${nf} 句。` : "在句子左邊按 ☆ 收藏，考前集中複習。"}只存在這台裝置。</span><span class="pgo">打開 →</span></button>
     <button class="tterm-entry" type="button" data-act="wtools"><b>連接詞與地雷句</b><span>段落之間怎麼接，還有閱卷老師看了會扣分的「萬用句」。</span><span class="pgo">打開 →</span></button></div>
     ${WNOTE}</article>`;
@@ -1017,13 +1031,14 @@ async function showWriteMod(id, opts = {}) {
   const d = await writeStart({ v: "wmod", bid: id }, "#w-" + id, opts); if (!d) return;
   const i = d.mods.findIndex(m => m.id === id); if (i < 0) return showWriteHome({ nopush: true });
   const m = d.mods[i], fav = wstore().fav, prev = d.mods[i - 1], next = d.mods[i + 1], ri = r => m.frame.findIndex(f => f[0] === r) + 1;
-  out.innerHTML = `<article class="card wm" style="${wModColor(i)}"><div><span class="tqy">段落任務 ${i + 1}／${d.mods.length}・${esc(m.en)}</span><h2 class="wmh">${esc(m.name)}</h2></div>
+  out.innerHTML = `<article class="card wm wlvf" data-wlv="${+(flags.wLv || 0)}" style="${wModColor(i)}"><div><span class="tqy">段落任務 ${i + 1}／${d.mods.length}・${esc(m.en)}</span><h2 class="wmh">${esc(m.name)}</h2></div>
     <p class="wwhen">${esc(m.when)}<br><span class="note">考過：${m.ys.slice().sort().map(y => `<button class="linkbtn" type="button" data-act="wyear" data-y="${y}">${y}</button>`).join("、")}</span></p>
+    ${wlvBar(d)}
     <section><h3>萬用架構＋搭配句<span class="taphint">點字可查意思・☆ 收藏</span></h3>
-      <ol class="wframe">${m.frame.map((f, k) => `<li><div class="wfh"><span class="wfn">${k + 1}</span><b>${esc(f[0])}</b><span class="wfd">${esc(f[1])}</span></div>        <ul class="wsents">${m.sents.map((s, j) => s[3] === f[0] ? wSent(m, j, s, fav) : "").join("")}</ul></li>`).join("")}</ol></section>
+      <ol class="wframe">${m.frame.map((f, k) => `<li><div class="wfh"><span class="wfn">${k + 1}</span><b>${esc(f[0])}</b><span class="wfd">${esc(f[1])}</span></div>        <ul class="wsents">${m.sents.map((s, j) => [j, s]).filter(x => x[1][3] === f[0]).sort(wByLv).map(([j, s]) => wSent(m, j, s, fav)).join("")}</ul></li>`).join("")}</ol></section>
     <section><h3>範例段落<span class="taphint">${m.model.y} 學年度第 ${m.model.p} 段・${esc(m.model.title)}</span></h3>
-      <p class="wmodel exsen">${m.model.s.map(s => `<span class="wms"><sup>${ri(s[1])}</sup>${esc(s[0])}</span>`).join(" ")}</p>
-      <p class="note">上標數字對應上面架構的步驟。共 ${m.model.s.reduce((a, s) => a + s[0].split(/\s+/).length, 0)} 字（全文至少 120 字，一段約 60–90 字）。</p></section>
+      ${["1", "2", "3"].map(l => { const ss = m.model.v[l]; return `<div class="wmv" data-l="${l}"><h4 class="wl${l}">${WLV[l]}版・${ss.reduce((a, s) => a + s[0].split(/\s+/).length, 0)} 字</h4><p class="wmodel exsen">${ss.map(s => `<span class="wms"><sup>${ri(s[1])}</sup>${esc(s[0])}</span>`).join(" ")}</p></div>`; }).join("")}
+      <p class="note">同樣的內容寫成三種程度，上標數字對應上面架構的步驟。全文至少 120 字，一段約 60–90 字。</p></section>
     <section><h3>常見失分</h3><ul class="wtraps">${m.traps.map(t => `<li>${esc(t)}</li>`).join("")}</ul></section>
     <nav class="tnav">${prev ? `<button class="btn" type="button" data-act="wmod" data-id="${prev.id}">← ${esc(prev.name)}</button>` : `<button class="btn" type="button" data-act="go-write">← 作文首頁</button>`}${next ? `<button class="btn" type="button" data-act="wmod" data-id="${next.id}">${esc(next.name)} →</button>` : `<button class="btn" type="button" data-act="go-write">作文首頁</button>`}</nav>
     ${WNOTE}</article>`;
@@ -1049,18 +1064,20 @@ async function showWriteSents(opts = {}) {
   const favOnly = !!opts.fav;
   const d = await writeStart({ v: "wsent", bid: favOnly ? "fav" : "" }, favOnly ? "#wfav" : "#wsent", opts); if (!d) return;
   const fav = wstore().fav;
-  out.innerHTML = `<article class="card"><div class="lvhead"><h2>${favOnly ? "我收藏的句子" : "句型總覽"}</h2></div>
+  out.innerHTML = `<article class="card wlvf" data-wlv="${+(flags.wLv || 0)}"><div class="lvhead"><h2>${favOnly ? "我收藏的句子" : "句型總覽"}</h2></div>
     <p class="note">[ ] 裡是要自己填的內容。點句子裡的字可以查意思，☆ 可以收藏。</p>
     <div class="row"><input id="wQ" class="tq-in" type="search" placeholder="搜尋中文或英文，例如 原因、however" aria-label="搜尋句型"></div>
-    <div class="blvs"><button type="button" data-act="wsent" aria-pressed="${!favOnly}">全部</button><button type="button" data-act="wsent" data-fav="1" aria-pressed="${favOnly}">收藏<span class="n">${Object.keys(fav).length}</span></button></div>
-    ${d.mods.map((m, i) => { const li = m.sents.map((s, j) => (!favOnly || fav[m.id + "-" + j]) ? wSent(m, j, s, fav) : "").join(""); return li ? `<section class="wsg" style="${wModColor(i)}"><h3><button class="linkbtn" type="button" data-act="wmod" data-id="${m.id}">${esc(m.name)} →</button></h3><ul class="wsents">${li}</ul></section>` : ""; }).join("")}
+    ${wlvBar(d)}
+    <div class="blvs"><button type="button" data-act="wsent" aria-pressed="${!favOnly}">全部句子</button><button type="button" data-act="wsent" data-fav="1" aria-pressed="${favOnly}">收藏<span class="n">${Object.keys(fav).length}</span></button></div>
+    ${d.mods.map((m, i) => { const li = m.sents.map((s, j) => [j, s]).filter(([j]) => !favOnly || fav[m.id + "-" + j]).sort(wByLv).map(([j, s]) => wSent(m, j, s, fav)).join(""); return li ? `<section class="wsg" style="${wModColor(i)}"><h3><button class="linkbtn" type="button" data-act="wmod" data-id="${m.id}">${esc(m.name)} →</button></h3><ul class="wsents">${li}</ul></section>` : ""; }).join("")}
     <p class="none" id="wNone" ${favOnly && !Object.keys(fav).length ? "" : "hidden"}>${favOnly && !Object.keys(fav).length ? "還沒有收藏的句子。在句子左邊按 ☆ 就能收藏。" : "找不到符合的句子。"}</p>
     <nav class="tnav"><button class="btn" type="button" data-act="go-write">← 作文首頁</button></nav></article>`;
   document.getElementById("wQ").addEventListener("input", ev => {
     const v = ev.target.value.trim().toLowerCase(); let any = false;
     out.querySelectorAll(".wsg").forEach(sec => { let n = 0; sec.querySelectorAll(".wsent").forEach(li => { const ok = !v || li.textContent.toLowerCase().includes(v); li.hidden = !ok; if (ok) n++; }); sec.hidden = !n; if (n) any = true; });
-    const none = document.getElementById("wNone"); none.textContent = "找不到符合的句子。"; none.hidden = any;
+    const none = document.getElementById("wNone"); none.textContent = "找不到符合的句子。"; none.hidden = any; wlvEmpty();
   });
+  wlvEmpty();
   updateFloat();
 }
 async function showWriteTools(opts = {}) {
@@ -1071,6 +1088,11 @@ async function showWriteTools(opts = {}) {
     <nav class="tnav"><button class="btn" type="button" data-act="go-write">← 作文首頁</button></nav>${WNOTE}</article>`;
   track("write-tools", "作文連接詞");
   updateFloat();
+}
+/* 選了程度後，整組都被藏起來的分組也一起藏 */
+function wlvEmpty() {
+  const lv = +(flags.wLv || 0);
+  out.querySelectorAll(".wsg").forEach(sec => { const vis = [...sec.querySelectorAll(".wsent")].some(li => !li.hidden && (!lv || +li.dataset.l === lv)); sec.classList.toggle("wempty", !vis); });
 }
 function wToggleFav(id, btn) {
   const st = wstore(); if (st.fav[id]) delete st.fav[id]; else { st.fav[id] = today(); track("write-fav", "收藏句型"); }
@@ -1955,6 +1977,7 @@ function onAct(a, el) {
   if (a === "wsent") { showWriteSents({ fav: !!el.dataset.fav }); return; }
   if (a === "wtools") { showWriteTools(); return; }
   if (a === "wfav") { wToggleFav(el.dataset.id, el); return; }
+  if (a === "wlv") { flags.wLv = +el.dataset.lv; lsSet(FLAG, flags); out.querySelectorAll(".wlvf").forEach(x => x.dataset.wlv = flags.wLv); out.querySelectorAll('[data-act="wlv"]').forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.lv === flags.wLv))); wlvEmpty(); track("write-lv" + flags.wLv, "作文程度 " + WLV[flags.wLv]); return; }
   if (a === "bkmine") { curBoard = null; showBlocksList({ tab: "mine" }); return; }
   if (a === "bknew") { curBoard = null; openPicker(null); return; }
   if (a === "bkopen") { showBoard(el.dataset.id); return; }
