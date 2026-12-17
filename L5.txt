@@ -198,7 +198,7 @@ anchor | L5
 n. 錨；（新聞）主播；支柱 | drop anchor 下錨；a news anchor 新聞主播
 v. 下錨；使穩固；主持（新聞） | be anchored to 固定在⋯
 例: The ship dropped anchor near the small island. | 船在小島附近下錨停泊。
-相關: anchorman(衍生字,男主播) / host(同義字,主持人) / harbor(相關字,港口) / fasten(同義字,固定)
+相關: anchorman(複合字,男主播) / host(同義字,主持人) / harbor(相關字,港口) / fasten(同義字,固定)
 
 anthem | L5
 n. 國歌；讚美詩 | national anthem 國歌
@@ -383,7 +383,7 @@ adj. 野蠻的 |
 barbershop | L5
 n. 理髮店 |
 例: My father goes to the same barbershop every month. | 我爸爸每個月都去同一家理髮店。
-相關: barber(衍生字,理髮師) / hair salon(相關字,美髮沙龍) / haircut(相關字,理髮) / hairdresser(相關字,美髮師)
+相關: barber(複合字,理髮師) / hair salon(相關字,美髮沙龍) / haircut(相關字,理髮) / hairdresser(相關字,美髮師)
 
 barefoot | L5
 adj. 赤腳的 |
@@ -424,7 +424,7 @@ beautify | L5
 v. 美化 |
 例: Volunteers planted flowers to beautify the park. | 志工們種花來美化公園。
 相關: beauty(衍生字,美) / decorate(同義字,裝飾) / improve(同義字,改善) / spoil(反義字,破壞)
-字根: beauty(美) + -ify(使成為) | 使變美 | simplify, purify
+字根: beauty(美) + -ify(使成為) | 使變美 |
 
 beforehand | L5
 adv. 事先；預先 | let sb know beforehand 事先告知某人
@@ -524,7 +524,7 @@ adv. 整個地；親自 |
 bodyguard | L5
 n. 保鑣；護衛 |
 例: The movie star always travels with two bodyguards. | 那位影星總是由兩名保鑣陪同出行。
-相關: guard(衍生字,守衛) / protector(同義字,保護者) / security(相關字,保全) / escort(同義字,護衛)
+相關: guard(複合字,守衛) / protector(同義字,保護者) / security(相關字,保全) / escort(同義字,護衛)
 
 bog | L5
 n. 沼澤；泥沼 |
@@ -809,7 +809,7 @@ cell-phone/cellphone/cellular | L5
 n. 手機 | cellphone use 手機使用
 adj. 細胞的；行動電話的（cellular） | cellular network 行動網路
 例: Please turn off your cellphone before the movie starts. | 電影開始前請關閉手機。
-相關: mobile phone(同義字,手機) / smartphone(相關字,智慧型手機) / cell(衍生字,細胞) / text message(相關字,簡訊)
+相關: mobile phone(同義字,手機) / smartphone(相關字,智慧型手機) / cell(複合字,細胞) / text message(相關字,簡訊)
 
 cellar | L5
 n. 地窖；地下室 | wine cellar 酒窖
@@ -869,7 +869,7 @@ n. 退房；結帳台 | check-out time 退房時間
 checkbook | L5
 n. 支票簿 |
 例: My father keeps his checkbook in a locked drawer. | 我爸爸把支票簿放在上鎖的抽屜裡。
-相關: check(衍生字,支票) / bank(相關字,銀行) / account(相關字,帳戶) / passbook(相關字,存摺)
+相關: check(複合字,支票) / bank(相關字,銀行) / account(相關字,帳戶) / passbook(相關字,存摺)
 
 checkup | L5
 n. 健康檢查；檢查 | have a checkup 做健康檢查；a dental checkup 牙齒檢查
@@ -986,7 +986,7 @@ n. 緊握；（複數）掌控；離合器 | in the clutches of 在⋯的控制�
 coastline | L5
 n. 海岸線 |
 例: The eastern coastline of Taiwan is famous for its beautiful cliffs. | 台灣東部的海岸線以美麗的懸崖聞名。
-相關: coast(衍生字,海岸) / shore(同義字,海岸) / beach(相關字,海灘) / seashore(同義字,海岸)
+相關: coast(複合字,海岸) / shore(同義字,海岸) / beach(相關字,海灘) / seashore(同義字,海岸)
 
 cocoon | L5
 n. 繭；保護層 |
@@ -1334,7 +1334,7 @@ adv. 逆時針方向地 | turn counterclockwise 逆時針轉
 adj. 逆時針方向的 |
 例: Turn the cap counterclockwise to open the bottle. | 把瓶蓋逆時針轉就能打開瓶子。
 相關: clockwise(反義字,順時針地) / anticlockwise(同義字,逆時針地) / rotate(相關字,旋轉)
-字根: counter-(反) + clock(時鐘) + -wise(方向) | 與時鐘方向相反 | counterattack, clockwise
+字根: counter-(反) + clock(時鐘) + -wise(方向) | 與時鐘方向相反 | clockwise
 
 coupon | L5
 n. 優惠券；折價券 | a discount coupon 折價券
@@ -1359,7 +1359,7 @@ adj. 舒適的；溫暖的；愜意的 | a cozy café 舒適的咖啡廳
 cracker | L5
 n. 餅乾；爆竹；破解者 | soda crackers 蘇打餅乾
 例: I had some crackers and cheese for a snack. | 我吃了些餅乾和起司當點心。
-相關: cookie(相關字,餅乾) / biscuit(同義字,餅乾) / firecracker(衍生字,鞭炮) / crack(衍生字,破裂)
+相關: cookie(相關字,餅乾) / biscuit(同義字,餅乾) / firecracker(複合字,鞭炮) / crack(衍生字,破裂)
 
 crater | L5
 n. 火山口；坑洞 | the crater of a volcano 火山口
@@ -1664,7 +1664,7 @@ n. 調味醬；包紮用品；穿衣 | salad dressing 沙拉醬；dressing room 
 driveway | L5
 n. 私人車道 |
 例: My father parked the car in the driveway. | 我爸爸把車停在私人車道上。
-相關: drive(衍生字,開車) / garage(相關字,車庫) / road(相關字,道路) / path(相關字,小徑)
+相關: drive(複合字,開車) / garage(相關字,車庫) / road(相關字,道路) / path(相關字,小徑)
 
 duration | L5
 n. 持續期間；持續 | for the duration of 在⋯期間
@@ -1910,7 +1910,7 @@ extraordinary | L5
 adj. 非凡的；特別的；驚人的 |
 例: The young pianist showed extraordinary talent at the concert. | 這位年輕鋼琴家在音樂會上展現了非凡的才華。
 相關: remarkable(同義字,非凡的) / exceptional(同義字,傑出的) / ordinary(反義字,普通的) / amazing(同義字,驚人的)
-字根: extra-(超出) + ordinary(普通的) | 超出一般的 | extracurricular, ordinary
+字根: extra-(超出) + ordinary(普通的) | 超出一般的 | ordinary
 
 eyelash/lash | L5
 n. 睫毛 | false eyelashes 假睫毛
@@ -2012,7 +2012,7 @@ flake | L5
 n. 薄片；雪花 | snowflake 雪花；cornflakes 玉米片
 v. 剝落；成片剝落 | flake off 剝落
 例: The old paint is starting to flake off the walls. | 牆上的舊油漆開始剝落。
-相關: snowflake(衍生字,雪花) / chip(同義字,碎片) / peel(同義字,剝落) / scale(同義字,鱗片)
+相關: snowflake(複合字,雪花) / chip(同義字,碎片) / peel(同義字,剝落) / scale(同義字,鱗片)
 
 flap | L5
 v. 拍打；（鳥）振翅 | flap one's wings 拍動翅膀
@@ -2035,7 +2035,7 @@ flip | L5
 v. 輕拋；翻轉；快速翻閱 | flip a coin 擲硬幣；flip through 快速翻閱
 n. 輕拋；翻轉 | the flip side 反面
 例: Let's flip a coin to decide who goes first. | 我們擲硬幣決定誰先開始吧。
-相關: toss(同義字,拋擲) / turn over(片語,翻轉) / flick(同義字,輕彈) / flip-flops(衍生字,夾腳拖)
+相關: toss(同義字,拋擲) / turn over(片語,翻轉) / flick(同義字,輕彈) / flip-flops(複合字,夾腳拖)
 
 flourish | L5
 v. 繁榮；茂盛；揮舞 |
@@ -2064,7 +2064,7 @@ v. 挫敗；阻止 | foil a plan 挫敗計畫
 folklore | L5
 n. 民間傳說；民俗 |
 例: The story of the Moon Lady is part of Chinese folklore. | 嫦娥的故事是中國民間傳說的一部分。
-相關: folk(衍生字,民間的) / legend(同義字,傳說) / myth(同義字,神話) / tradition(相關字,傳統)
+相關: folk(複合字,民間的) / legend(同義字,傳說) / myth(同義字,神話) / tradition(相關字,傳統)
 
 forgetful | L5
 adj. 健忘的 |
@@ -2098,7 +2098,7 @@ n. 小部分；分數 | a fraction of 一小部分的⋯；in a fraction of a se
 framework | L5
 n. 架構；框架；體制 | a framework for ⋯的架構
 例: The new law provides a framework for protecting personal data. | 這項新法提供了保護個人資料的架構。
-相關: frame(衍生字,框架) / structure(同義字,結構) / system(同義字,體制) / outline(同義字,大綱)
+相關: frame(複合字,框架) / structure(同義字,結構) / system(同義字,體制) / outline(同義字,大綱)
 
 frantic | L5
 adj. 發狂似的；狂亂的；手忙腳亂的 | frantic with worry 擔心得要命
@@ -2315,7 +2315,7 @@ n. 怨言；牢騷 |
 guideline | L5
 n. 指導方針；準則 | follow the guidelines 遵守準則
 例: Teachers must follow the new guidelines on student safety. | 老師必須遵守新的學生安全準則。
-相關: guide(衍生字,指引) / rule(同義字,規則) / principle(同義字,原則) / instruction(同義字,指示)
+相關: guide(複合字,指引) / rule(同義字,規則) / principle(同義字,原則) / instruction(同義字,指示)
 
 gulp | L5
 v. 狼吞虎嚥；大口吞；倒吸一口氣 | gulp down 大口吞下
@@ -2345,7 +2345,7 @@ hail | L5
 n. 冰雹；一陣（如雹般落下的東西） | a hail of bullets 一陣槍林彈雨
 v. 下冰雹；招呼；讚揚 | hail a taxi 招計程車；be hailed as 被譽為⋯
 例: He stood on the corner and hailed a taxi. | 他站在街角招了一輛計程車。
-相關: hailstone(衍生字,冰雹) / praise(同義字,讚揚) / acclaim(同義字,稱讚) / sleet(相關字,冰雨)
+相關: hailstone(複合字,冰雹) / praise(同義字,讚揚) / acclaim(同義字,稱讚) / sleet(相關字,冰雨)
 
 hairstyle/hairdo | L5
 n. 髮型 |
@@ -2378,7 +2378,7 @@ haul | L5
 v. 拖；拉；用力搬運 | haul A out of B 把 A 從 B 拖出來
 n. 拖運；（一次的）收穫量；路程 | a long haul 長途；長期的努力
 例: The fishermen hauled their nets onto the boat. | 漁夫們把漁網拖上船。
-相關: drag(同義字,拖) / pull(同義字,拉) / tow(同義字,拖) / long-haul(衍生字,長途的)
+相關: drag(同義字,拖) / pull(同義字,拉) / tow(同義字,拖) / long-haul(複合字,長途的)
 
 haunt | L5
 v. （鬼魂）出沒；縈繞心頭；常去 | be haunted by 被⋯所困擾
@@ -2505,7 +2505,7 @@ n. 蹄（複數 hooves／hoofs） |
 horizontal | L5
 adj. 水平的；橫的 | a horizontal line 水平線
 例: Draw a horizontal line across the middle of the page. | 在頁面中間畫一條水平線。
-相關: horizon(衍生字,地平線) / vertical(反義字,垂直的) / level(同義字,水平的) / flat(同義字,平的)
+相關: horizon(複合字,地平線) / vertical(反義字,垂直的) / level(同義字,水平的) / flat(同義字,平的)
 
 hostage | L5
 n. 人質 | take／hold sb hostage 挾持某人為人質
@@ -2800,7 +2800,7 @@ justify | L5
 v. 證明⋯有理；為⋯辯護 | justify A by B 以 B 為 A 辯護；The end justifies the means. 為達目的不擇手段
 例: Nothing can justify cheating on an exam. | 沒有任何理由可以為考試作弊辯解。
 相關: justification(衍生字,正當理由) / justice(相關字,正義) / defend(同義字,辯護) / explain(同義字,解釋)
-字根: just(正當的) + -ify(使) | 使成為正當 | justice, simplify
+字根: just(正當的) + -ify(使) | 使成為正當 | justice
 
 juvenile | L5
 adj. 青少年的；幼稚的 | juvenile delinquency 青少年犯罪
@@ -2852,7 +2852,7 @@ latitude | L5
 n. 緯度；（行動的）自由 | at a latitude of 位於緯度⋯
 例: The Tropic of Cancer passes through Chiayi at a latitude of about 23.5 degrees north. | 北回歸線約在北緯二十三點五度通過嘉義。
 相關: longitude(相關字,經度) / altitude(易混淆字,海拔) / equator(相關字,赤道) / freedom(同義字,自由)
-字根: lat(寬的) + -itude(名詞) | 寬度，引申為緯度 | longitude, altitude
+字根: lat(寬的) + -itude(名詞) | 寬度，引申為緯度 |
 
 lawmaker | L5
 n. 立法者；立法委員 |
@@ -2905,7 +2905,7 @@ n. 可能性 | in all likelihood 很可能；the likelihood of 發生⋯的可�
 lime | L5
 n. 萊姆；石灰 |
 例: Add a slice of lime to your soda water for extra flavor. | 在蘇打水裡加一片萊姆增添風味。
-相關: lemon(相關字,檸檬) / citrus(相關字,柑橘類) / limestone(衍生字,石灰岩)
+相關: lemon(相關字,檸檬) / citrus(相關字,柑橘類) / limestone(複合字,石灰岩)
 
 limp | L5
 v. 跛行；緩慢前進 |
@@ -2966,7 +2966,7 @@ longitude | L5
 n. 經度 |
 例: Taiwan lies between about 120 and 122 degrees east longitude. | 台灣大約位於東經一百二十度到一百二十二度之間。
 相關: latitude(相關字,緯度) / meridian(相關字,子午線) / equator(相關字,赤道) / coordinates(相關字,座標)
-字根: long(長的) + -itude(名詞) | 長度，引申為經度 | length, latitude
+字根: long(長的) + -itude(名詞) | 長度，引申為經度 | length
 
 lottery | L5
 n. 樂透；彩券；抽籤 | win the lottery 中樂透
@@ -3193,7 +3193,7 @@ n. 薄荷 | mint tea 薄荷茶
 n. 鑄幣廠 | in mint condition 全新的
 v. 鑄造（錢幣） |
 例: She added fresh mint leaves to her iced lemon tea. | 她在冰檸檬茶裡加了新鮮薄荷葉。
-相關: peppermint(衍生字,胡椒薄荷) / herb(相關字,香草) / coin(相關字,硬幣) / in mint condition(片語,完好如新)
+相關: peppermint(複合字,胡椒薄荷) / herb(相關字,香草) / coin(相關字,硬幣) / in mint condition(片語,完好如新)
 
 miser | L5
 n. 守財奴；吝嗇鬼 |
@@ -3247,7 +3247,7 @@ molecule | L5
 n. 分子 | water molecules 水分子
 例: A water molecule is made up of two hydrogen atoms and one oxygen atom. | 一個水分子由兩個氫原子和一個氧原子組成。
 相關: molecular(衍生字,分子的) / atom(相關字,原子) / particle(相關字,粒子) / compound(相關字,化合物)
-字根: mole(團塊) + -cule(小) | 小團塊 | particle, minuscule
+字根: mole(團塊) + -cule(小) | 小團塊 | particle
 
 monarch | L5
 n. 君主；帝王 | an absolute monarch 專制君主
@@ -3479,7 +3479,7 @@ n. 誓言；宣誓 | take an oath 宣誓；under oath 在宣誓下
 oatmeal | L5
 n. 燕麥片；燕麥粥 | a bowl of oatmeal 一碗燕麥粥
 例: I eat a bowl of oatmeal with fruit for breakfast every morning. | 我每天早上吃一碗加水果的燕麥粥當早餐。
-相關: oat(衍生字,燕麥) / cereal(相關字,穀片) / porridge(同義字,粥) / grain(相關字,穀物)
+相關: oat(複合字,燕麥) / cereal(相關字,穀片) / porridge(同義字,粥) / grain(相關字,穀物)
 
 oblong | L5
 adj. 長方形的；橢圓形的 | an oblong table 長方桌
@@ -3590,7 +3590,7 @@ outdo | L5
 v. 勝過；超越 | outdo oneself 表現超出平常水準
 例: The two brothers always try to outdo each other in sports. | 這兩兄弟在運動方面總是想勝過對方。
 相關: surpass(同義字,超越) / exceed(同義字,超過) / outperform(同義字,勝過) / beat(同義字,打敗)
-字根: out-(超過) + do(做) | 做得比⋯更多更好 | outrun, outnumber
+字根: out-(超過) + do(做) | 做得比⋯更多更好 |
 
 outgoing | L5
 adj. 外向的；友善的 | an outgoing personality 外向的個性
@@ -3635,20 +3635,20 @@ overdo | L5
 v. 做得過火；用得過度 | overdo it 做得太過頭
 例: Exercise is good for you, but don't overdo it on the first day. | 運動對你有益，但第一天別練得太過頭。
 相關: overdone(衍生字,煮過頭的；過度的) / exaggerate(同義字,誇大) / overwork(相關字,過度工作) / moderate(反義字,適度的)
-字根: over-(過度) + do(做) | 做得過度 | overeat, overwork
+字根: over-(過度) + do(做) | 做得過度 |
 
 overeat | L5
 v. 吃得過多 |
 例: People tend to overeat during the Lunar New Year holiday. | 人們在農曆新年期間往往會吃太多。
 相關: overeating(衍生字,暴食) / binge(同義字,大吃大喝) / diet(相關字,節食) / obesity(相關字,肥胖)
-字根: over-(過度) + eat(吃) | 吃得過多 | overdo, overwork
+字根: over-(過度) + eat(吃) | 吃得過多 |
 
 overflow | L5
 v. 溢出；充滿 | overflow with 充滿⋯
 n. 溢出；過剩 |
 例: The heavy rain caused the river to overflow its banks. | 大雨導致河水氾濫溢出河岸。
 相關: flood(同義字,氾濫) / spill(同義字,溢出) / brim(相關字,邊緣) / overflowing(衍生字,滿溢的)
-字根: over-(越過) + flow(流) | 流過邊緣 | overlook, overcome
+字根: over-(越過) + flow(流) | 流過邊緣 |
 
 overhear | L5
 v. 無意中聽到；偷聽到 | overhear sb. V／V-ing 無意中聽到某人⋯
@@ -3670,7 +3670,7 @@ v. 工作過度；使過勞 |
 n. 過勞 | die from overwork 過勞死
 例: Many doctors suffer from overwork and lack of sleep. | 許多醫師飽受過勞和睡眠不足之苦。
 相關: overworked(衍生字,過勞的) / exhaustion(相關字,精疲力竭) / burnout(相關字,倦怠) / overtime(相關字,加班)
-字根: over-(過度) + work(工作) | 工作過度 | overdo, overeat
+字根: over-(過度) + work(工作) | 工作過度 |
 
 oyster | L5
 n. 牡蠣；蚵仔 | oyster omelet 蚵仔煎
@@ -3717,7 +3717,7 @@ n. 相似之處；相似物 | draw a parallel between 比較⋯之間的相似�
 v. 與⋯相似 |
 例: The road runs parallel to the river for several kilometers. | 這條路與河流平行延伸好幾公里。
 相關: similar(同義字,相似的) / comparable(同義字,可比較的) / perpendicular(反義字,垂直的) / parallel universe(片語,平行宇宙)
-字根: para-(在旁邊) + allel(彼此) | 彼此並排的 | paragraph, parasite
+字根: para-(在旁邊) + allel(彼此) | 彼此並排的 |
 
 parlor | L5
 n. 店；（某種）營業場所 | beauty parlor 美容院；ice cream parlor 冰淇淋店
@@ -4095,7 +4095,7 @@ procession | L5
 n. 遊行隊伍；行列 | a religious procession 宗教遊行；in procession 列隊
 例: The Mazu procession attracts huge crowds every spring. | 媽祖遶境每年春天都吸引大批人潮。
 相關: parade(同義字,遊行) / march(同義字,行進) / proceed(衍生字,前進) / pilgrim(相關字,朝聖者)
-字根: pro-(向前) + cess(走) + -ion(名詞) | 向前行進的隊伍 | process, proceed, access
+字根: pro-(向前) + cess(走) + -ion(名詞) | 向前行進的隊伍 | process, access
 
 profile | L5
 n. 側面輪廓；人物簡介 | in profile 從側面看；profile picture 大頭貼
@@ -4232,7 +4232,7 @@ rail | L5
 n. 鐵軌；鐵路 | by rail 搭火車；high-speed rail 高鐵
 n. 欄杆；扶手 | hold the rail 握住扶手
 例: It takes less than two hours to travel from Taipei to Kaohsiung by high-speed rail. | 搭高鐵從台北到高雄不用兩小時。
-相關: railway(衍生字,鐵路) / railroad(衍生字,鐵路) / track(同義字,軌道) / handrail(衍生字,扶手)
+相關: railway(複合字,鐵路) / railroad(複合字,鐵路) / track(同義字,軌道) / handrail(複合字,扶手)
 
 rally | L5
 n. 集會；大會 | hold a rally 舉行集會
@@ -4259,7 +4259,7 @@ rattle | L5
 v. 發出咯咯聲；使緊張 | rattle on 喋喋不休
 n. 咯咯聲；（嬰兒）搖鈴 |
 例: The windows rattled during the strong earthquake. | 強烈地震時窗戶嘎嘎作響。
-相關: rattlesnake(衍生字,響尾蛇) / clatter(同義字,咔嗒聲) / shake(同義字,搖動) / unnerve(同義字,使不安)
+相關: rattlesnake(複合字,響尾蛇) / clatter(同義字,咔嗒聲) / shake(同義字,搖動) / unnerve(同義字,使不安)
 
 realm | L5
 n. 領域；範圍 | in the realm of 在⋯領域中
@@ -4353,7 +4353,7 @@ repay | L5
 v. 償還；報答 | repay a loan 償還貸款；repay sb. for 報答某人⋯
 例: I will never be able to repay my parents for all their love. | 我永遠也報答不了父母所有的愛。
 相關: repayment(衍生字,償還) / pay back(片語,償還) / reimburse(同義字,償還) / reward(同義字,回報)
-字根: re-(回) + pay(付) | 付回去 | return, refund
+字根: re-(回) + pay(付) | 付回去 |
 
 reproduce | L5
 v. 繁殖；生殖 |
@@ -4463,7 +4463,7 @@ n. 犀牛 |
 rib | L5
 n. 肋骨；排骨 | spare ribs 排骨
 例: He broke two ribs when he fell off his bike. | 他從腳踏車上摔下來時斷了兩根肋骨。
-相關: ribcage(衍生字,胸腔) / bone(相關字,骨頭) / chest(相關字,胸) / spine(相關字,脊椎)
+相關: ribcage(複合字,胸腔) / bone(相關字,骨頭) / chest(相關字,胸) / spine(相關字,脊椎)
 
 ridge | L5
 n. 山脊；脊 | mountain ridge 山脊
@@ -4498,7 +4498,7 @@ rip | L5
 v. 撕破；扯 | rip off 敲竹槓；rip up 撕碎
 n. 裂口 |
 例: He ripped open the envelope to read the letter from the university. | 他撕開信封閱讀大學寄來的信。
-相關: tear(同義字,撕) / rip-off(衍生字,敲竹槓) / shred(同義字,撕碎) / split(同義字,裂開)
+相關: tear(同義字,撕) / rip-off(複合字,敲竹槓) / shred(同義字,撕碎) / split(同義字,裂開)
 
 ripple | L5
 n. 漣漪；波紋 | a ripple effect 連鎖反應
@@ -4814,7 +4814,7 @@ v. 關上百葉窗；關閉 |
 silkworm | L5
 n. 蠶 |
 例: Silkworms eat mulberry leaves and spin cocoons of silk. | 蠶吃桑葉並吐絲結繭。
-相關: silk(衍生字,絲) / cocoon(相關字,繭) / caterpillar(相關字,毛毛蟲) / worm(相關字,蟲)
+相關: silk(複合字,絲) / cocoon(相關字,繭) / caterpillar(相關字,毛毛蟲) / worm(相關字,蟲)
 
 simmer | L5
 v. 用文火燉；即將爆發 | simmer down 平靜下來；bring to a simmer 煮到微滾
@@ -4849,7 +4849,7 @@ slaughter | L5
 v. 屠宰；屠殺 |
 n. 屠宰；屠殺 |
 例: Thousands of pigs were slaughtered to stop the spread of the disease. | 為了阻止疾病擴散，數千頭豬被撲殺。
-相關: massacre(同義字,大屠殺) / butcher(同義字,屠宰) / kill(同義字,殺) / slaughterhouse(衍生字,屠宰場)
+相關: massacre(同義字,大屠殺) / butcher(同義字,屠宰) / kill(同義字,殺) / slaughterhouse(複合字,屠宰場)
 
 slay | L5
 v. 殺害；殺死 |
@@ -5077,7 +5077,7 @@ n. 樁；柱 |
 n. 利害關係；股份；賭注 | at stake 在危險中；have a stake in 在⋯有利害關係
 v. 以⋯打賭；押上 |
 例: The lives of thousands of people are at stake. | 數千人的性命危在旦夕。
-相關: at stake(片語,處於危險中) / stakeholder(衍生字,利害關係人) / bet(同義字,賭注) / share(同義字,股份) / steak(易混淆字,牛排)
+相關: at stake(片語,處於危險中) / stakeholder(複合字,利害關係人) / bet(同義字,賭注) / share(同義字,股份) / steak(易混淆字,牛排)
 
 stalk | L5
 n. （植物的）莖；梗 |
@@ -5415,7 +5415,7 @@ n. 曬黑的膚色 | get a tan 曬黑
 v. 曬黑 |
 adj. 黃褐色的 |
 例: She got a nice tan after a week at the beach in Kenting. | 她在墾丁海邊待了一週，曬出一身漂亮的古銅膚色。
-相關: suntan(衍生字,曬黑) / tanned(衍生字,曬黑的) / sunburn(相關字,曬傷) / pale(反義字,蒼白的)
+相關: suntan(複合字,曬黑) / tanned(衍生字,曬黑的) / sunburn(相關字,曬傷) / pale(反義字,蒼白的)
 
 tangle | L5
 v. 使糾結；纏繞 | get tangled up in 被捲入；被纏住
@@ -5450,7 +5450,7 @@ teller | L5
 n. （銀行）出納員 | bank teller 銀行行員
 n. 講述者 | storyteller 說故事的人
 例: The bank teller counted the money carefully before handing it to me. | 銀行行員把錢交給我之前仔細清點了一遍。
-相關: tell(衍生字,講述) / cashier(同義字,出納員) / storyteller(衍生字,說故事者) / ATM(相關字,自動提款機)
+相關: tell(衍生字,講述) / cashier(同義字,出納員) / storyteller(複合字,說故事者) / ATM(相關字,自動提款機)
 
 tempo | L5
 n. 速度；節奏；拍子 | at a fast tempo 以快節奏
@@ -5910,7 +5910,7 @@ n. 壞人；反派 |
 vine | L5
 n. 藤蔓；葡萄藤 |
 例: Grape vines covered the walls of the old farmhouse. | 葡萄藤爬滿了老農舍的牆壁。
-相關: vineyard(衍生字,葡萄園) / grape(相關字,葡萄) / ivy(相關字,常春藤) / wine(易混淆字,葡萄酒)
+相關: vineyard(複合字,葡萄園) / grape(相關字,葡萄) / ivy(相關字,常春藤) / wine(易混淆字,葡萄酒)
 
 violinist | L5
 n. 小提琴家；小提琴手 |
@@ -5950,7 +5950,7 @@ ware | L5
 n. 器皿；製品（常用於複合字） | kitchenware 廚具；software 軟體
 n. 商品（wares） | sell one's wares 販售商品
 例: The street vendors displayed their wares on colorful blankets. | 街頭小販把他們的商品擺在彩色毯子上。
-相關: goods(同義字,商品) / merchandise(同義字,商品) / warehouse(衍生字,倉庫) / wear(易混淆字,穿)
+相關: goods(同義字,商品) / merchandise(同義字,商品) / warehouse(複合字,倉庫) / wear(易混淆字,穿)
 
 warehouse | L5
 n. 倉庫；貨棧 |
@@ -6009,7 +6009,7 @@ whirl | L5
 v. 旋轉；急轉 | whirl around 迅速轉身
 n. 旋轉；接連不斷的活動 | give it a whirl 試試看
 例: The dancers whirled around the stage in their colorful costumes. | 舞者們穿著繽紛的服裝在舞台上旋轉。
-相關: whirlwind(衍生字,旋風) / spin(同義字,旋轉) / twirl(同義字,旋轉) / swirl(同義字,打旋)
+相關: whirlwind(複合字,旋風) / spin(同義字,旋轉) / twirl(同義字,旋轉) / swirl(同義字,打旋)
 
 whisk | L5
 v. 攪打；迅速帶走 | whisk eggs 打蛋；whisk sb. away 迅速帶走某人

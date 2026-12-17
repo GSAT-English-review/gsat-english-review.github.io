@@ -49,7 +49,7 @@ actor/actress | L1
 n. 男演員／女演員 | actress 為女性形式，現在也常以 actor 統稱
 例: The actor practiced his lines for hours before the show. | 那位演員在演出前練習台詞好幾個小時。
 相關: act(衍生字,表演) / performer(同義字,表演者) / director(易混淆字,導演) / audience(相關字,觀眾)
-字根: act(表演) + -or／-ress(人) | 表演的人 | director, waitress
+字根: act(表演) + -or／-ress(人) | 表演的人 | waitress
 
 add | L1
 v. 增加；加；補充說 | add A to B 把 A 加到 B；add up to 總計
@@ -123,13 +123,13 @@ air | L1
 n. 空氣；天空；氣氛 | by air 搭飛機；in the open air 在戶外
 v. 晾；播出 | air a program 播出節目
 例: The fresh air in the mountains made us feel relaxed. | 山上的新鮮空氣讓我們覺得很放鬆。
-相關: airport(衍生字,機場) / airline(衍生字,航空公司) / atmosphere(同義字,大氣；氣氛) / oxygen(相關字,氧氣)
+相關: airport(複合字,機場) / airline(複合字,航空公司) / atmosphere(同義字,大氣；氣氛) / oxygen(相關字,氧氣)
 
 airmail | L1
 n. 航空郵件 | by airmail 以航空郵寄
 v. 以航空郵寄 |
 例: I sent the birthday card to my cousin in Canada by airmail. | 我用航空郵件把生日卡寄給在加拿大的表妹。
-相關: mail(衍生字,郵件) / postage(相關字,郵資) / letter(相關字,信)
+相關: mail(複合字,郵件) / postage(相關字,郵資) / letter(相關字,信)
 字根: air(空中) + mail(郵件) | 從空中運送的郵件 | airplane, airport
 
 airplane/plane | L1
@@ -171,7 +171,7 @@ along | L1
 prep. 沿著 | along the river 沿著河
 adv. 向前；一起 | get along with 與⋯相處；bring along 帶著
 例: We walked along the beach and watched the sunset. | 我們沿著海灘散步，看著夕陽。
-相關: alongside(衍生字,在旁邊) / across(易混淆字,橫越) / get along with(片語,相處)
+相關: alongside(複合字,在旁邊) / across(易混淆字,橫越) / get along with(片語,相處)
 
 already | L1
 adv. 已經 | 常用於完成式、肯定句；疑問句表驚訝
@@ -242,7 +242,7 @@ adj. 任何的；一些 | 用於疑問句、否定句；肯定句表「任何一
 pron. 任何一個；一些 |
 adv. 稍微；絲毫 | not any longer 不再
 例: Do you have any questions about the assignment? | 你對這份作業有任何問題嗎？
-相關: some(易混淆字,一些，用於肯定句) / anything(衍生字,任何事物) / anyone(衍生字,任何人) / no(反義字,沒有)
+相關: some(易混淆字,一些，用於肯定句) / anything(複合字,任何事物) / anyone(複合字,任何人) / no(反義字,沒有)
 
 anything | L1
 pron. 任何事物 | anything but 絕不是；if anything 若要說有什麼不同的話
@@ -366,7 +366,7 @@ n. 袋子；包包 | a plastic bag 塑膠袋
 ball | L1
 n. 球；舞會 | play ball 打球
 例: The boy kicked the ball over the fence. | 男孩把球踢過圍籬。
-相關: basketball(衍生字,籃球) / baseball(衍生字,棒球) / football(衍生字,足球)
+相關: basketball(複合字,籃球) / baseball(複合字,棒球) / football(複合字,足球)
 
 balloon | L1
 n. 氣球 | blow up a balloon 吹氣球
@@ -421,7 +421,7 @@ n. 基本原則（basics） | the basics of 基本要素
 basket | L1
 n. 籃子；（籃球）籃框 | a basket of fruit 一籃水果
 例: She put the fresh eggs into a basket. | 她把新鮮的雞蛋放進籃子裡。
-相關: basketball(衍生字,籃球) / container(同義字,容器) / bucket(相關字,水桶)
+相關: basketball(複合字,籃球) / container(同義字,容器) / bucket(相關字,水桶)
 
 basketball | L1
 n. 籃球 | play basketball 打籃球
@@ -439,7 +439,7 @@ v. 用球棒打 |
 bath | L1
 n. 洗澡；浴缸 | take a bath 泡澡
 例: After a long day of hiking, a hot bath felt wonderful. | 健行一整天後，泡個熱水澡感覺真棒。
-相關: bathe(衍生字,洗澡) / bathroom(衍生字,浴室) / shower(相關字,淋浴) / bathtub(衍生字,浴缸)
+相關: bathe(衍生字,洗澡) / bathroom(複合字,浴室) / shower(相關字,淋浴) / bathtub(複合字,浴缸)
 
 bathe | L1
 v. 洗澡；替⋯洗澡；沐浴在 | be bathed in sunlight 沐浴在陽光中
@@ -472,13 +472,13 @@ beat | L1
 v. 打；打敗；（心臟）跳動 | beat sb at 在⋯打敗某人
 n. 敲打聲；節拍；心跳 |
 例: Our team beat the champions by two points. | 我們的隊伍以兩分之差打敗冠軍隊。
-相關: defeat(同義字,擊敗) / hit(同義字,打) / win(易混淆字,贏得比賽，受詞是比賽) / heartbeat(衍生字,心跳)
+相關: defeat(同義字,擊敗) / hit(同義字,打) / win(易混淆字,贏得比賽，受詞是比賽) / heartbeat(複合字,心跳)
 
 beautiful | L1
 adj. 美麗的；美好的 |
 例: From the top of the mountain, we had a beautiful view of the city. | 從山頂上，我們看到這座城市的美麗景色。
 相關: beauty(衍生字,美) / pretty(同義字,漂亮的) / lovely(同義字,可愛的) / ugly(反義字,醜的)
-字根: beauty(美) + -ful(充滿) | 充滿美的 | careful, helpful
+字根: beauty(美) + -ful(充滿) | 充滿美的 |
 
 beauty | L1
 n. 美；美人；優點 | the beauty of 的好處
@@ -498,7 +498,7 @@ v. 變成；成為；適合 | become + 形容詞／名詞
 bed | L1
 n. 床；（河、海的）底；花圃 | go to bed 上床睡覺；make the bed 鋪床
 例: I usually go to bed before eleven on school nights. | 上學日的晚上我通常十一點前上床睡覺。
-相關: bedroom(衍生字,臥室) / sleep(相關字,睡覺) / sheet(相關字,床單)
+相關: bedroom(複合字,臥室) / sleep(相關字,睡覺) / sheet(相關字,床單)
 
 bee | L1
 n. 蜜蜂 | as busy as a bee 非常忙碌
@@ -531,7 +531,7 @@ v. 相信；認為 | believe in 信仰；信任
 bell | L1
 n. 鈴；鐘 | ring a bell 聽起來耳熟
 例: The students rushed out of the classroom when the bell rang. | 鐘聲一響，學生們就衝出教室。
-相關: ring(相關字,鈴響) / alarm(相關字,警報) / doorbell(衍生字,門鈴)
+相關: ring(相關字,鈴響) / alarm(相關字,警報) / doorbell(複合字,門鈴)
 
 belong | L1
 v. 屬於；應在（某處） | belong to + 人／團體（不用進行式）
@@ -587,7 +587,7 @@ n. 鳥 | kill two birds with one stone 一石二鳥
 birth | L1
 n. 出生；誕生；出身 | give birth to 生下；by birth 天生地
 例: She gave birth to a healthy baby girl last month. | 她上個月生下一個健康的女嬰。
-相關: birthday(衍生字,生日) / born(相關字,出生的) / death(反義字,死亡) / birthplace(衍生字,出生地)
+相關: birthday(複合字,生日) / born(相關字,出生的) / death(反義字,死亡) / birthplace(複合字,出生地)
 
 bit | L1
 n. 一點點；小片 | a bit 有點；bit by bit 一點一點地
@@ -604,7 +604,7 @@ black | L1
 adj. 黑色的；黑暗的 | black coffee 不加奶精的咖啡
 n. 黑色 |
 例: He took his coffee black without any sugar. | 他喝黑咖啡，不加糖。
-相關: white(反義字,白色) / dark(同義字,黑暗的) / blackboard(衍生字,黑板)
+相關: white(反義字,白色) / dark(同義字,黑暗的) / blackboard(複合字,黑板)
 
 block | L1
 n. 街區；大塊；障礙物 | two blocks away 隔兩條街
@@ -637,7 +637,7 @@ n. 船；小船 | by boat 搭船
 body | L1
 n. 身體；主體；屍體 | body language 肢體語言
 例: Regular exercise keeps both your body and mind healthy. | 規律運動能讓身心都保持健康。
-相關: physical(相關字,身體的) / mind(相關字,心智) / nobody(衍生字,沒有人) / corpse(相關字,屍體)
+相關: physical(相關字,身體的) / mind(相關字,心智) / nobody(複合字,沒有人) / corpse(相關字,屍體)
 
 bone | L1
 n. 骨頭 | break a bone 骨折
@@ -648,7 +648,7 @@ book | L1
 n. 書 |
 v. 預訂 | book a table／room 訂位／訂房
 例: I booked a hotel room online before buying a guidebook. | 買旅遊指南前，我先在網路上訂了飯店房間。
-相關: reserve(同義字,預訂) / bookstore(衍生字,書店) / booklet(衍生字,小冊子) / novel(相關字,小說)
+相關: reserve(同義字,預訂) / bookstore(複合字,書店) / booklet(衍生字,小冊子) / novel(相關字,小說)
 
 born | L1
 adj. 出生的；天生的 | be born in／on 出生於；a born leader 天生的領袖
@@ -682,7 +682,7 @@ v. 裝箱；拳擊 | boxing 拳擊
 boy | L1
 n. 男孩 |
 例: The boy helped the old woman carry her bags across the street. | 那個男孩幫老太太提著袋子過馬路。
-相關: girl(反義字,女孩) / boyfriend(衍生字,男朋友) / boyhood(衍生字,少年時期)
+相關: girl(反義字,女孩) / boyfriend(複合字,男朋友) / boyhood(衍生字,少年時期)
 
 brave | L1
 adj. 勇敢的 |
@@ -699,7 +699,7 @@ break | L1
 v. 打破；弄壞；違反；中斷 | break the law 違法；break down 故障；break out 爆發
 n. 休息；中斷 | take a break 休息一下
 例: Let's take a short break before we continue the meeting. | 我們先休息一下再繼續開會。
-相關: broken(衍生字,破碎的) / breakfast(衍生字,早餐) / break down(片語,故障) / break out(片語,爆發)
+相關: broken(衍生字,破碎的) / breakfast(複合字,早餐) / break down(片語,故障) / break out(片語,爆發)
 
 breakfast | L1
 n. 早餐 | have breakfast 吃早餐（三餐前不加冠詞）
@@ -846,7 +846,7 @@ n. 汽車；（火車）車廂 | by car 開車
 card | L1
 n. 卡片；紙牌 | play cards 玩撲克牌；credit card 信用卡
 例: I wrote a thank-you card to my teacher. | 我寫了一張感謝卡給老師。
-相關: postcard(衍生字,明信片) / greeting(相關字,問候) / cardboard(衍生字,硬紙板)
+相關: postcard(衍生字,明信片) / greeting(相關字,問候) / cardboard(複合字,硬紙板)
 
 care | L1
 n. 照顧；小心；憂慮 | take care of 照顧；with care 小心地
@@ -858,7 +858,7 @@ careful | L1
 adj. 小心的；仔細的 | be careful of／with 小心
 例: Be careful when you cross the street. | 過馬路時要小心。
 相關: care(衍生字,小心) / careless(反義字,粗心的) / cautious(同義字,謹慎的) / carefully(衍生字,小心地)
-字根: care(小心) + -ful(充滿) | 充滿注意力的 | careless, helpful
+字根: care(小心) + -ful(充滿) | 充滿注意力的 | careless
 
 carry | L1
 v. 攜帶；搬運；傳播 | carry out 執行；carry on 繼續
@@ -891,7 +891,7 @@ v. 導致；引起 | cause sb to V 使某人⋯
 cent | L1
 n. 分（貨幣單位，百分之一元） | per cent 百分之⋯
 例: This pencil costs only fifty cents. | 這支鉛筆只要五十分。
-相關: dollar(相關字,元) / percent(衍生字,百分比) / century(衍生字,世紀)
+相關: dollar(相關字,元) / percent(複合字,百分比) / century(衍生字,世紀)
 字根: cent(百) | 源自拉丁文 centum「一百」 | century, percent, centimeter
 
 center | L1
@@ -973,7 +973,7 @@ n. 城市 | city hall 市政府
 class | L1
 n. 班級；課；等級；階級 | in class 上課中；first class 頭等艙
 例: There are thirty-five students in our class. | 我們班上有三十五個學生。
-相關: classmate(衍生字,同班同學) / classroom(衍生字,教室) / classify(衍生字,分類) / lesson(同義字,課)
+相關: classmate(複合字,同班同學) / classroom(複合字,教室) / classify(衍生字,分類) / lesson(同義字,課)
 
 clean | L1
 adj. 乾淨的；清潔的 |
@@ -1085,7 +1085,7 @@ v. 使變涼 | cool down 冷卻；冷靜下來
 corn | L1
 n. 玉米 |
 例: We had grilled corn at the night market. | 我們在夜市吃了烤玉米。
-相關: grain(相關字,穀物) / wheat(相關字,小麥) / popcorn(衍生字,爆米花)
+相關: grain(相關字,穀物) / wheat(相關字,小麥) / popcorn(複合字,爆米花)
 
 correct | L1
 adj. 正確的 |
@@ -1108,7 +1108,7 @@ n. 計數；總數 |
 country | L1
 n. 國家；鄉下 | in the country 在鄉下
 例: My family moved from the city to the country for a quieter life. | 我們家從城市搬到鄉下，過更安靜的生活。
-相關: nation(同義字,國家) / countryside(衍生字,鄉間) / city(反義字,城市) / rural(相關字,鄉村的)
+相關: nation(同義字,國家) / countryside(複合字,鄉間) / city(反義字,城市) / rural(相關字,鄉村的)
 
 course | L1
 n. 課程；路線；過程；（一道）菜 | of course 當然；in the course of 在⋯過程中
@@ -1201,17 +1201,17 @@ n. 椰棗 |
 daughter | L1
 n. 女兒 |
 例: Their daughter is studying medicine in Taichung. | 他們的女兒在台中讀醫學。
-相關: son(相關字,兒子) / child(相關字,孩子) / granddaughter(衍生字,孫女)
+相關: son(相關字,兒子) / child(相關字,孩子) / granddaughter(複合字,孫女)
 
 day | L1
 n. 白天；一天；時代 | these days 現今；one day 有一天；day by day 日復一日
 例: These days, more and more people shop online. | 現今越來越多人在網路上購物。
-相關: daily(衍生字,每天的) / today(衍生字,今天) / night(反義字,夜晚) / daytime(衍生字,白天)
+相關: daily(衍生字,每天的) / today(複合字,今天) / night(反義字,夜晚) / daytime(複合字,白天)
 
 dead | L1
 adj. 死的；沒電的；無生氣的 | a dead battery 沒電的電池
 例: My phone is dead, so I can't call you. | 我的手機沒電了，所以不能打給你。
-相關: die(衍生字,死) / death(衍生字,死亡) / alive(反義字,活著的) / deadline(衍生字,截止期限)
+相關: die(衍生字,死) / death(衍生字,死亡) / alive(反義字,活著的) / deadline(複合字,截止期限)
 
 deal | L1
 v. 處理；經營；發牌 | deal with 處理；應付
@@ -1338,7 +1338,7 @@ n. 元（貨幣單位） | buck 為口語說法
 door | L1
 n. 門 | next door 隔壁；from door to door 挨家挨戶
 例: Our new neighbors live next door. | 我們的新鄰居住在隔壁。
-相關: gate(同義字,大門) / doorway(衍生字,門口) / window(相關字,窗戶)
+相關: gate(同義字,大門) / doorway(複合字,門口) / window(相關字,窗戶)
 
 dove | L1
 n. 鴿子；和平主義者 | a symbol of peace 和平的象徵
@@ -1349,7 +1349,7 @@ down | L1
 adv. 向下；（數量）減少；沮喪 | calm down 冷靜；slow down 減速；feel down 心情低落
 prep. 沿著⋯而下 | walk down the street 沿街走
 例: The price of vegetables went down after the typhoon season. | 颱風季過後菜價下跌了。
-相關: up(反義字,向上) / downstairs(衍生字,在樓下) / downtown(衍生字,市中心) / calm down(片語,冷靜)
+相關: up(反義字,向上) / downstairs(複合字,在樓下) / downtown(複合字,市中心) / calm down(片語,冷靜)
 
 downstairs | L1
 adv. 在樓下；往樓下 |
@@ -1409,7 +1409,7 @@ duckling | L1
 n. 小鴨 | the ugly duckling 醜小鴨
 例: The ducklings followed their mother into the pond. | 小鴨們跟著母鴨進入池塘。
 相關: duck(衍生字,鴨子) / chick(相關字,小雞)
-字根: duck(鴨) + -ling(小的) | 小鴨子 | darling, seedling
+字根: duck(鴨) + -ling(小的) | 小鴨子 |
 
 during | L1
 prep. 在⋯期間 | during + 名詞（不接子句）；while + 子句
@@ -1442,7 +1442,7 @@ adv. 早地；提早 |
 earth | L1
 n. 地球；土地；泥土 | on earth 究竟（用於疑問詞後）
 例: What on earth are you doing here? | 你究竟在這裡做什麼？
-相關: planet(同義字,行星) / world(同義字,世界) / soil(同義字,土壤) / earthquake(衍生字,地震)
+相關: planet(同義字,行星) / world(同義字,世界) / soil(同義字,土壤) / earthquake(複合字,地震)
 
 ease | L1
 n. 容易；舒適；自在 | with ease 輕鬆地；at ease 自在的
@@ -1512,7 +1512,7 @@ n. 十一 |
 else | L1
 adv. 其他；另外 | or else 否則；what else 還有什麼
 例: Hurry up, or else you'll miss the train. | 快一點，否則你會錯過火車。
-相關: other(同義字,其他的) / otherwise(同義字,否則) / elsewhere(衍生字,在別處) / or else(片語,否則)
+相關: other(同義字,其他的) / otherwise(同義字,否則) / elsewhere(複合字,在別處) / or else(片語,否則)
 
 end | L1
 n. 結束；末端；目的 | in the end 最後；at the end of 在⋯的末端；make ends meet 收支平衡
@@ -1560,12 +1560,12 @@ n. 傍晚；晚上 | in the evening；on Friday evening
 ever | L1
 adv. 曾經；從來；永遠 | Have you ever V-p.p.?；ever since 從那時起；forever 永遠
 例: Have you ever been to Japan? | 你曾經去過日本嗎？
-相關: never(反義字,從不) / forever(衍生字,永遠) / however(衍生字,然而) / ever since(片語,從那時起)
+相關: never(反義字,從不) / forever(複合字,永遠) / however(複合字,然而) / ever since(片語,從那時起)
 
 every | L1
 adj. 每一；每個 | every + 單數名詞；every other day 每隔一天；every now and then 偶爾
 例: Every student in the class has to give a presentation. | 班上每個學生都要上台報告。
-相關: each(易混淆字,各個，強調個別) / all(同義字,全部) / everyone(衍生字,每個人) / everything(衍生字,每件事)
+相關: each(易混淆字,各個，強調個別) / all(同義字,全部) / everyone(複合字,每個人) / everything(複合字,每件事)
 
 examination/exam | L1
 n. 考試；檢查 | take／pass／fail an exam 參加／通過／沒通過考試；a medical examination 健康檢查
@@ -1592,7 +1592,7 @@ conj. 只是；除了 |
 eye | L1
 n. 眼睛；眼光 | keep an eye on 留意；see eye to eye 意見一致
 例: Could you keep an eye on my bag while I go to the restroom? | 我去洗手間時，可以幫我看一下包包嗎？
-相關: eyesight(衍生字,視力) / eyebrow(衍生字,眉毛) / vision(同義字,視力) / keep an eye on(片語,留意)
+相關: eyesight(複合字,視力) / eyebrow(複合字,眉毛) / vision(同義字,視力) / keep an eye on(片語,留意)
 
 face | L1
 n. 臉；表面 | face to face 面對面；make a face 扮鬼臉；lose face 丟臉
@@ -1609,7 +1609,7 @@ factory | L1
 n. 工廠 |
 例: The factory produces thousands of bicycles every month. | 這間工廠每月生產數千台腳踏車。
 相關: plant(同義字,工廠) / manufacture(相關字,製造) / worker(相關字,工人)
-字根: fact(做) + -ory(場所) | 做東西的地方 | manufacture, laboratory
+字根: fact(做) + -ory(場所) | 做東西的地方 | manufacture
 
 fall | L1
 v. 落下；跌倒；下降；變成 | fall asleep 睡著；fall in love 墜入愛河；fall behind 落後
@@ -1655,7 +1655,7 @@ adj. 快的；（鐘錶）快的 | fast food 速食
 adv. 快地；牢固地 | fast asleep 熟睡
 n. 齋戒；禁食 |
 例: The baby was fast asleep in his mother's arms. | 嬰兒在媽媽懷裡睡得很熟。
-相關: quick(同義字,快的) / rapid(同義字,迅速的) / slow(反義字,慢的) / breakfast(衍生字,早餐)
+相關: quick(同義字,快的) / rapid(同義字,迅速的) / slow(反義字,慢的) / breakfast(複合字,早餐)
 
 fat | L1
 adj. 胖的；肥的；厚的 |
@@ -1682,7 +1682,7 @@ n. 二月 |
 feed | L1
 v. 餵；供養 | feed on 以⋯為食；be fed up with 受夠了
 例: Pandas feed mainly on bamboo. | 貓熊主要以竹子為食。
-相關: food(相關字,食物) / nourish(同義字,滋養) / feedback(衍生字,回饋) / be fed up with(片語,受夠了)
+相關: food(相關字,食物) / nourish(同義字,滋養) / feedback(複合字,回饋) / be fed up with(片語,受夠了)
 
 feel | L1
 v. 感覺；覺得；摸起來 | feel like V-ing 想要；feel free to V 隨意
@@ -1749,7 +1749,7 @@ v. 處以罰款 | be fined for 因⋯被罰款
 finger | L1
 n. 手指 | keep one's fingers crossed 祈求好運
 例: Let's keep our fingers crossed that we win the game. | 我們一起祈禱能贏得比賽吧。
-相關: thumb(相關字,拇指) / hand(相關字,手) / nail(相關字,指甲) / fingerprint(衍生字,指紋)
+相關: thumb(相關字,拇指) / hand(相關字,手) / nail(相關字,指甲) / fingerprint(複合字,指紋)
 
 finish | L1
 v. 完成；結束 | finish V-ing（不接 to V）
@@ -1762,7 +1762,7 @@ fire | L1
 n. 火；火災 | catch fire 著火；on fire 著火的
 v. 開火；開除；激發 | be fired 被開除
 例: He was fired for being late too many times. | 他因為太常遲到被開除了。
-相關: fireman(衍生字,消防員) / fireworks(衍生字,煙火) / burn(同義字,燃燒) / dismiss(同義字,開除)
+相關: fireman(複合字,消防員) / fireworks(複合字,煙火) / burn(同義字,燃燒) / dismiss(同義字,開除)
 
 first | L1
 adj. 第一的；最初的 | for the first time 第一次
@@ -1817,7 +1817,7 @@ n. 食物 | fast food 速食；food poisoning 食物中毒
 foot | L1
 n. 腳；英尺；底部 | 複數 feet；on foot 步行；at the foot of 在⋯腳下
 例: We went to the park on foot. | 我們走路去公園。
-相關: football(衍生字,足球) / footprint(衍生字,腳印) / toe(相關字,腳趾) / on foot(片語,步行)
+相關: football(複合字,足球) / footprint(複合字,腳印) / toe(相關字,腳趾) / on foot(片語,步行)
 
 for | L1
 prep. 為了；給；對於；持續（一段時間）；支持 | for a long time；be for 支持
@@ -1875,7 +1875,7 @@ v. 釋放 |
 fresh | L1
 adj. 新鮮的；清新的；新的 | fresh air 新鮮空氣；a fresh start 重新開始
 例: The market sells fresh fish every morning. | 市場每天早上賣新鮮的魚。
-相關: freshman(衍生字,新生) / refresh(衍生字,使恢復精神) / stale(反義字,不新鮮的) / new(同義字,新的)
+相關: freshman(複合字,新生) / refresh(衍生字,使恢復精神) / stale(反義字,不新鮮的) / new(同義字,新的)
 
 Friday/Fri. | L1
 n. 星期五 | on Friday
@@ -1964,7 +1964,7 @@ n. 禮物；天賦 | have a gift for 有⋯的天賦
 girl | L1
 n. 女孩 |
 例: The girl in the red dress is my cousin. | 穿紅洋裝的女孩是我表妹。
-相關: boy(反義字,男孩) / girlfriend(衍生字,女朋友) / lady(相關字,女士)
+相關: boy(反義字,男孩) / girlfriend(複合字,女朋友) / lady(相關字,女士)
 
 give | L1
 v. 給；提供；舉辦 | give up 放棄；give away 贈送；洩露；give in 屈服；give a speech 演講
@@ -1984,7 +1984,7 @@ n. 玻璃；玻璃杯 | a glass of water 一杯水
 glasses | L1
 n. 眼鏡 | a pair of glasses 一副眼鏡；wear glasses 戴眼鏡
 例: She has worn glasses since she was in elementary school. | 她從國小就開始戴眼鏡了。
-相關: spectacles(同義字,眼鏡) / sunglasses(衍生字,太陽眼鏡) / lens(相關字,鏡片)
+相關: spectacles(同義字,眼鏡) / sunglasses(複合字,太陽眼鏡) / lens(相關字,鏡片)
 
 go | L1
 v. 去；進行；變成 | go on 繼續；go through 經歷；go bad 變質
@@ -2021,7 +2021,7 @@ n. 鵝 | 複數 geese
 grand | L1
 adj. 宏偉的；盛大的；重大的 | a grand opening 盛大開幕
 例: The hotel held a grand opening party last weekend. | 這間飯店上週末舉辦了盛大的開幕派對。
-相關: grandeur(衍生字,壯麗) / magnificent(同義字,壯麗的) / splendid(同義字,壯觀的) / grandparent(衍生字,祖父母)
+相關: grandeur(衍生字,壯麗) / magnificent(同義字,壯麗的) / splendid(同義字,壯觀的) / grandparent(複合字,祖父母)
 
 grandchild | L1
 n. 孫子；孫女；外孫 | 複數 grandchildren
@@ -2052,7 +2052,7 @@ n. 孫子；外孫 |
 grass | L1
 n. 草；草地 |
 例: Please keep off the grass. | 請勿踐踏草地。
-相關: grassland(衍生字,草原) / lawn(同義字,草坪) / weed(相關字,雜草)
+相關: grassland(複合字,草原) / lawn(同義字,草坪) / weed(相關字,雜草)
 
 gray/grey | L1
 adj. 灰色的；灰白的 | gray 為美式，grey 為英式
@@ -2069,12 +2069,12 @@ green | L1
 adj. 綠色的；環保的；生手的 | green energy 綠色能源
 n. 綠色；草地 |
 例: The government encourages people to use green energy. | 政府鼓勵民眾使用綠色能源。
-相關: greenhouse(衍生字,溫室) / environmental(同義字,環保的) / eco-friendly(同義字,環保的)
+相關: greenhouse(複合字,溫室) / environmental(同義字,環保的) / eco-friendly(同義字,環保的)
 
 ground | L1
 n. 地面；土地；場地；理由 | on the ground(s) of 基於⋯理由；playground 操場
 例: The leaves fell to the ground one by one. | 葉子一片片落到地上。
-相關: background(衍生字,背景) / earth(同義字,土地) / floor(同義字,地面) / basis(同義字,根據)
+相關: background(複合字,背景) / earth(同義字,土地) / floor(同義字,地面) / basis(同義字,根據)
 
 group | L1
 n. 團體；組 | in groups 分組地；a group of 一群
@@ -2102,7 +2102,7 @@ guide | L1
 n. 導遊；嚮導；指南 | a tour guide 導遊
 v. 引導；指導 |
 例: Our tour guide showed us around the old town. | 導遊帶我們參觀老城區。
-相關: guidance(衍生字,指導) / guideline(衍生字,準則) / lead(同義字,引導) / direct(同義字,指引)
+相關: guidance(衍生字,指導) / guideline(複合字,準則) / lead(同義字,引導) / direct(同義字,指引)
 
 gun | L1
 n. 槍 |
@@ -2112,12 +2112,12 @@ n. 槍 |
 hair | L1
 n. 頭髮；毛髮 | 頭髮全體不可數
 例: She has long black hair. | 她有一頭烏黑的長髮。
-相關: haircut(衍生字,理髮) / hairdresser(衍生字,美髮師) / bald(相關字,禿頭的)
+相關: haircut(複合字,理髮) / hairdresser(複合字,美髮師) / bald(相關字,禿頭的)
 
 haircut | L1
 n. 理髮；髮型 | get a haircut 去剪頭髮
 例: I need to get a haircut before school starts. | 開學前我得去剪頭髮。
-相關: barber(相關字,理髮師) / hairstyle(同義字,髮型) / hair(衍生字,頭髮)
+相關: barber(相關字,理髮師) / hairstyle(同義字,髮型) / hair(複合字,頭髮)
 字根: hair(頭髮) + cut(剪) | 剪頭髮 | shortcut
 
 half | L1
@@ -2125,7 +2125,7 @@ n. 一半 | 複數 halves；in half 成兩半
 adj. 一半的 |
 adv. 一半地 | half an hour 半小時
 例: I'll be ready in half an hour. | 我半小時後就準備好。
-相關: quarter(相關字,四分之一) / whole(反義字,全部) / halfway(衍生字,半途)
+相關: quarter(相關字,四分之一) / whole(反義字,全部) / halfway(複合字,半途)
 
 ham | L1
 n. 火腿 |
@@ -2180,7 +2180,7 @@ head | L1
 n. 頭；首領；頭腦 | head of state 國家元首
 v. 前往；率領 | head for 前往
 例: After school, we headed for the library. | 放學後我們前往圖書館。
-相關: headache(衍生字,頭痛) / leader(同義字,領導者) / heading(衍生字,標題) / head for(片語,前往)
+相關: headache(複合字,頭痛) / leader(同義字,領導者) / heading(衍生字,標題) / head for(片語,前往)
 
 health | L1
 n. 健康 | in good health 健康良好
@@ -2222,7 +2222,7 @@ n. 幫助 |
 her(s) | L1
 pron. 她（受格）；她的；她的東西（hers） |
 例: That bag isn't mine; I think it's hers. | 那個包包不是我的，我想是她的。
-相關: she(衍生字,她) / herself(衍生字,她自己) / his(相關字,他的)
+相關: she(衍生字,她) / herself(複合字,她自己) / his(相關字,他的)
 
 here | L1
 adv. 這裡；在這裡 | here and there 到處；Here you are. 拿去吧
@@ -2282,7 +2282,7 @@ home | L1
 n. 家；家鄉 | at home 在家；自在
 adv. 在家；回家 | go home（不加 to）
 例: Make yourself at home. | 別客氣，當自己家。
-相關: house(易混淆字,房子) / homeless(衍生字,無家可歸的) / hometown(衍生字,家鄉) / homework(衍生字,作業)
+相關: house(易混淆字,房子) / homeless(衍生字,無家可歸的) / hometown(複合字,家鄉) / homework(複合字,作業)
 
 homework | L1
 n. 家庭作業 | do one's homework 寫作業（不可數）
@@ -2315,12 +2315,12 @@ house | L1
 n. 房子；家庭 |
 v. 提供住處；收容 |
 例: This old house was built by my great-grandfather. | 這棟老房子是我曾祖父蓋的。
-相關: housing(衍生字,住房) / household(衍生字,家庭) / home(易混淆字,家) / housework(衍生字,家事)
+相關: housing(衍生字,住房) / household(複合字,家庭) / home(易混淆字,家) / housework(複合字,家事)
 
 how | L1
 adv. 如何；多麼 | how about 如何；how long／often／much 多久／多常／多少
 例: How often do you go to the gym? | 你多久去一次健身房？
-相關: however(衍生字,然而；無論如何) / what(相關字,什麼) / why(相關字,為什麼)
+相關: however(複合字,然而；無論如何) / what(相關字,什麼) / why(相關字,為什麼)
 
 huge | L1
 adj. 巨大的；龐大的 |
@@ -2384,7 +2384,7 @@ in | L1
 prep. 在⋯裡面；在（月份、年份、季節）；以（語言、方式）；在⋯之後 | in 2025；in English；in two hours 兩小時後
 adv. 在家；進來 |
 例: The train will arrive in ten minutes. | 火車十分鐘後抵達。
-相關: inside(同義字,在裡面) / out(反義字,在外面) / into(衍生字,到⋯裡面) / at(易混淆字,在（時間點）)
+相關: inside(同義字,在裡面) / out(反義字,在外面) / into(複合字,到⋯裡面) / at(易混淆字,在（時間點）)
 
 inch | L1
 n. 英寸 | inch by inch 一點一點地
@@ -2431,7 +2431,7 @@ pron. 它；（虛主詞、虛受詞） | It takes + 時間 + to V；make it 成
 its | L1
 pron. 它的 | its（所有格）≠ it's（it is）
 例: The company changed its name last year. | 這家公司去年改了名字。
-相關: it(衍生字,它) / it's(易混淆字,it is 的縮寫) / itself(衍生字,它自己)
+相關: it(衍生字,它) / it's(易混淆字,it is 的縮寫) / itself(複合字,它自己)
 
 jam | L1
 n. 果醬 | strawberry jam 草莓醬
@@ -2499,19 +2499,19 @@ v. 保持；保留；持續；飼養 | keep V-ing 持續；keep sb from V-ing �
 keeper | L1
 n. 看守人；管理員 | goalkeeper 守門員；zookeeper 動物園管理員
 例: The zookeeper feeds the lions twice a day. | 動物園管理員一天餵獅子兩次。
-相關: keep(衍生字,保管) / guard(同義字,警衛) / goalkeeper(衍生字,守門員)
+相關: keep(衍生字,保管) / guard(同義字,警衛) / goalkeeper(複合字,守門員)
 
 key | L1
 n. 鑰匙；關鍵；答案 | the key to ⋯的關鍵（to 為介系詞）
 adj. 關鍵的；主要的 | a key factor 關鍵因素
 例: Hard work is the key to success. | 努力是成功的關鍵。
-相關: keyboard(衍生字,鍵盤) / lock(相關字,鎖) / crucial(同義字,關鍵的) / essential(同義字,必要的)
+相關: keyboard(複合字,鍵盤) / lock(相關字,鎖) / crucial(同義字,關鍵的) / essential(同義字,必要的)
 
 kick | L1
 v. 踢 | kick off 開始；kick a habit 戒除習慣
 n. 踢；（口語）樂趣 |
 例: The soccer match will kick off at three o'clock. | 足球賽三點開踢。
-相關: kickoff(衍生字,開球) / hit(相關字,打) / soccer(相關字,足球)
+相關: kickoff(複合字,開球) / hit(相關字,打) / soccer(相關字,足球)
 
 kid | L1
 n. 小孩 |
@@ -2601,7 +2601,7 @@ land | L1
 n. 陸地；土地；國土 | by land 經由陸路
 v. 降落；登陸；獲得 | land a job 找到工作
 例: The plane landed safely despite the strong wind. | 儘管風很大，飛機仍安全降落。
-相關: landscape(衍生字,風景) / landmark(衍生字,地標) / take off(反義字,起飛) / ground(同義字,土地)
+相關: landscape(衍生字,風景) / landmark(複合字,地標) / take off(反義字,起飛) / ground(同義字,土地)
 
 large | L1
 adj. 大的；大量的 | a large number of 大量的（可數）；a large amount of 大量的（不可數）
@@ -2619,7 +2619,7 @@ late | L1
 adj. 遲的；晚的；已故的 | be late for 遲到；the late president 已故的總統
 adv. 遲地；晚地 |
 例: Sorry I'm late—the bus didn't come on time. | 抱歉我遲到了，公車沒準時來。
-相關: lately(易混淆字,最近) / later(衍生字,稍後) / early(反義字,早的) / latest(衍生字,最新的)
+相關: lately(易混淆字,最近) / later(衍生字,稍後) / early(反義字,早的) / latest(相關字,最新的；late 的最高級)
 
 laugh | L1
 v. 笑；嘲笑 | laugh at 嘲笑
@@ -2727,7 +2727,7 @@ n. 謊言 |
 life | L1
 n. 生命；生活；一生 | 複數 lives；for life 終身
 例: She devoted her life to helping poor children. | 她一生致力於幫助貧困兒童。
-相關: live(衍生字,活) / lively(衍生字,活潑的) / lifetime(衍生字,一生) / death(反義字,死亡)
+相關: live(衍生字,活) / lively(衍生字,活潑的) / lifetime(複合字,一生) / death(反義字,死亡)
 
 lift | L1
 v. 舉起；提高；解除 | lift a ban 解除禁令
@@ -2774,7 +2774,7 @@ n. 獅子 |
 lip | L1
 n. 嘴唇 | lipstick 口紅
 例: She bit her lip nervously before going on stage. | 她上台前緊張地咬著嘴唇。
-相關: mouth(相關字,嘴) / lipstick(衍生字,口紅) / tongue(相關字,舌頭)
+相關: mouth(相關字,嘴) / lipstick(複合字,口紅) / tongue(相關字,舌頭)
 
 list | L1
 n. 清單；名單 | a shopping list 購物清單
@@ -2861,7 +2861,7 @@ mail | L1
 n. 郵件 | by mail 郵寄
 v. 郵寄 |
 例: I'll mail you the photos tomorrow. | 我明天把照片寄給你。
-相關: email(衍生字,電子郵件) / mailbox(衍生字,郵筒) / post(同義字,郵寄) / letter(相關字,信)
+相關: email(衍生字,電子郵件) / mailbox(複合字,郵筒) / post(同義字,郵寄) / letter(相關字,信)
 
 make | L1
 v. 製作；使；賺 | make sb V 使某人；make money 賺錢；make up 編造；化妝；make up one's mind 下定決心
@@ -2871,7 +2871,7 @@ v. 製作；使；賺 | make sb V 使某人；make money 賺錢；make up 編造
 man | L1
 n. 男人；人；人類 | 複數 men
 例: The man in the black suit is our new principal. | 穿黑色西裝的男人是我們的新校長。
-相關: woman(反義字,女人) / mankind(衍生字,人類) / gentleman(衍生字,紳士)
+相關: woman(反義字,女人) / mankind(複合字,人類) / gentleman(複合字,紳士)
 
 many | L1
 adj. 許多的 | many + 可數複數名詞；many a + 單數名詞 許多
@@ -2905,7 +2905,7 @@ master | L1
 n. 主人；大師；碩士 | a master's degree 碩士學位
 v. 精通；掌握 | master a language 精通一種語言
 例: It takes years to master a foreign language. | 精通一門外語需要多年時間。
-相關: mastery(衍生字,精通) / expert(同義字,專家) / servant(反義字,僕人) / masterpiece(衍生字,傑作)
+相關: mastery(衍生字,精通) / expert(同義字,專家) / servant(反義字,僕人) / masterpiece(複合字,傑作)
 
 match | L1
 n. 比賽；對手 | be no match for 不是⋯的對手
@@ -2928,7 +2928,7 @@ n. 五月 |
 may | L1
 aux. 可以；可能；祝 | may as well 不妨；May you be happy! 祝你快樂
 例: You may use my computer if you need it. | 如果你需要，可以用我的電腦。
-相關: might(衍生字,may 的過去式；可能) / maybe(衍生字,也許) / can(同義字,可以)
+相關: might(衍生字,may 的過去式；可能) / maybe(複合字,也許) / can(同義字,可以)
 
 maybe | L1
 adv. 也許 | maybe（副詞，句首）≠ may be（助動詞 + be）
@@ -3004,7 +3004,7 @@ n. 錯誤 | by mistake 錯誤地；make a mistake 犯錯
 v. 誤認；弄錯 | mistake A for B 把 A 誤認為 B
 例: I often mistake him for his twin brother. | 我常把他誤認成他的雙胞胎哥哥。
 相關: mistaken(衍生字,錯誤的) / error(同義字,錯誤) / fault(同義字,過錯) / by mistake(片語,錯誤地)
-字根: mis-(錯誤) + take(拿) | 拿錯了 | misunderstand, misuse
+字根: mis-(錯誤) + take(拿) | 拿錯了 |
 
 moment | L1
 n. 片刻；時刻 | at the moment 此刻；for a moment 一會兒；the moment + 子句 一⋯就
@@ -3143,7 +3143,7 @@ name | L1
 n. 名字；名聲 | make a name for oneself 成名
 v. 命名；說出名字 | be named after 以⋯命名
 例: The baby was named after her grandmother. | 這個寶寶以她奶奶的名字命名。
-相關: nickname(衍生字,綽號) / title(同義字,名稱) / reputation(同義字,名聲)
+相關: nickname(複合字,綽號) / title(同義字,名稱) / reputation(同義字,名聲)
 
 nation | L1
 n. 國家；民族 | the United Nations 聯合國
@@ -3162,12 +3162,12 @@ prep. 在⋯附近 |
 adj. 近的 | in the near future 在不久的將來
 adv. 接近 |
 例: There is a convenience store near my house. | 我家附近有一家便利商店。
-相關: nearby(衍生字,附近的) / nearly(易混淆字,幾乎) / close(同義字,靠近的) / far(反義字,遠的)
+相關: nearby(複合字,附近的) / nearly(易混淆字,幾乎) / close(同義字,靠近的) / far(反義字,遠的)
 
 neck | L1
 n. 脖子 | neck and neck 不分上下
 例: The two runners were neck and neck until the last meter. | 兩位跑者直到最後一公尺都不分上下。
-相關: necklace(衍生字,項鍊) / throat(相關字,喉嚨) / shoulder(相關字,肩膀)
+相關: necklace(複合字,項鍊) / throat(相關字,喉嚨) / shoulder(相關字,肩膀)
 
 need | L1
 v. 需要 | need to V；need V-ing = need to be p.p.（被動含意）
@@ -3189,7 +3189,7 @@ adj. 新的；陌生的 | be new to 對⋯不熟悉
 news | L1
 n. 新聞；消息 | 不可數；a piece of news 一則消息；No news is good news. 沒消息就是好消息
 例: Have you heard the good news? Our team won! | 你聽到好消息了嗎？我們隊贏了！
-相關: newspaper(衍生字,報紙) / information(同義字,消息) / report(同義字,報導)
+相關: newspaper(複合字,報紙) / information(同義字,消息) / report(同義字,報導)
 
 newspaper | L1
 n. 報紙 |
@@ -3211,7 +3211,7 @@ adj. 好的；親切的；美好的 | It's nice of you to V 你真好
 night | L1
 n. 夜晚 | at night 在晚上；all night 整夜
 例: The city looks beautiful at night. | 這座城市晚上看起來很美。
-相關: nightmare(衍生字,惡夢) / midnight(衍生字,午夜) / day(反義字,白天)
+相關: nightmare(複合字,惡夢) / midnight(複合字,午夜) / day(反義字,白天)
 
 nine | L1
 n. 九 |
@@ -3247,7 +3247,7 @@ adj. 吵鬧的 |
 noon | L1
 n. 中午 | at noon 在中午
 例: The meeting will end at noon. | 會議將在中午結束。
-相關: afternoon(衍生字,下午) / midday(同義字,正午) / midnight(相關字,午夜)
+相關: afternoon(複合字,下午) / midday(同義字,正午) / midnight(相關字,午夜)
 
 nor | L1
 conj. 也不 | neither A nor B A 和 B 都不；Nor + 倒裝句
@@ -3259,7 +3259,7 @@ n. 北方 | in the north of 在⋯北部
 adj. 北方的 |
 adv. 向北 |
 例: Keelung is in the north of Taiwan. | 基隆位於台灣北部。
-相關: northern(衍生字,北方的) / south(反義字,南方) / northeast(衍生字,東北)
+相關: northern(衍生字,北方的) / south(反義字,南方) / northeast(複合字,東北)
 
 nose | L1
 n. 鼻子 |
@@ -3275,7 +3275,7 @@ note | L1
 n. 筆記；便條；音符；紙鈔 | take notes 做筆記
 v. 注意；記下 | It should be noted that 應注意的是
 例: Please take notes during the lecture. | 上課時請做筆記。
-相關: notebook(衍生字,筆記本) / notice(同義字,注意) / notable(衍生字,值得注意的) / memo(同義字,備忘錄)
+相關: notebook(複合字,筆記本) / notice(同義字,注意) / notable(衍生字,值得注意的) / memo(同義字,備忘錄)
 
 nothing | L1
 pron. 沒有東西；無 | nothing but 只不過；have nothing to do with 與⋯無關
@@ -3421,12 +3421,12 @@ pron. 其他人／物 | others 別人
 our(s) | L1
 pron. 我們的；我們的東西（ours） |
 例: This classroom is ours, and that one is theirs. | 這間教室是我們的，那間是他們的。
-相關: we(衍生字,我們) / us(衍生字,我們，受格) / ourselves(衍生字,我們自己)
+相關: we(衍生字,我們) / us(衍生字,我們，受格) / ourselves(複合字,我們自己)
 
 out | L1
 adv. 向外；出去；不在家；熄滅 | find out 查明；run out of 用完；out of 從⋯出來；缺少
 例: We have run out of milk; can you buy some? | 我們的牛奶喝完了，你可以買一些嗎？
-相關: outside(衍生字,外面) / in(反義字,在裡面) / out of(片語,出於；缺少)
+相關: outside(複合字,外面) / in(反義字,在裡面) / out of(片語,出於；缺少)
 
 outside | L1
 prep. 在⋯外面 |
@@ -3458,7 +3458,7 @@ page | L1
 n. 頁 | turn to page 10 翻到第十頁
 v. 呼叫 |
 例: Please turn to page thirty-two. | 請翻到第三十二頁。
-相關: paper(相關字,紙) / book(相關字,書) / webpage(衍生字,網頁)
+相關: paper(相關字,紙) / book(相關字,書) / webpage(複合字,網頁)
 
 paint | L1
 v. 油漆；繪畫 |
@@ -3485,7 +3485,7 @@ n. 爸爸 | 口語
 paper | L1
 n. 紙；報紙；報告；試卷 | a piece of paper 一張紙；hand in a paper 交報告
 例: I have to write a ten-page paper on Taiwanese history. | 我得寫一份十頁的台灣史報告。
-相關: newspaper(衍生字,報紙) / document(同義字,文件) / essay(同義字,文章)
+相關: newspaper(複合字,報紙) / document(同義字,文件) / essay(同義字,文章)
 
 parent(s) | L1
 n. 父母；雙親 |
@@ -3644,17 +3644,17 @@ n. 意義；用處 | There's no point in V-ing 做⋯沒有意義；What's the p
 n. 分數；時刻 | score a point 得一分；at this point 此時；在這個階段
 v. 指；指向 | point out 指出；point at 指著
 例: The teacher pointed out a few mistakes in my essay. | 老師指出我作文裡的幾個錯誤。
-相關: pointed(衍生字,尖的) / viewpoint(衍生字,觀點) / aim(同義字,瞄準) / point out(片語,指出)
+相關: pointed(衍生字,尖的) / viewpoint(複合字,觀點) / aim(同義字,瞄準) / point out(片語,指出)
 
 police | L1
 n. 警察（總稱） | 複數動詞；call the police 報警
 例: Someone called the police when they heard the scream. | 有人聽到尖叫聲就報了警。
-相關: policeman(衍生字,警察) / officer(同義字,警官) / station(相關字,警察局)
+相關: policeman(複合字,警察) / officer(同義字,警官) / station(相關字,警察局)
 
 policeman/cop | L1
 n. 警察 | cop 為口語
 例: A policeman helped the lost child find her parents. | 一位警察幫走失的孩子找到父母。
-相關: police(衍生字,警方) / officer(同義字,警官) / detective(相關字,刑警)
+相關: police(複合字,警方) / officer(同義字,警官) / detective(相關字,刑警)
 
 pond | L1
 n. 池塘 |
@@ -3822,12 +3822,12 @@ rain | L1
 n. 雨 | heavy rain 大雨
 v. 下雨 | It's raining cats and dogs. 下傾盆大雨
 例: It rained all day, so we stayed home and watched movies. | 下了一整天的雨，所以我們待在家看電影。
-相關: rainy(衍生字,下雨的) / rainbow(衍生字,彩虹) / shower(相關字,陣雨) / storm(相關字,暴風雨)
+相關: rainy(衍生字,下雨的) / rainbow(複合字,彩虹) / shower(相關字,陣雨) / storm(相關字,暴風雨)
 
 rainbow | L1
 n. 彩虹 |
 例: A beautiful rainbow appeared after the rain stopped. | 雨停後出現了一道美麗的彩虹。
-相關: rain(衍生字,雨) / color(相關字,顏色) / sky(相關字,天空)
+相關: rain(複合字,雨) / color(相關字,顏色) / sky(相關字,天空)
 字根: rain(雨) + bow(弓) | 雨後的彩色之弓 | elbow
 
 raise | L1
@@ -3903,7 +3903,7 @@ v. 回來；歸還 | return to 回到；return sth to sb 歸還
 n. 回來；歸還；報酬 | in return 作為回報
 例: Please return the book to the library by Friday. | 請在星期五前把書還給圖書館。
 相關: come back(同義字,回來) / give back(同義字,歸還) / in return(片語,作為回報)
-字根: re-(回) + turn(轉) | 轉回來 | turn, retire
+字根: re-(回) + turn(轉) | 轉回來 | turn
 
 rice | L1
 n. 米；飯；稻 | a bowl of rice 一碗飯
@@ -3939,12 +3939,12 @@ rise | L1
 v. 升起；上升；起立 | rise（不及物）≠ raise（及物）
 n. 上升；增加 | be on the rise 上升中
 例: The number of tourists is on the rise. | 遊客數量正在上升中。
-相關: raise(易混淆字,舉起，及物) / increase(同義字,增加) / fall(反義字,下降) / sunrise(衍生字,日出)
+相關: raise(易混淆字,舉起，及物) / increase(同義字,增加) / fall(反義字,下降) / sunrise(複合字,日出)
 
 river | L1
 n. 河流 |
 例: The Tamsui River flows into the Taiwan Strait. | 淡水河流入台灣海峽。
-相關: stream(同義字,溪流) / bank(相關字,河岸) / riverside(衍生字,河岸)
+相關: stream(同義字,溪流) / bank(相關字,河岸) / riverside(複合字,河岸)
 
 road | L1
 n. 路；道路 | on the road 在旅途中
@@ -3971,12 +3971,12 @@ n. 卷；名冊；小圓麵包 | call the roll 點名
 roof | L1
 n. 屋頂 | under one roof 住在同一屋簷下
 例: Strong winds blew part of the roof away during the typhoon. | 颱風期間強風吹走了部分屋頂。
-相關: ceiling(易混淆字,天花板) / rooftop(衍生字,屋頂) / chimney(相關字,煙囪)
+相關: ceiling(易混淆字,天花板) / rooftop(複合字,屋頂) / chimney(相關字,煙囪)
 
 room | L1
 n. 房間；空間 | make room for 騰出空間；room for improvement 改進空間
 例: There is still room for improvement in your essay. | 你的作文還有改進的空間。
-相關: roommate(衍生字,室友) / space(同義字,空間) / chamber(同義字,房間)
+相關: roommate(複合字,室友) / space(同義字,空間) / chamber(同義字,房間)
 
 rooster | L1
 n. 公雞 |
@@ -4116,7 +4116,7 @@ n. 學校；學派；（魚）群 | go to school 上學；a school of fish 一�
 sea | L1
 n. 海；大量 | by sea 經由海路；a sea of 大量的
 例: A sea of people gathered in the square. | 人山人海聚集在廣場上。
-相關: ocean(同義字,海洋) / seaside(衍生字,海邊) / seafood(衍生字,海鮮) / marine(相關字,海洋的)
+相關: ocean(同義字,海洋) / seaside(複合字,海邊) / seafood(複合字,海鮮) / marine(相關字,海洋的)
 
 season | L1
 n. 季節；時節 | in season 當季的
@@ -4161,13 +4161,13 @@ n. 蹺蹺板 |
 self | L1
 n. 自我；自己 | 複數 selves；one's true self 真實的自我
 例: After the long illness, he is finally back to his old self. | 久病之後，他終於恢復了原本的樣子。
-相關: selfish(衍生字,自私的) / myself(衍生字,我自己) / identity(相關字,身分)
+相關: selfish(衍生字,自私的) / myself(複合字,我自己) / identity(相關字,身分)
 
 selfish | L1
 adj. 自私的 |
 例: It was selfish of him to eat all the cake by himself. | 他一個人把蛋糕全吃掉真是自私。
 相關: self(衍生字,自己) / unselfish(反義字,無私的) / generous(反義字,慷慨的) / greedy(同義字,貪心的)
-字根: self(自己) + -ish(有⋯性質) | 只顧自己的 | childish, foolish
+字根: self(自己) + -ish(有⋯性質) | 只顧自己的 |
 
 sell | L1
 v. 賣；銷售 | sell out 賣完；sell well 暢銷
@@ -4283,7 +4283,7 @@ shine | L1
 v. 照耀；發光；擦亮 | 三態 shine-shone-shone（發光）；shine-shined-shined（擦亮）
 n. 光澤 |
 例: The sun was shining brightly all afternoon. | 整個下午陽光明媚。
-相關: shiny(衍生字,閃亮的) / glow(同義字,發光) / sunshine(衍生字,陽光)
+相關: shiny(衍生字,閃亮的) / glow(同義字,發光) / sunshine(複合字,陽光)
 
 ship | L1
 n. 船；艦 | by ship 搭船
@@ -4309,7 +4309,7 @@ v. 購物 | go shopping 去購物；shop around 貨比三家
 shop/store | L1
 n. 商店 | shop 多為英式，store 多為美式；convenience store 便利商店
 例: There are convenience stores on almost every street in Taiwan. | 台灣幾乎每條街上都有便利商店。
-相關: market(相關字,市場) / mall(相關字,購物中心) / shopkeeper(衍生字,店主)
+相關: market(相關字,市場) / mall(相關字,購物中心) / shopkeeper(複合字,店主)
 
 shore | L1
 n. 岸；海岸 | on shore 在岸上
@@ -4363,12 +4363,12 @@ adj. 生病的；噁心的；厭倦的 | be sick of 厭倦；feel sick 想吐
 side | L1
 n. 邊；側面；方面；一方 | side by side 並肩；on the other side 在另一邊；take sides 選邊站
 例: The two friends walked side by side. | 兩個朋友並肩走著。
-相關: sidewalk(衍生字,人行道) / aside(衍生字,在旁邊) / edge(同義字,邊緣) / aspect(同義字,方面)
+相關: sidewalk(複合字,人行道) / aside(衍生字,在旁邊) / edge(同義字,邊緣) / aspect(同義字,方面)
 
 sight | L1
 n. 視力；景象；看見 | at first sight 一見；out of sight 看不見；catch sight of 看見
 例: Out of sight, out of mind. | 眼不見，心不念。
-相關: sightseeing(衍生字,觀光) / vision(同義字,視力) / view(同義字,景色) / site(易混淆字,地點，同音)
+相關: sightseeing(複合字,觀光) / vision(同義字,視力) / view(同義字,景色) / site(易混淆字,地點，同音)
 
 silly | L1
 adj. 愚蠢的；傻的 |
@@ -4503,7 +4503,7 @@ snow | L1
 n. 雪 |
 v. 下雪 |
 例: It rarely snows in Taipei, but it sometimes snows on Hehuan Mountain. | 台北很少下雪，但合歡山有時會下雪。
-相關: snowy(衍生字,下雪的) / snowman(衍生字,雪人) / ice(相關字,冰)
+相關: snowy(衍生字,下雪的) / snowman(複合字,雪人) / ice(相關字,冰)
 
 so | L1
 adv. 如此；非常；也 | so + 形容詞 + that 如此⋯以致於；So do I. 我也是
@@ -4541,7 +4541,7 @@ some | L1
 adj. 一些；某個 | 用於肯定句；疑問句表邀請時也可用（Would you like some tea?）
 pron. 一些 |
 例: Would you like some more cake? | 你要再來點蛋糕嗎？
-相關: any(易混淆字,任何，用於否定、疑問句) / several(同義字,幾個) / something(衍生字,某事)
+相關: any(易混淆字,任何，用於否定、疑問句) / several(同義字,幾個) / something(複合字,某事)
 
 someone | L1
 pron. 某人 | = somebody
@@ -4561,7 +4561,7 @@ adv. 有時候 | sometimes 有時 ≠ sometime 某個時候 ≠ some time 一段
 son | L1
 n. 兒子 |
 例: Their son is studying engineering in Germany. | 他們的兒子在德國讀工程。
-相關: daughter(相關字,女兒) / child(相關字,孩子) / grandson(衍生字,孫子)
+相關: daughter(相關字,女兒) / child(相關字,孩子) / grandson(複合字,孫子)
 
 song | L1
 n. 歌曲 | for a song 很便宜地
@@ -4588,7 +4588,7 @@ n. 聲音 |
 v. 聽起來 | sound + 形容詞；sound like + 名詞
 adj. 健全的；合理的 | safe and sound 安然無恙
 例: That sounds like a great idea! | 那聽起來是個好主意！
-相關: noise(同義字,噪音) / voice(相關字,說話聲) / soundproof(衍生字,隔音的) / safe and sound(片語,安然無恙)
+相關: noise(同義字,噪音) / voice(相關字,說話聲) / soundproof(複合字,隔音的) / safe and sound(片語,安然無恙)
 
 soup | L1
 n. 湯 |
@@ -4605,7 +4605,7 @@ n. 南方 | in the south of 在⋯南部
 adj. 南方的 |
 adv. 向南 |
 例: Kenting is in the south of Taiwan. | 墾丁位於台灣南部。
-相關: southern(衍生字,南方的) / north(反義字,北方) / southeast(衍生字,東南)
+相關: southern(衍生字,南方的) / north(反義字,北方) / southeast(複合字,東南)
 
 space | L1
 n. 空間；太空 | outer space 外太空；take up space 佔空間
@@ -4660,7 +4660,7 @@ v. 跳躍；湧出 | spring up 湧現
 stair | L1
 n. 樓梯（常用複數 stairs） | go up／down the stairs 上／下樓梯
 例: The elevator was broken, so we took the stairs. | 電梯壞了，所以我們走樓梯。
-相關: staircase(衍生字,樓梯) / step(相關字,台階) / upstairs(衍生字,在樓上)
+相關: staircase(複合字,樓梯) / step(相關字,台階) / upstairs(衍生字,在樓上)
 
 stand | L1
 v. 站；位於；忍受 | can't stand 無法忍受；stand for 代表；stand out 突出
@@ -4788,7 +4788,7 @@ sun | L1
 n. 太陽；陽光 | in the sun 在陽光下
 v. 曬太陽 |
 例: The cat is lying in the sun. | 貓躺在陽光下。
-相關: sunny(衍生字,晴朗的) / sunshine(衍生字,陽光) / solar(相關字,太陽的) / moon(相關字,月亮)
+相關: sunny(衍生字,晴朗的) / sunshine(複合字,陽光) / solar(相關字,太陽的) / moon(相關字,月亮)
 
 Sunday/Sun. | L1
 n. 星期日 | on Sunday
@@ -4822,7 +4822,7 @@ sweet | L1
 adj. 甜的；可愛的；體貼的 |
 n. 糖果（英式） |
 例: It was sweet of you to bring me flowers. | 你送花給我真貼心。
-相關: sugar(相關字,糖) / sour(反義字,酸的) / bitter(反義字,苦的) / sweetheart(衍生字,愛人)
+相關: sugar(相關字,糖) / sour(反義字,酸的) / bitter(反義字,苦的) / sweetheart(複合字,愛人)
 
 swim | L1
 v. 游泳 | go swimming 去游泳
@@ -4881,7 +4881,7 @@ n. 計程車 | take a taxi 搭計程車
 tea | L1
 n. 茶 | a cup of tea 一杯茶；not my cup of tea 不是我喜歡的
 例: Bubble tea is one of Taiwan's most famous drinks. | 珍珠奶茶是台灣最有名的飲料之一。
-相關: teapot(衍生字,茶壺) / coffee(相關字,咖啡) / leaf(相關字,葉子)
+相關: teapot(複合字,茶壺) / coffee(相關字,咖啡) / leaf(相關字,葉子)
 
 teach | L1
 v. 教 | teach sb to V；teach sb a lesson 給某人教訓
@@ -4936,7 +4936,7 @@ pron. 他們的；他們的東西（theirs） | their（所有格）≠ there（
 them | L1
 pron. 他們（受格） |
 例: I invited my classmates and asked them to bring snacks. | 我邀請了同學，請他們帶點心來。
-相關: they(衍生字,他們) / their(衍生字,他們的) / themselves(衍生字,他們自己)
+相關: they(衍生字,他們) / their(衍生字,他們的) / themselves(複合字,他們自己)
 
 then | L1
 adv. 那時；然後；那麼 | by then 到那時；since then 從那時起；now and then 偶爾
@@ -5054,7 +5054,7 @@ n. 老虎 |
 time | L1
 n. 時間；次數；時代；倍 | on time 準時；in time 及時；from time to time 有時；three times 三倍
 例: The new building is three times as tall as the old one. | 新大樓是舊大樓的三倍高。
-相關: timely(衍生字,及時的) / timetable(衍生字,時刻表) / on time(片語,準時) / in time(片語,及時)
+相關: timely(衍生字,及時的) / timetable(複合字,時刻表) / on time(片語,準時) / in time(片語,及時)
 
 tiny | L1
 adj. 極小的 |
@@ -5224,7 +5224,7 @@ n. 伯父；叔叔；舅舅；姑丈 |
 under | L1
 prep. 在⋯下面；少於；在⋯之中 | under construction 施工中；under control 在控制中
 例: The new MRT line is still under construction. | 新的捷運線還在施工中。
-相關: below(同義字,在⋯下面) / above(反義字,在⋯上面) / beneath(同義字,在⋯之下) / underground(衍生字,地下的)
+相關: below(同義字,在⋯下面) / above(反義字,在⋯上面) / beneath(同義字,在⋯之下) / underground(複合字,地下的)
 
 understand | L1
 v. 了解；理解 | make oneself understood 讓別人了解自己的意思
@@ -5273,7 +5273,7 @@ useful | L1
 adj. 有用的 |
 例: This dictionary is very useful for students. | 這本字典對學生很有用。
 相關: use(衍生字,使用) / useless(反義字,沒用的) / helpful(同義字,有幫助的) / practical(同義字,實用的)
-字根: use(使用) + -ful(充滿) | 充滿用處的 | useless, careful
+字根: use(使用) + -ful(充滿) | 充滿用處的 | useless
 
 vegetable | L1
 n. 蔬菜 |
@@ -5318,7 +5318,7 @@ n. 散步；步行距離 | take a walk 散步；a ten-minute walk 走路十分�
 wall | L1
 n. 牆 |
 例: There are many old photos hanging on the wall. | 牆上掛著很多舊照片。
-相關: fence(相關字,圍籬) / ceiling(相關字,天花板) / wallpaper(衍生字,壁紙)
+相關: fence(相關字,圍籬) / ceiling(相關字,天花板) / wallpaper(複合字,壁紙)
 
 want | L1
 v. 想要；需要 | want to V；want sb to V
@@ -5329,7 +5329,7 @@ n. 需要；缺乏 | for want of 因缺乏
 war | L1
 n. 戰爭 | at war 交戰中；World War II 第二次世界大戰
 例: Millions of people died in World War II. | 數百萬人死於第二次世界大戰。
-相關: warfare(衍生字,戰爭) / battle(同義字,戰役) / peace(反義字,和平) / conflict(同義字,衝突)
+相關: warfare(複合字,戰爭) / battle(同義字,戰役) / peace(反義字,和平) / conflict(同義字,衝突)
 
 warm | L1
 adj. 溫暖的；熱情的 | a warm welcome 熱烈歡迎
@@ -5360,7 +5360,7 @@ water | L1
 n. 水；水域 |
 v. 澆水 | water the plants 澆花
 例: Could you water the plants while I'm away? | 我不在時你可以幫忙澆花嗎？
-相關: waterfall(衍生字,瀑布) / waterproof(衍生字,防水的) / liquid(相關字,液體)
+相關: waterfall(複合字,瀑布) / waterproof(複合字,防水的) / liquid(相關字,液體)
 
 way | L1
 n. 路；方法；方向；方面 | by the way 順帶一提；on the way 在途中；in a way 在某方面；no way 不可能
@@ -5400,12 +5400,12 @@ n. 星期三 | on Wednesday
 week | L1
 n. 星期；週 |
 例: I go to the gym three times a week. | 我一週去健身房三次。
-相關: weekly(衍生字,每週的) / weekend(衍生字,週末) / weekday(衍生字,平日)
+相關: weekly(衍生字,每週的) / weekend(複合字,週末) / weekday(複合字,平日)
 
 weekend | L1
 n. 週末 | on the weekend 在週末
 例: What are you going to do this weekend? | 你這週末要做什麼？
-相關: weekday(反義字,平日) / week(衍生字,星期) / holiday(相關字,假日)
+相關: weekday(反義字,平日) / week(複合字,星期) / holiday(相關字,假日)
 字根: week(週) + end(結束) | 一週的結尾 | weekday
 
 weigh | L1
@@ -5439,25 +5439,25 @@ n. 西方 | the West 西方國家
 adj. 西方的 |
 adv. 向西 |
 例: The sun sets in the west. | 太陽從西邊落下。
-相關: western(衍生字,西方的) / east(反義字,東方) / northwest(衍生字,西北)
+相關: western(衍生字,西方的) / east(反義字,東方) / northwest(複合字,西北)
 
 what | L1
 pron. 什麼；⋯的事物 | what to V 該做什麼；What if⋯? 要是⋯怎麼辦？
 adj. 什麼的；多麼 | What a nice day! 多好的天氣啊！
 例: What if it rains on the day of the trip? | 要是旅行當天下雨怎麼辦？
-相關: which(相關字,哪一個) / whatever(衍生字,無論什麼) / how(相關字,如何)
+相關: which(相關字,哪一個) / whatever(複合字,無論什麼) / how(相關字,如何)
 
 when | L1
 adv. 何時 |
 conj. 當⋯時 |
 例: When I was a child, I lived near the sea. | 我小時候住在海邊。
-相關: while(同義字,當⋯時) / whenever(衍生字,每當) / where(相關字,哪裡)
+相關: while(同義字,當⋯時) / whenever(複合字,每當) / where(相關字,哪裡)
 
 where | L1
 adv. 在哪裡 |
 conj. 在⋯的地方 |
 例: This is the house where I was born. | 這是我出生的房子。
-相關: wherever(衍生字,無論哪裡) / place(相關字,地方) / when(相關字,何時)
+相關: wherever(複合字,無論哪裡) / place(相關字,地方) / when(相關字,何時)
 
 whether | L1
 conj. 是否 | whether or not 無論是否；whether A or B 不論 A 或 B
@@ -5468,7 +5468,7 @@ which | L1
 pron. 哪一個；（關係代名詞）那個 |
 adj. 哪一個的 |
 例: Which bus should I take to get to the airport? | 我該搭哪一班公車去機場？
-相關: what(相關字,什麼) / that(相關字,關係代名詞) / whichever(衍生字,無論哪一個)
+相關: what(相關字,什麼) / that(相關字,關係代名詞) / whichever(複合字,無論哪一個)
 
 while | L1
 conj. 當⋯時；然而；雖然 | while + 子句（during + 名詞）
@@ -5485,7 +5485,7 @@ n. 白色；蛋白 |
 who | L1
 pron. 誰；（關係代名詞）⋯的人 |
 例: The girl who won the contest is my classmate. | 贏得比賽的那個女孩是我同學。
-相關: whom(衍生字,誰，受格) / whose(衍生字,誰的) / whoever(衍生字,無論誰)
+相關: whom(衍生字,誰，受格) / whose(相關字,誰的；who 的所有格) / whoever(複合字,無論誰)
 
 whole | L1
 adj. 全部的；整個的 | the whole + 名詞
@@ -5501,7 +5501,7 @@ pron. 誰（受格）；（關係代名詞受格） |
 whose | L1
 pron. 誰的；（關係代名詞所有格） |
 例: Whose umbrella is this? | 這是誰的傘？
-相關: who(衍生字,誰) / whom(衍生字,誰，受格) / who's(易混淆字,who is 的縮寫)
+相關: who(相關字,誰；whose 是它的所有格) / whom(衍生字,誰，受格) / who's(易混淆字,who is 的縮寫)
 
 why | L1
 adv. 為什麼 | Why not? 為何不？；the reason why 的原因
@@ -5523,7 +5523,7 @@ will | L1
 aux. 將；會；願意 |
 n. 意志；遺囑 | Where there's a will, there's a way. 有志者事竟成
 例: Where there's a will, there's a way. | 有志者，事竟成。
-相關: willing(衍生字,願意的) / willpower(衍生字,意志力) / shall(同義字,將) / would(衍生字,will 的過去式)
+相關: willing(衍生字,願意的) / willpower(複合字,意志力) / shall(同義字,將) / would(衍生字,will 的過去式)
 
 win | L1
 v. 贏；獲得 | win（受詞是比賽、獎項）vs. beat（受詞是對手）
@@ -5592,7 +5592,7 @@ n. 工人；勞工 |
 world | L1
 n. 世界；領域 | around the world 世界各地；in the world 究竟
 例: People around the world celebrate the New Year in different ways. | 世界各地的人用不同方式慶祝新年。
-相關: worldwide(衍生字,全世界的) / global(同義字,全球的) / earth(同義字,地球)
+相關: worldwide(複合字,全世界的) / global(同義字,全球的) / earth(同義字,地球)
 
 worm | L1
 n. 蟲；蠕蟲 |
@@ -5682,7 +5682,7 @@ n. （動物的）幼獸；幼雛 |
 your(s) | L1
 pron. 你的；你的東西（yours） | Yours sincerely 敬上（信尾）
 例: Is this pen yours? | 這支筆是你的嗎？
-相關: you(衍生字,你) / yourself(衍生字,你自己) / you're(易混淆字,you are 的縮寫)
+相關: you(相關字,你；your 是它的所有格) / yourself(複合字,你自己) / you're(易混淆字,you are 的縮寫)
 
 yucky | L1
 adj. 噁心的；難吃的（口語） |

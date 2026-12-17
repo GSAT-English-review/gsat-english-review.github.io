@@ -17,7 +17,7 @@ want = Counter((r[0], r[1]) for r in rows)
 heads = {r[0] for r in rows}
 
 POS = re.compile(r'^(n|v|adj|adv|prep|conj|pron|aux|art|interj|num)\.(/(n|v|adj|adv|prep|conj|pron|aux|art|interj|num)\.)*\s')
-REL = re.compile(r'^([^()]+)\((衍生字|同義字|反義字|易混淆字|片語|相關字),([^()]+)\)$')
+REL = re.compile(r'^([^()]+)\((衍生字|複合字|同義字|反義字|易混淆字|片語|相關字),([^()]+)\)$')
 P = defaultdict(list)
 def prob(cat, w, msg): P[cat].append(f'{w}: {msg}')
 
@@ -181,7 +181,7 @@ for e in E.values():
         partmean[mm.group(1).strip().lower()][mm.group(2)] += 1
     for f in [x.strip() for x in fam.split(',') if x.strip()]:
         if f.lower() in {v.lower() for v in variants(e['w'])}: prob('字根', e['w'], f'同字根字列了自己 {f}')
-    if not fam.strip(): prob('字根', e['w'], '同字根字是空的')
+    # 2026-12 政策：找不到可靠的同字根字時可以留空（網頁不顯示「同字根」列），不再視為問題
 
 json.dump({k: v for k, v in P.items()}, open('xcheck_report.json', 'w'), ensure_ascii=False, indent=1)
 json.dump({k: dict(v) for k, v in partmean.items() if len(v) > 1}, open('xcheck_roots.json', 'w'), ensure_ascii=False, indent=1)

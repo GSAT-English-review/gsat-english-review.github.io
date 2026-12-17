@@ -1,0 +1,12 @@
+transport | L3
+v. 運送；運輸 | transport A to B 把 A 運到 B
+n. 運輸；交通工具 | public transport 大眾運輸（美式多用 transportation）
+例: Fruit from southern Taiwan is transported to Taipei by truck every day. | 南台灣的水果每天用卡車運往台北。
+相關: transportation(衍生字,運輸) / carry(同義字,運送) / ship(同義字,運送) / public transport(片語,大眾運輸)
+字根: trans-(橫越) + port(搬運) | 把東西搬到另一處 | import, export, portable
+
+transport | L3
+v. 運送；運輸 | transport A to B 把 A 運到 B
+例: Fruit from southern Taiwan is transported to Taipei by truck every day. | 南台灣的水果每天用卡車運往台北。
+相關: transportation(衍生字,運輸) / export(同義字,出口) / passport(衍生字,護照) / carry(同義字,運送) / import(反義字,進口)
+字根: trans-(橫越) + port(搬運) | 把東西搬到另一處 | import, export, portable, passport

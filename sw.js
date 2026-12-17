@@ -1,5 +1,5 @@
 /* 英霸 Wordloom：離線快取。改動網站檔案後，把 VERSION 加 1，學生下次開啟就會更新。 */
-const VERSION = "v33";
+const VERSION = "v34";
 const CACHE = "vocab7000-" + VERSION;
 const FILES = ["./", "index.html", "qr.js", "extra.txt", "trans.json", "writing.json", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png",
   "L1.txt", "L2.txt", "L3.txt", "L4.txt", "L5.txt", "L6.txt", "LP.txt", "exams.json"];

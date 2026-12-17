@@ -362,7 +362,7 @@ adj. 南極的 | the Antarctic Circle 南極圈
 n. 南極地區 | the Antarctic 南極地區
 例: Penguins live in large groups in the Antarctic. | 企鵝在南極成群生活。
 相關: Antarctica(衍生字,南極洲) / Arctic(反義字,北極的) / polar(相關字,極地的) / glacier(相關字,冰河)
-字根: ant-(相反) + arctic(北極的) | 北極的對面 | Arctic, antonym
+字根: ant-(相反) + arctic(北極的) | 北極的對面 | Arctic
 
 antenna | L6
 n. 天線 | a TV antenna 電視天線
@@ -375,13 +375,13 @@ n. 抗生素 | take antibiotics 服用抗生素
 adj. 抗生的 |
 例: Antibiotics do not work against viruses like the common cold. | 抗生素對感冒這類病毒無效。
 相關: penicillin(相關字,盤尼西林) / bacteria(相關字,細菌) / medicine(相關字,藥) / antibody(易混淆字,抗體)
-字根: anti-(對抗) + bio(生命) + -tic(形容詞) | 對抗微生物的 | biology, antibody
+字根: anti-(對抗) + bio(生命) + -tic(形容詞) | 對抗微生物的 | biology
 
 antibody | L6
 n. 抗體 | produce antibodies 產生抗體
 例: Vaccines help the body produce antibodies against the virus. | 疫苗幫助身體產生對抗病毒的抗體。
 相關: immune(相關字,免疫的) / vaccine(相關字,疫苗) / antigen(相關字,抗原) / antibiotic(易混淆字,抗生素)
-字根: anti-(對抗) + body(身體；物質) | 對抗外來物質 | antibiotic, antiseptic
+字根: anti-(對抗) + body(身體；物質) | 對抗外來物質 |
 
 anticipate | L6
 v. 預期；預料 | anticipate V-ing 預期⋯；anticipate that 預料⋯
@@ -819,7 +819,7 @@ catastrophe | L6
 n. 大災難；慘事 | a natural catastrophe 天災
 例: Climate change could lead to a global catastrophe. | 氣候變遷可能導致全球性災難。
 相關: catastrophic(衍生字,災難性的) / disaster(同義字,災難) / calamity(同義字,災禍) / tragedy(同義字,悲劇)
-字根: cata-(向下) + strophe(轉) | 局勢急轉直下 | apostrophe, catalog
+字根: cata-(向下) + strophe(轉) | 局勢急轉直下 | apostrophe
 
 cater | L6
 v. 提供外燴；承辦宴席 | cater a wedding 承辦婚宴
@@ -1220,7 +1220,7 @@ n. 對抗；衝突 | avoid confrontation 避免衝突
 congressman/congresswoman | L6
 n. 國會議員 |
 例: The congressman voted against the new tax law. | 那位國會議員投票反對新稅法。
-相關: Congress(衍生字,美國國會) / legislator(同義字,立法委員) / senator(相關字,參議員) / politician(相關字,政治人物)
+相關: Congress(複合字,美國國會) / legislator(同義字,立法委員) / senator(相關字,參議員) / politician(相關字,政治人物)
 字根: con-(一起) + gress(走) | 走到一起開會 | progress, aggression
 
 conquest | L6
@@ -2464,7 +2464,7 @@ extracurricular | L6
 adj. 課外的 | extracurricular activities 課外活動
 例: Joining extracurricular activities can help you make new friends. | 參加課外活動能幫你結交新朋友。
 相關: curriculum(衍生字,課程) / club(相關字,社團) / after-school(同義字,課後的) / academic(相關字,學術的)
-字根: extra-(在外) + curricul(課程) + -ar(形容詞) | 課程之外的 | curriculum, extraordinary
+字根: extra-(在外) + curricul(課程) + -ar(形容詞) | 課程之外的 | curriculum
 
 eyesight | L6
 n. 視力 | have good/poor eyesight 視力好／差
@@ -2727,7 +2727,7 @@ n. 魅力；誘惑力 | the glamour of Hollywood 好萊塢的魅力
 glassware | L6
 n. 玻璃器皿 |
 例: Please wash the glassware carefully so it doesn't break. | 請小心清洗玻璃器皿，以免打破。
-相關: glass(衍生字,玻璃) / tableware(相關字,餐具) / pottery(相關字,陶器) / china(相關字,瓷器)
+相關: glass(複合字,玻璃) / tableware(相關字,餐具) / pottery(相關字,陶器) / china(相關字,瓷器)
 
 glisten | L6
 v. （濕潤的表面）閃耀；閃閃發光 | glisten with 因⋯閃閃發亮
@@ -2805,7 +2805,7 @@ v. 歡呼；讚揚 | be hailed as 被譽為⋯
 v. 招呼（計程車） | hail a taxi 招計程車
 n. 冰雹 |
 例: The young pianist was hailed as a genius. | 這位年輕鋼琴家被譽為天才。
-相關: praise(同義字,讚揚) / acclaim(同義字,稱讚) / salute(同義字,致敬) / hailstone(衍生字,冰雹)
+相關: praise(同義字,讚揚) / acclaim(同義字,稱讚) / salute(同義字,致敬) / hailstone(複合字,冰雹)
 
 harass(ment) | L6
 v. 騷擾；不斷煩擾 | be harassed by 被⋯騷擾
@@ -2900,7 +2900,7 @@ hunch | L6
 n. 直覺；預感 | have a hunch that 有預感⋯
 v. 弓起背；彎腰駝背 | hunch over 彎腰駝背
 例: I had a hunch that he was lying. | 我有預感他在說謊。
-相關: intuition(同義字,直覺) / feeling(同義字,感覺) / instinct(同義字,本能) / hunchback(衍生字,駝背)
+相關: intuition(同義字,直覺) / feeling(同義字,感覺) / instinct(同義字,本能) / hunchback(複合字,駝背)
 
 hurdle | L6
 n. 障礙；難關 | overcome a hurdle 克服障礙
@@ -3823,7 +3823,7 @@ n. （汽車的）空檔 | put the car in neutral 打空檔
 newlywed | L6
 n. 新婚者（常用複數 newlyweds） | a newlywed couple 新婚夫婦
 例: The newlyweds spent their honeymoon in Japan. | 這對新婚夫妻到日本度蜜月。
-相關: wed(衍生字,結婚) / bride(相關字,新娘) / groom(相關字,新郎) / honeymoon(相關字,蜜月)
+相關: wed(複合字,結婚) / bride(相關字,新娘) / groom(相關字,新郎) / honeymoon(相關字,蜜月)
 
 newscaster/anchorman/anchorwoman | L6
 n. 新聞主播；新聞播報員 | anchor 為性別中立用語
@@ -3840,7 +3840,7 @@ nominee | L6
 n. 被提名人 | a nominee for Best Actress 最佳女主角入圍者
 例: All the nominees for Best Actor walked down the red carpet before the ceremony. | 所有最佳男主角入圍者在典禮前走上紅毯。
 相關: nominate(衍生字,提名) / nomination(衍生字,提名) / candidate(同義字,候選人) / winner(相關字,得獎者)
-字根: nomin(名字) + -ee(被⋯的人) | 被提名的人 | employee, trainee, nominal
+字根: nomin(名字) + -ee(被⋯的人) | 被提名的人 | nominal
 
 norm | L6
 n. 常態；標準；規範 | social norms 社會規範；the norm 常態
@@ -4250,7 +4250,7 @@ pipeline | L6
 n. 管線；輸送管 | an oil／gas pipeline 輸油／天然氣管線
 n. 管道；（計畫）進行中 | in the pipeline 正在籌備中
 例: Several new projects are in the pipeline and will be announced next month. | 有幾個新計畫正在籌備中，將於下個月公布。
-相關: pipe(衍生字,管子) / tube(同義字,管) / channel(同義字,管道) / in the pipeline(片語,籌備中)
+相關: pipe(複合字,管子) / tube(同義字,管) / channel(同義字,管道) / in the pipeline(片語,籌備中)
 
 pitcher | L6
 n. 投手 | starting pitcher 先發投手
@@ -5084,7 +5084,7 @@ n. 劇本；腳本；講稿 | write a script 寫劇本
 n. 筆跡；字體；文字 |
 v. 為⋯寫劇本 |
 例: The actors spent weeks learning the script before the first performance. | 演員們在首演前花了好幾週背劇本。
-相關: screenplay(同義字,電影劇本) / scriptwriter(衍生字,編劇) / text(同義字,文本) / manuscript(衍生字,手稿)
+相關: screenplay(同義字,電影劇本) / scriptwriter(複合字,編劇) / text(同義字,文本) / manuscript(衍生字,手稿)
 字根: script(寫) | 源自拉丁文 scribere「寫」 | describe, manuscript, subscription
 
 sector | L6
@@ -5253,7 +5253,7 @@ v. 砍；劈；割 | slash at 朝⋯砍去
 v. 大幅削減 | slash prices 大砍價格
 n. 斜線；砍痕 |
 例: The store slashed its prices by half during the year-end sale. | 這家店在年終特賣時價格砍半。
-相關: cut(同義字,削減) / reduce(同義字,減少) / gash(同義字,深長傷口) / backslash(衍生字,反斜線)
+相關: cut(同義字,削減) / reduce(同義字,減少) / gash(同義字,深長傷口) / backslash(複合字,反斜線)
 
 slavery | L6
 n. 奴隸制度；奴役 | abolish slavery 廢除奴隸制度
@@ -5602,7 +5602,7 @@ n. 股票；股份 | the stock market 股市
 v. 備有；進貨 | be stocked with 存有⋯
 n. 高湯 | chicken stock 雞高湯
 例: Sorry, this size is out of stock, but we will have more next week. | 抱歉，這個尺寸缺貨了，下週會再進貨。
-相關: stockholder(衍生字,股東) / supply(同義字,供應) / inventory(同義字,存貨) / share(同義字,股份)
+相關: stockholder(複合字,股東) / supply(同義字,供應) / inventory(同義字,存貨) / share(同義字,股份)
 
 strangle | L6
 v. 勒死；掐死 | strangle sb to death 把某人勒死
@@ -5619,7 +5619,7 @@ stunt | L6
 n. 特技；噱頭 | a publicity stunt 宣傳噱頭；stunt man 特技演員
 v. 阻礙（發育） | stunt growth 阻礙成長
 例: The actor performs all his own stunts without a stunt double. | 這位演員所有特技都親自上陣，不用替身。
-相關: trick(同義字,把戲) / feat(同義字,壯舉) / hinder(同義字,阻礙) / stuntman(衍生字,特技演員)
+相關: trick(同義字,把戲) / feat(同義字,壯舉) / hinder(同義字,阻礙) / stuntman(複合字,特技演員)
 
 subjective | L6
 adj. 主觀的 | a subjective opinion 主觀意見
@@ -6400,7 +6400,7 @@ n. 別墅 | a seaside villa 海邊別墅
 vineyard | L6
 n. 葡萄園 |
 例: We visited a vineyard in France and learned how wine is made. | 我們參觀了法國一座葡萄園，學習葡萄酒是怎麼釀造的。
-相關: vine(衍生字,葡萄藤) / grape(相關字,葡萄) / wine(相關字,葡萄酒) / orchard(相關字,果園)
+相關: vine(複合字,葡萄藤) / grape(相關字,葡萄) / wine(相關字,葡萄酒) / orchard(相關字,果園)
 
 virtual | L6
 adj. 虛擬的 | virtual reality (VR) 虛擬實境
@@ -6473,7 +6473,7 @@ n. 個人的全部服裝 |
 warfare | L6
 n. 戰爭；作戰 | chemical warfare 化學戰；psychological warfare 心理戰
 例: Modern warfare relies heavily on drones and computer technology. | 現代戰爭非常依賴無人機和電腦科技。
-相關: war(衍生字,戰爭) / combat(同義字,戰鬥) / conflict(同義字,衝突) / peace(反義字,和平)
+相關: war(複合字,戰爭) / combat(同義字,戰鬥) / conflict(同義字,衝突) / peace(反義字,和平)
 
 warranty | L6
 n. 保固；保證書 | under warranty 在保固期內

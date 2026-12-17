@@ -339,7 +339,7 @@ arch | L4
 n. 拱門；拱形 |
 v. （使）成弓形 | arch one's back 弓起背
 例: The old bridge has three stone arches over the river. | 這座古橋有三個橫跨河面的石拱。
-相關: archway(衍生字,拱道) / curve(相關字,曲線) / dome(相關字,圓頂) / bridge(相關字,橋)
+相關: archway(複合字,拱道) / curve(相關字,曲線) / dome(相關字,圓頂) / bridge(相關字,橋)
 
 arise | L4
 v. 出現；發生；產生 | 三態 arise-arose-arisen；arise from 由⋯引起；易混：arouse 喚起
@@ -543,7 +543,7 @@ v. 討價還價 | bargain with sb. over／about sth. 跟某人就某事討價還
 barrier | L4
 n. 障礙；柵欄；隔閡 | language barrier 語言隔閡；a barrier to 對⋯的障礙
 例: Language barriers can make it hard for foreigners to find jobs here. | 語言隔閡會讓外國人很難在這裡找到工作。
-相關: obstacle(同義字,障礙) / barricade(相關字,路障) / fence(相關字,柵欄) / barrier-free(衍生字,無障礙的)
+相關: obstacle(同義字,障礙) / barricade(相關字,路障) / fence(相關字,柵欄) / barrier-free(複合字,無障礙的)
 
 basin | L4
 n. 盆；臉盆；盆地 | the Taipei Basin 台北盆地
@@ -780,7 +780,7 @@ n. 光碟；雷射唱片 |
 cease | L4
 v. 停止；終止 | cease to V／V-ing 停止⋯；cease fire 停火
 例: The factory ceased production because of the shortage of materials. | 工廠因原料短缺而停止生產。
-相關: stop(同義字,停止) / end(同義字,結束) / ceaseless(衍生字,不停的) / cease-fire(衍生字,停火)
+相關: stop(同義字,停止) / end(同義字,結束) / ceaseless(衍生字,不停的) / cease-fire(複合字,停火)
 
 celebration | L4
 n. 慶祝；慶祝活動 | in celebration of 為慶祝⋯
@@ -873,7 +873,7 @@ circumstance | L4
 n. 情況；環境（常用複數） | under／in no circumstances 絕不；under the circumstances 在這種情況下
 例: Under no circumstances should you open the door to strangers. | 無論如何都不要幫陌生人開門。
 相關: situation(同義字,情況) / condition(同義字,狀況) / circumstantial(衍生字,依情況而定的) / under no circumstances(片語,絕不)
-字根: circum-(周圍) + stance(站) | 站在周圍的事物 | circumference, distance
+字根: circum-(周圍) + stance(站) | 站在周圍的事物 | distance
 
 civilian | L4
 n. 平民；百姓 |
@@ -1123,7 +1123,7 @@ v. 恭喜；祝賀 | congratulate sb. on N／V-ing 恭喜某人⋯
 congress | L4
 n. 會議；（美國）國會 | Congress 美國國會（常大寫，不加 the）
 例: The new law must be approved by Congress before it can take effect. | 新法必須經過國會通過才能生效。
-相關: congressman(衍生字,國會議員) / parliament(同義字,國會) / legislature(同義字,立法機關) / senate(相關字,參議院)
+相關: congressman(複合字,國會議員) / parliament(同義字,國會) / legislature(同義字,立法機關) / senate(相關字,參議院)
 字根: con-(一起) + gress(走) | 走到一起開會 | progress, aggressive
 
 conjunction | L4
@@ -1381,7 +1381,7 @@ cork | L4
 n. 軟木；軟木塞 |
 v. 用軟木塞塞住 |
 例: My father pulled the cork out of the wine bottle. | 我爸爸拔出葡萄酒瓶的軟木塞。
-相關: corkscrew(衍生字,開瓶器) / stopper(同義字,塞子) / bottle(相關字,瓶子) / lid(相關字,蓋子)
+相關: corkscrew(複合字,開瓶器) / stopper(同義字,塞子) / bottle(相關字,瓶子) / lid(相關字,蓋子)
 
 correspond | L4
 v. 符合；一致；通信；相當於 | correspond with／to 符合⋯；correspond with sb. 與某人通信
@@ -1409,7 +1409,7 @@ n. 櫃台；計算器 | at the counter 在櫃台；over the counter 不需處方
 adj. 相反的；反對的 | run counter to 與⋯背道而馳
 v. 反對；反擊 | counter an argument 反駁一個論點
 例: Please pay for your drinks at the counter before you sit down. | 入座前請先在櫃台付飲料錢。
-相關: countertop(衍生字,檯面) / cashier(相關字,收銀員) / oppose(同義字,反對) / counterattack(衍生字,反擊)
+相關: countertop(複合字,檯面) / cashier(相關字,收銀員) / oppose(同義字,反對) / counterattack(複合字,反擊)
 
 courageous | L4
 adj. 勇敢的；有膽量的 |
@@ -1600,7 +1600,7 @@ defensible | L4
 adj. 可防禦的；可辯護的；站得住腳的 |
 例: Her decision to quit the team was difficult but defensible. | 她退出球隊的決定雖然艱難，但站得住腳。
 相關: defend(衍生字,辯護) / justifiable(同義字,有理由的) / reasonable(同義字,合理的) / indefensible(反義字,無法辯護的)
-字根: de-(離開) + fens(打擊) + -ible(可⋯的) | 可擋開攻擊的 | defense, sensible
+字根: de-(離開) + fens(打擊) + -ible(可⋯的) | 可擋開攻擊的 | defense
 
 defensive | L4
 adj. 防禦的；防衛性的 | be／get defensive 採取防衛姿態
@@ -2118,7 +2118,7 @@ endanger | L4
 v. 危及；使遭受危險 | endangered species 瀕臨絕種的物種
 例: Pollution endangers many kinds of fish in the ocean. | 汙染危及海洋中許多種魚類。
 相關: endangered(衍生字,瀕臨絕種的) / threaten(同義字,威脅) / risk(同義字,冒險) / protect(反義字,保護)
-字根: en-(使) + danger(危險) | 使陷於危險 | dangerous, enable
+字根: en-(使) + danger(危險) | 使陷於危險 | dangerous
 
 endure | L4
 v. 忍受；持續 | can't endure 無法忍受
@@ -2143,7 +2143,7 @@ v. 擴大；放大 | enlarge a photo 放大照片
 n. 擴大；放大的照片（enlargement） |
 例: Could you enlarge this photo so I can hang it on the wall? | 你能把這張照片放大，讓我掛在牆上嗎？
 相關: expand(同義字,擴大) / magnify(同義字,放大) / increase(同義字,增加) / reduce(反義字,縮小)
-字根: en-(使) + large(大的) | 使變大 | enrich, enable
+字根: en-(使) + large(大的) | 使變大 |
 
 enormous | L4
 adj. 巨大的；龐大的 | an enormous amount of 大量的⋯
@@ -2501,7 +2501,7 @@ n. 預報；預測 | weather forecast 天氣預報
 v. 預報；預測 | 三態 forecast-forecast(ed)-forecast(ed)
 例: According to the weather forecast, a typhoon is coming this weekend. | 根據天氣預報，這週末有颱風要來。
 相關: predict(同義字,預測) / prediction(同義字,預測) / forecaster(衍生字,氣象預報員) / weather forecast(片語,天氣預報)
-字根: fore-(預先) + cast(投擲) | 預先投出看法 | foresee, broadcast
+字根: fore-(預先) + cast(投擲) | 預先投出看法 | broadcast
 
 formation | L4
 n. 形成；構成；隊形 | the formation of 某物的形成；in formation 排成隊形
@@ -2552,7 +2552,7 @@ frame | L4
 n. 框架；骨架；體格 | photo frame 相框；frame of mind 心情
 v. 給⋯裝框；陷害 | be framed 被陷害
 例: I put my favorite family photo in a wooden frame. | 我把最喜歡的全家福放進木製相框。
-相關: framework(衍生字,架構) / border(同義字,邊框) / structure(同義字,結構) / frame of mind(片語,心境)
+相關: framework(複合字,架構) / border(同義字,邊框) / structure(同義字,結構) / frame of mind(片語,心境)
 
 freeway | L4
 n. 高速公路 | 台灣常稱國道；= highway／expressway
@@ -2649,7 +2649,7 @@ gear | L4
 n. 齒輪；排檔；裝備 | camping gear 露營裝備；change gear 換檔
 v. 使適合；調整 | be geared to／toward 為⋯而設計
 例: Don't forget to bring your camping gear for the trip this weekend. | 別忘了帶露營裝備參加這週末的旅行。
-相關: equipment(同義字,設備) / tool(同義字,工具) / gearbox(衍生字,變速箱) / be geared to(片語,以⋯為目標)
+相關: equipment(同義字,設備) / tool(同義字,工具) / gearbox(複合字,變速箱) / be geared to(片語,以⋯為目標)
 
 gene | L4
 n. 基因 |
@@ -2681,7 +2681,7 @@ adj. 真正的；真誠的 | genuine leather 真皮
 germ | L4
 n. 細菌；病菌；萌芽 |
 例: Washing your hands often helps stop germs from spreading. | 常洗手有助於防止病菌傳播。
-相關: bacteria(同義字,細菌) / virus(相關字,病毒) / microbe(同義字,微生物) / germ-free(衍生字,無菌的)
+相關: bacteria(同義字,細菌) / virus(相關字,病毒) / microbe(同義字,微生物) / germ-free(複合字,無菌的)
 
 gifted | L4
 adj. 有天賦的；有才華的 | a gifted child 資優兒童；gifted class 資優班
@@ -2945,7 +2945,7 @@ hook | L4
 n. 鉤子；掛鉤 | off the hook 脫離困境；（電話）沒掛好
 v. 鉤住；使著迷 | be hooked on 迷上⋯
 例: He hung his coat on the hook behind the door. | 他把外套掛在門後的掛鉤上。
-相關: hanger(相關字,衣架) / catch(同義字,鉤住) / be hooked on(片語,迷上) / fishhook(衍生字,魚鉤)
+相關: hanger(相關字,衣架) / catch(同義字,鉤住) / be hooked on(片語,迷上) / fishhook(複合字,魚鉤)
 
 hopeful | L4
 adj. 抱著希望的；有希望的 | be hopeful about／of 對⋯抱持希望
@@ -3034,7 +3034,7 @@ adj. 完全相同的；同一的 | be identical to／with 與⋯完全相同；i
 identification/ID | L4
 n. 身分證明；識別；認同 | identification card／ID card 身分證；identification with 對⋯的認同
 例: Please show your identification before entering the exam room. | 進入考場前請出示身分證明。
-相關: identify(衍生字,辨認) / identity(衍生字,身分) / passport(相關字,護照) / recognition(同義字,識別)
+相關: identify(衍生字,辨認) / identity(複合字,身分) / passport(相關字,護照) / recognition(同義字,識別)
 字根: ident(相同) + -fic(做) + -ation(名詞字尾) | 確認某人就是同一人 | identity, identical
 
 identify | L4
@@ -3171,7 +3171,7 @@ industrialize | L4
 v. （使）工業化 | industrialized countries 工業化國家
 例: Taiwan industrialized quickly in the 1960s and 1970s. | 台灣在1960和1970年代迅速工業化。
 相關: industrial(衍生字,工業的) / industrialization(衍生字,工業化) / industry(衍生字,工業) / modernize(相關字,使現代化)
-字根: industrial(工業的) + -ize(使⋯化) | 使變成工業的 | industrious, modernize
+字根: industrial(工業的) + -ize(使⋯化) | 使變成工業的 | industrious
 
 infant | L4
 n. 嬰兒 | infant mortality 嬰兒死亡率
@@ -3375,7 +3375,7 @@ interfere | L4
 v. 干涉；妨礙 | interfere in 干涉（事務）；interfere with 妨礙
 例: Playing games late at night may interfere with your sleep. | 深夜打電動可能會妨礙你的睡眠。
 相關: interference(衍生字,干涉) / intervene(同義字,介入) / disturb(同義字,打擾) / meddle(同義字,干預)
-字根: inter-(在⋯之間) + fere(打) | 在中間插手 | interference, interrupt
+字根: inter-(在⋯之間) + fere(打) | 在中間插手 | interference
 
 intermediate | L4
 adj. 中級的；中間的 | intermediate level 中級程度
@@ -3387,7 +3387,7 @@ Internet/internet | L4
 n. 網際網路 | on the Internet 在網路上；surf the Internet 上網
 例: Many students look up information on the Internet instead of in books. | 許多學生在網路上而不是在書中查資料。
 相關: online(相關字,線上的) / website(相關字,網站) / network(相關字,網路) / surf the Internet(片語,上網)
-字根: inter-(在⋯之間) + net(網) | 網路之間相互連結的網路 | network, interact
+字根: inter-(在⋯之間) + net(網) | 網路之間相互連結的網路 | network
 
 interpret | L4
 v. 口譯 | interpret for sb 為某人口譯
@@ -3503,7 +3503,7 @@ laboratory/lab | L4
 n. 實驗室 | a science lab 科學實驗室
 例: Students must wear safety glasses in the chemistry lab. | 學生在化學實驗室裡必須戴護目鏡。
 相關: experiment(相關字,實驗) / scientist(相關字,科學家) / research(相關字,研究) / lab coat(片語,實驗衣)
-字根: labor(工作) + -atory(場所) | 工作的地方 | labor, observatory
+字根: labor(工作) + -atory(場所) | 工作的地方 | labor
 
 lag | L4
 v. 落後 | lag behind 落後
@@ -3614,7 +3614,7 @@ v. 減輕；使輕鬆 | lighten the load 減輕負擔；lighten up 放輕鬆
 v. 照亮；使變亮 |
 例: Sharing the housework can lighten the burden on working parents. | 分擔家事能減輕雙薪父母的負擔。
 相關: light(衍生字,輕的；光) / reduce(同義字,減少) / brighten(同義字,使明亮) / lightning(易混淆字,閃電)
-字根: light(輕的；光) + -en(使) | 使變輕或變亮 | brighten, strengthen
+字根: light(輕的；光) + -en(使) | 使變輕或變亮 |
 
 limitation | L4
 n. 限制；侷限；缺點 | know one's limitations 了解自己的侷限
@@ -3694,7 +3694,7 @@ lunar | L4
 adj. 月亮的；陰曆的 | the Lunar New Year 農曆新年；lunar calendar 農曆
 例: Families get together for a big dinner on Lunar New Year's Eve. | 家人在農曆除夕團聚吃年夜飯。
 相關: solar(相關字,太陽的) / moon(相關字,月亮) / lunar eclipse(片語,月蝕) / calendar(相關字,曆法)
-字根: lun(月亮) + -ar(形容詞字尾) | 與月亮有關的 | lunatic, solar
+字根: lun(月亮) + -ar(形容詞字尾) | 與月亮有關的 | lunatic
 
 luxurious | L4
 adj. 奢華的；豪華的 | a luxurious hotel 豪華飯店
@@ -3890,19 +3890,19 @@ misfortune | L4
 n. 不幸；厄運 | have the misfortune to V 不幸做⋯
 例: She had the misfortune to lose her wallet on the first day of the trip. | 她不幸在旅行第一天就弄丟皮夾。
 相關: fortune(反義字,好運) / bad luck(同義字,厄運) / disaster(同義字,災難) / unfortunate(衍生字,不幸的)
-字根: mis-(壞) + fortune(運氣) | 壞運氣 | fortunate, misunderstand
+字根: mis-(壞) + fortune(運氣) | 壞運氣 | fortunate
 
 mislead | L4
 v. 誤導；使誤入歧途 | mislead sb into V-ing 誤導某人做⋯
 例: Some advertisements mislead consumers into buying useless products. | 有些廣告誤導消費者購買無用的產品。
 相關: misleading(衍生字,誤導的) / deceive(同義字,欺騙) / misguide(同義字,誤導) / guide(反義字,引導)
-字根: mis-(錯誤) + lead(引導) | 引錯方向 | misunderstand, mistake
+字根: mis-(錯誤) + lead(引導) | 引錯方向 |
 
 misunderstand | L4
 v. 誤會；誤解 | misunderstand sb 誤會某人
 例: Don't misunderstand me—I'm just trying to help. | 別誤會我，我只是想幫忙。
 相關: misunderstanding(衍生字,誤會) / understand(反義字,了解) / misinterpret(同義字,誤解) / confuse(相關字,混淆)
-字根: mis-(錯誤) + understand(了解) | 了解錯了 | mistake, mislead
+字根: mis-(錯誤) + understand(了解) | 了解錯了 |
 
 moderate | L4
 adj. 適度的；中等的；溫和的 | moderate exercise 適度運動；a moderate price 合理的價格
@@ -3943,7 +3943,7 @@ monument | L4
 n. 紀念碑；遺跡；不朽之作 | a historic monument 歷史古蹟
 例: A monument was built to remember the victims of the earthquake. | 人們建了一座紀念碑悼念地震罹難者。
 相關: monumental(衍生字,巨大的；不朽的) / memorial(同義字,紀念物) / statue(相關字,雕像) / landmark(相關字,地標)
-字根: mon(提醒) + -ument(名詞字尾) | 提醒人記住的東西 | monitor, document
+字根: mon(提醒) + -ument(名詞字尾) | 提醒人記住的東西 | monitor
 
 moreover | L4
 adv. 此外；而且 | 用於句首，後接逗號，補充更進一步的論點
@@ -3971,7 +3971,7 @@ mountainous | L4
 adj. 多山的；巨大如山的 | mountainous areas 山區
 例: About two-thirds of Taiwan is mountainous. | 台灣大約三分之二是山地。
 相關: mountain(衍生字,山) / hilly(同義字,多丘陵的) / flat(反義字,平坦的) / plain(相關字,平原)
-字根: mountain(山) + -ous(多⋯的) | 多山的 | mountain, dangerous
+字根: mountain(山) + -ous(多⋯的) | 多山的 | mountain
 
 mow | L4
 v. 割（草） | mow the lawn 割草坪
@@ -4070,7 +4070,7 @@ nonsense | L4
 n. 胡說；廢話；荒謬的事 | talk nonsense 胡說八道；make nonsense of 使⋯失去意義
 例: Don't believe that rumor; it's complete nonsense. | 別相信那個謠言，完全是胡說八道。
 相關: rubbish(同義字,廢話) / sense(反義字,道理) / absurd(相關字,荒謬的) / nonsensical(衍生字,荒謬的)
-字根: non-(不) + sense(意義) | 沒有意義的話 | sensible, nonstop
+字根: non-(不) + sense(意義) | 沒有意義的話 | sensible
 
 noun | L4
 n. 名詞 | countable noun 可數名詞；uncountable noun 不可數名詞
@@ -4886,7 +4886,7 @@ v. 發怒；（風暴、疾病）肆虐 | rage through 肆虐⋯
 rainfall | L4
 n. 降雨；降雨量 | heavy rainfall 豪雨；annual rainfall 年降雨量
 例: The annual rainfall in Keelung is higher than in most other cities in Taiwan. | 基隆的年降雨量比台灣大多數城市高。
-相關: rain(衍生字,雨) / precipitation(同義字,降水) / drought(反義字,乾旱) / shower(相關字,陣雨)
+相關: rain(複合字,雨) / precipitation(同義字,降水) / drought(反義字,乾旱) / shower(相關字,陣雨)
 
 realistic | L4
 adj. 實際的；務實的 | a realistic goal 實際的目標
@@ -4907,7 +4907,7 @@ v. 召回；收回 | recall a product 召回產品
 n. 回想；召回 |
 例: I can't recall where I put my keys. | 我想不起來把鑰匙放在哪裡。
 相關: remember(同義字,記得) / recollect(同義字,回憶) / forget(反義字,忘記) / memory(相關字,記憶)
-字根: re-(回) + call(叫) | 叫回來 | recover, remind
+字根: re-(回) + call(叫) | 叫回來 |
 
 reception | L4
 n. 接待；歡迎會 | a wedding reception 婚宴；hold a reception 舉行招待會
@@ -5366,7 +5366,7 @@ n. 抓痕；刮痕 | from scratch 從零開始；without a scratch 毫髮無傷
 screwdriver | L4
 n. 螺絲起子 | use a screwdriver 用螺絲起子
 例: I need a screwdriver to fix the loose handle on the door. | 我需要螺絲起子來修理門上鬆掉的把手。
-相關: screw(衍生字,螺絲) / tool(相關字,工具) / hammer(相關字,鐵鎚) / wrench(相關字,扳手)
+相關: screw(複合字,螺絲) / tool(相關字,工具) / hammer(相關字,鐵鎚) / wrench(相關字,扳手)
 
 sculpture | L4
 n. 雕刻；雕塑品 | a bronze sculpture 銅雕
@@ -5472,14 +5472,14 @@ n. 地點；場所；遺址 | construction site 工地；historic site 古蹟
 n. 網站 | website 網站
 v. 設置；使位於 | be sited in 位於⋯
 例: Workers must wear helmets at the construction site. | 工人在工地必須戴安全帽。
-相關: location(同義字,位置) / place(同義字,地方) / website(衍生字,網站) / sight(易混淆字,景象)
+相關: location(同義字,位置) / place(同義字,地方) / website(複合字,網站) / sight(易混淆字,景象)
 
 sketch | L4
 n. 素描；草圖；概要 | make a sketch of 畫⋯的素描
 n. 短劇；小品 |
 v. 素描；概述 | sketch out 概述
 例: The artist made a quick sketch of the old street. | 畫家很快地畫了一張老街的素描。
-相關: drawing(同義字,素描) / outline(同義字,概要) / draft(同義字,草稿) / sketchbook(衍生字,素描本)
+相關: drawing(同義字,素描) / outline(同義字,概要) / draft(同義字,草稿) / sketchbook(複合字,素描本)
 
 sledge/sled | L4
 n. 雪橇 | ride a sled 坐雪橇
@@ -5533,7 +5533,7 @@ solar | L4
 adj. 太陽的；太陽能的 | solar energy 太陽能；the solar system 太陽系
 例: More and more homes in Taiwan are using solar energy. | 台灣越來越多家庭使用太陽能。
 相關: lunar(相關字,月亮的) / sun(相關字,太陽) / solar panel(片語,太陽能板) / solar eclipse(片語,日蝕)
-字根: sol(太陽) + -ar(形容詞字尾) | 與太陽有關的 | solarium, lunar
+字根: sol(太陽) + -ar(形容詞字尾) | 與太陽有關的 | solarium
 
 sophomore | L4
 n. （大學、美國高中）二年級生 | a sophomore in college 大二學生
@@ -5644,7 +5644,7 @@ strengthen | L4
 v. 加強；鞏固 | strengthen relations 加強關係；strengthen muscles 鍛鍊肌肉
 例: Swimming can strengthen your muscles and improve your health. | 游泳可以強化肌肉並增進健康。
 相關: strength(衍生字,力量) / strong(衍生字,強壯的) / reinforce(同義字,加強) / weaken(反義字,削弱)
-字根: strength(力量) + -en(使) | 使有力量 | lengthen, widen
+字根: strength(力量) + -en(使) | 使有力量 |
 
 strive | L4
 v. 努力；奮鬥 | strive for N 為⋯努力；strive to V 努力做⋯
@@ -5663,7 +5663,7 @@ n. 潛水艇 | a nuclear submarine 核子潛艇
 adj. 海底的；水下的 | submarine cable 海底電纜
 例: Taiwan has started building its own submarines. | 台灣已開始自製潛艦。
 相關: ship(相關字,船) / navy(相關字,海軍) / underwater(同義字,水下的) / vessel(相關字,船艦)
-字根: sub-(在下) + marine(海的) | 在海面下的 | marine, subway
+字根: sub-(在下) + marine(海的) | 在海面下的 | marine
 
 suggestion | L4
 n. 建議；提議 | make a suggestion 提出建議；at sb's suggestion 依某人建議
@@ -5683,7 +5683,7 @@ v. 衝浪 | go surfing 去衝浪
 v. 瀏覽（網路） | surf the Internet 上網
 n. 拍岸浪花 |
 例: Many people go surfing in Yilan during the summer. | 許多人夏天到宜蘭衝浪。
-相關: surfer(衍生字,衝浪者) / surfboard(衍生字,衝浪板) / browse(同義字,瀏覽) / wave(相關字,浪)
+相關: surfer(衍生字,衝浪者) / surfboard(複合字,衝浪板) / browse(同義字,瀏覽) / wave(相關字,浪)
 
 surgeon | L4
 n. 外科醫師 | a heart surgeon 心臟外科醫師
@@ -5882,7 +5882,7 @@ v. 容忍；忍受 | tolerate N／V-ing 容忍⋯
 tomb | L4
 n. 墳墓 | Tomb Sweeping Day 清明節
 例: Families visit their ancestors' tombs on Tomb Sweeping Day. | 家家戶戶在清明節祭掃祖先的墳墓。
-相關: grave(同義字,墳墓) / tombstone(衍生字,墓碑) / cemetery(相關字,墓園) / bury(相關字,埋葬)
+相關: grave(同義字,墳墓) / tombstone(複合字,墓碑) / cemetery(相關字,墓園) / bury(相關字,埋葬)
 
 tough | L4
 adj. 困難的；艱苦的 | a tough decision 艱難的決定
@@ -5908,7 +5908,7 @@ v. 轉車；轉帳 | transfer money 轉帳
 n. 轉移；轉學；轉乘 | transfer student 轉學生
 例: You need to transfer to the red line at Taipei Main Station. | 你需要在台北車站轉乘紅線。
 相關: move(同義字,移動) / shift(同義字,轉移) / transport(相關字,運送) / transfer student(片語,轉學生)
-字根: trans-(轉移) + fer(帶) | 帶到另一處 | refer, transport
+字根: trans-(轉移) + fer(帶) | 帶到另一處 | refer
 
 transform | L4
 v. 使改變；使轉變 | transform A into B 把 A 轉變成 B
@@ -5967,7 +5967,7 @@ adj. 令人煩惱的；麻煩的 | a troublesome problem 棘手的問題
 tug-of-war | L4
 n. 拔河；激烈爭奪 | play tug-of-war 拔河
 例: Our class won the tug-of-war competition on sports day. | 我們班在運動會上贏得拔河比賽。
-相關: rope(相關字,繩子) / tug(衍生字,用力拉) / competition(相關字,比賽) / sports day(相關字,運動會)
+相關: rope(相關字,繩子) / tug(複合字,用力拉) / competition(相關字,比賽) / sports day(相關字,運動會)
 
 twinkle | L4
 v. （星星、燈光）閃爍；（眼睛）發亮 | twinkle with 閃耀著⋯
@@ -6157,7 +6157,7 @@ n. 核桃；胡桃 | walnut cake 核桃蛋糕
 website | L4
 n. 網站 | visit a website 瀏覽網站；on the website 在網站上
 例: You can check the exam results on the school website. | 你可以在學校網站上查考試成績。
-相關: site(衍生字,網站) / web page(相關字,網頁) / Internet(相關字,網際網路) / homepage(相關字,首頁)
+相關: site(複合字,網站) / web page(相關字,網頁) / Internet(相關字,網際網路) / homepage(相關字,首頁)
 
 weekly | L4
 adj. 每週的 | a weekly meeting 每週會議
@@ -6181,7 +6181,7 @@ witch/wizard | L4
 n. 女巫（witch）；男巫；巫師（wizard） | a wicked witch 邪惡的女巫
 n. 奇才；高手（wizard） | a computer wizard 電腦高手
 例: Harry Potter is a young wizard who studies at Hogwarts. | 哈利波特是在霍格華茲就讀的年輕巫師。
-相關: witchcraft(衍生字,巫術) / magic(相關字,魔法) / magician(相關字,魔術師) / Halloween(相關字,萬聖節)
+相關: witchcraft(複合字,巫術) / magic(相關字,魔法) / magician(相關字,魔術師) / Halloween(相關字,萬聖節)
 
 withdraw | L4
 v. 提（款） | withdraw money from 從⋯提款
