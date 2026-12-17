@@ -48,8 +48,8 @@ n. 行動；作為；動作 | take action 採取行動；in action 在運作中
 actor/actress | L1
 n. 男演員／女演員 | actress 為女性形式，現在也常以 actor 統稱
 例: The actor practiced his lines for hours before the show. | 那位演員在演出前練習台詞好幾個小時。
-相關: act(衍生字,表演) / performer(同義字,表演者) / director(易混淆字,導演) / audience(相關字,觀眾)
-字根: act(表演) + -or／-ress(人) | 表演的人 | waitress
+相關: act(衍生字,表演) / performer(同義字,表演者) / director(相關字,導演) / audience(相關字,觀眾)
+字根: act(表演) + -or／-ress(人) | 表演的人 | 
 
 add | L1
 v. 增加；加；補充說 | add A to B 把 A 加到 B；add up to 總計
@@ -142,7 +142,7 @@ airport | L1
 n. 機場 |
 例: We arrived at the airport two hours before our flight. | 我們在班機起飛前兩小時抵達機場。
 相關: airline(相關字,航空公司) / terminal(相關字,航廈) / flight(相關字,班機) / passport(相關字,護照)
-字根: air(空中) + port(港口) | 空中交通的港口 | passport, seaport, transport
+字根: air(空中) + port(港口) | 空中交通的港口 | passport, seaport
 
 all | L1
 adj. 全部的；所有的 | all of + the／代名詞
@@ -592,7 +592,7 @@ n. 出生；誕生；出身 | give birth to 生下；by birth 天生地
 bit | L1
 n. 一點點；小片 | a bit 有點；bit by bit 一點一點地
 例: I'm a bit tired, so I'll take a short nap. | 我有點累，所以要小睡一下。
-相關: piece(同義字,片) / little(同義字,少許) / slightly(同義字,稍微) / bite(易混淆字,咬)
+相關: piece(同義字,片) / little(同義字,少許) / slightly(相關字,稍微；a bit＝slightly) / bite(易混淆字,咬)
 
 bite | L1
 v. 咬；叮 | bite one's nails 咬指甲
@@ -2619,7 +2619,7 @@ late | L1
 adj. 遲的；晚的；已故的 | be late for 遲到；the late president 已故的總統
 adv. 遲地；晚地 |
 例: Sorry I'm late—the bus didn't come on time. | 抱歉我遲到了，公車沒準時來。
-相關: lately(易混淆字,最近) / later(衍生字,稍後) / early(反義字,早的) / latest(相關字,最新的；late 的最高級)
+相關: lately(易混淆字,最近) / later(相關字,稍後；late 的比較級，也當副詞) / early(反義字,早的) / latest(相關字,最新的；late 的最高級)
 
 laugh | L1
 v. 笑；嘲笑 | laugh at 嘲笑
@@ -3082,7 +3082,7 @@ move(ment) | L1
 v. 移動；搬家；感動 | move to 搬到；be moved by 被⋯感動
 n. 動作；運動（movement） | the environmental movement 環保運動
 例: Everyone was moved by her speech. | 大家都被她的演講感動了。
-相關: moving(衍生字,感人的) / motion(同義字,動作) / remove(衍生字,移除) / campaign(同義字,運動)
+相關: moving(衍生字,感人的) / motion(同義字,動作) / campaign(同義字,運動)
 字根: mov(移動) + -ment(名詞字尾) | 移動的行為 | remove, motion, motive
 
 movie/(motion) picture/film/cinema | L1
@@ -4565,7 +4565,7 @@ n. 兒子 |
 
 song | L1
 n. 歌曲 | for a song 很便宜地
-例: This song always reminds me of my high school days. | 這首歌總讓我想起高中時光。
+例: This song stayed at the top of the music charts for ten weeks. | 這首歌在音樂排行榜上蟬聯冠軍十週。
 相關: sing(衍生字,唱歌) / music(相關字,音樂) / lyric(相關字,歌詞)
 
 soon | L1
@@ -4588,7 +4588,7 @@ n. 聲音 |
 v. 聽起來 | sound + 形容詞；sound like + 名詞
 adj. 健全的；合理的 | safe and sound 安然無恙
 例: That sounds like a great idea! | 那聽起來是個好主意！
-相關: noise(同義字,噪音) / voice(相關字,說話聲) / soundproof(複合字,隔音的) / safe and sound(片語,安然無恙)
+相關: noise(相關字,噪音) / voice(相關字,說話聲) / soundproof(複合字,隔音的) / safe and sound(片語,安然無恙)
 
 soup | L1
 n. 湯 |
@@ -5485,7 +5485,7 @@ n. 白色；蛋白 |
 who | L1
 pron. 誰；（關係代名詞）⋯的人 |
 例: The girl who won the contest is my classmate. | 贏得比賽的那個女孩是我同學。
-相關: whom(衍生字,誰，受格) / whose(相關字,誰的；who 的所有格) / whoever(複合字,無論誰)
+相關: whom(相關字,誰；who 的受格) / whose(相關字,誰的；who 的所有格) / whoever(複合字,無論誰)
 
 whole | L1
 adj. 全部的；整個的 | the whole + 名詞
@@ -5496,12 +5496,12 @@ n. 全部；整體 | as a whole 整體來說；on the whole 大體上
 whom | L1
 pron. 誰（受格）；（關係代名詞受格） |
 例: The man with whom I spoke was very helpful. | 跟我說話的那位先生非常樂於助人。
-相關: who(衍生字,誰) / whose(衍生字,誰的)
+相關: who(相關字,誰；whom 是它的受格) / whose(相關字,誰的；who 的所有格)
 
 whose | L1
 pron. 誰的；（關係代名詞所有格） |
 例: Whose umbrella is this? | 這是誰的傘？
-相關: who(相關字,誰；whose 是它的所有格) / whom(衍生字,誰，受格) / who's(易混淆字,who is 的縮寫)
+相關: who(相關字,誰；whose 是它的所有格) / whom(相關字,誰；who 的受格) / who's(易混淆字,who is 的縮寫)
 
 why | L1
 adv. 為什麼 | Why not? 為何不？；the reason why 的原因
@@ -5592,7 +5592,7 @@ n. 工人；勞工 |
 world | L1
 n. 世界；領域 | around the world 世界各地；in the world 究竟
 例: People around the world celebrate the New Year in different ways. | 世界各地的人用不同方式慶祝新年。
-相關: worldwide(複合字,全世界的) / global(同義字,全球的) / earth(同義字,地球)
+相關: worldwide(複合字,全世界的) / global(相關字,全球的) / earth(同義字,地球)
 
 worm | L1
 n. 蟲；蠕蟲 |

@@ -1816,7 +1816,7 @@ disable | L6
 v. 使失去能力；使殘疾 | be disabled 身心障礙的
 v. 使失效；停用 | disable the alarm 關掉警報器
 例: He was disabled in a car accident when he was young. | 他年輕時因車禍而身障。
-相關: disability(衍生字,殘疾) / disabled(衍生字,身心障礙的) / cripple(同義字,使殘廢) / deactivate(同義字,停用) / enable(反義字,使能夠)
+相關: disability(衍生字,殘疾) / disabled(衍生字,身心障礙的) / cripple(相關字,使殘廢；指人時帶冒犯性) / deactivate(同義字,停用) / enable(反義字,使能夠)
 
 disapprove | L6
 v. 不贊成；反對 | disapprove of 不贊成⋯
@@ -3747,7 +3747,7 @@ adj. 沉默的；啞的 | remain mute 保持沉默
 v. 使變小聲；設為靜音 | mute the TV 把電視靜音
 n. 靜音鍵；弱音器 |
 例: Please mute your microphone when you are not speaking during the online class. | 線上課程中不發言時請把麥克風設為靜音。
-相關: silent(同義字,沉默的) / dumb(同義字,啞的) / speechless(同義字,說不出話的) / mutter(易混淆字,低語)
+相關: silent(同義字,沉默的) / dumb(相關字,啞的；此義已過時且帶冒犯性) / speechless(同義字,說不出話的) / mutter(易混淆字,低語)
 
 mythology | L6
 n. 神話（總稱）；神話學 | Greek mythology 希臘神話
@@ -4086,7 +4086,7 @@ paralyze | L6
 v. 使癱瘓；使麻痺 | 英式拼法 paralyse；be paralyzed from the waist down 腰部以下癱瘓
 v. 使無法運作 | be paralyzed by fear 嚇得動彈不得
 例: The typhoon paralyzed the city's transportation system for two days. | 颱風使這座城市的交通系統癱瘓了兩天。
-相關: paralysis(衍生字,癱瘓) / disable(同義字,使失能) / freeze(同義字,使僵住) / cripple(同義字,使殘廢)
+相關: paralysis(衍生字,癱瘓) / disable(同義字,使失能) / freeze(同義字,使僵住) / cripple(同義字,使癱瘓〔多用於比喻〕)
 字根: para(旁；在旁) + lyz(鬆開) | 源自希臘文 paralyein「從旁鬆開、使無力」 | analyze, paralysis
 
 parliament | L6
@@ -4362,7 +4362,7 @@ premature | L6
 adj. 過早的；早產的 | a premature baby 早產兒；premature death 早逝
 adj. 草率的；為時過早的 | It is premature to V ⋯還言之過早
 例: It is premature to say who will win the election. | 現在說誰會贏得選舉還言之過早。
-相關: early(同義字,早的) / hasty(同義字,倉促的) / mature(反義字,成熟的) / untimely(同義字,過早的)
+相關: early(同義字,早的) / hasty(同義字,倉促的) / mature(衍生字,成熟的) / untimely(同義字,過早的)
 字根: pre(之前) + mature(成熟) | 還沒成熟之前 | mature, maturity
 
 premier | L6
@@ -4499,7 +4499,7 @@ n. 散文 | in prose 用散文寫；prose and poetry 散文與詩
 prosecute | L6
 v. 起訴；告發 | prosecute sb for 因⋯起訴某人
 例: The driver was prosecuted for drunk driving. | 那名駕駛因酒駕被起訴。
-相關: prosecution(衍生字,起訴) / prosecutor(衍生字,檢察官) / sue(同義字,控告) / persecute(易混淆字,迫害)
+相關: prosecution(衍生字,起訴) / prosecutor(衍生字,檢察官) / sue(易混淆字,〔民事〕控告) / persecute(易混淆字,迫害)
 字根: pro(向前) + secut(跟隨) | 一路追究下去 | consecutive, execute, persecute
 
 prosecution | L6
@@ -5624,7 +5624,7 @@ v. 阻礙（發育） | stunt growth 阻礙成長
 subjective | L6
 adj. 主觀的 | a subjective opinion 主觀意見
 例: Whether a movie is good or not is a subjective judgment. | 一部電影好不好是主觀的判斷。
-相關: subject(衍生字,主題；主詞) / personal(同義字,個人的) / biased(同義字,有偏見的) / objective(反義字,客觀的)
+相關: subject(衍生字,主題；主詞) / personal(同義字,個人的) / biased(相關字,有偏見的) / objective(反義字,客觀的)
 字根: sub(下) + ject(丟) + -ive | 源自拉丁文 subjectivus，引申為屬於主體自身的 | object, reject, project
 
 subordinate | L6
@@ -5992,7 +5992,7 @@ transit | L6
 n. 運輸；交通運輸 | public transit 大眾運輸；mass rapid transit (MRT) 捷運
 n. 過境；轉運 | in transit 運送中；transit passengers 過境旅客
 例: Taipei has an excellent public transit system. | 台北有非常好的大眾運輸系統。
-相關: transport(同義字,運輸) / transition(衍生字,轉變) / passage(同義字,通過) / transfer(相關字,轉乘)
+相關: transport(同義字,運輸) / passage(同義字,通過) / transfer(相關字,轉乘)
 字根: trans(穿越) + it(走) | 穿越過去 | exit, transition, initial
 
 transition | L6

@@ -165,7 +165,7 @@ adv. 無論如何；反正；（轉換話題）總之 | Anyway, ... 總之⋯
 anywhere/anyplace | L2
 adv. 任何地方 | 用於疑問句、否定句；肯定句表「隨便哪裡」
 例: I can't find my glasses anywhere in this room. | 我在這房間裡到處都找不到我的眼鏡。
-相關: somewhere(相關字,某處) / nowhere(反義字,無處) / everywhere(相關字,到處) / wherever(同義字,無論何處)
+相關: somewhere(相關字,某處) / nowhere(反義字,無處) / everywhere(相關字,到處) / wherever(相關字,無論何處)
 
 apartment | L2
 n. 公寓 | apartment building 公寓大樓
@@ -1311,7 +1311,7 @@ v. 破曉；（想法）漸漸明白 | It dawned on N that 某人漸漸明白⋯
 deaf | L2
 adj. 聾的；不願聽的 | turn a deaf ear to 對⋯充耳不聞
 例: My grandmother is a little deaf, so please speak louder. | 我奶奶有點重聽，所以請說大聲一點。
-相關: deafen(衍生字,使聾) / blind(相關字,盲的) / dumb(相關字,啞的) / hearing aid(相關字,助聽器)
+相關: deafen(衍生字,使聾) / blind(相關字,盲的) / dumb(相關字,啞的；此義已過時且帶冒犯性) / hearing aid(相關字,助聽器)
 
 debate | L2
 n. 辯論；討論 | a debate on／about 關於⋯的辯論
@@ -1660,10 +1660,10 @@ adj. 鈍的；遲鈍的；暗淡的 | a dull knife 鈍刀；dull colors 暗淡�
 相關: boring(同義字,無聊的) / sharp(反義字,鋒利的) / interesting(反義字,有趣的) / dim(同義字,暗淡的)
 
 dumb | L2
-adj. 啞的（可能冒犯人） |
 adj. 笨的 | a dumb question 笨問題（b 不發音）
+adj. 啞的 | 舊義，已過時且帶冒犯性，指人請說 unable to speak
 例: Don't be afraid to ask questions; there are no dumb questions. | 別怕發問，沒有笨問題這回事。
-相關: stupid(同義字,笨的) / mute(同義字,啞的) / smart(反義字,聰明的) / deaf(相關字,聾的)
+相關: stupid(同義字,笨的) / mute(相關字,啞的；沉默的) / smart(反義字,聰明的) / deaf(相關字,聾的)
 
 dumpling | L2
 n. 餃子；水餃 | steamed dumplings 蒸餃；soup dumplings 小籠包
@@ -1974,7 +1974,7 @@ n. 領域；方面 | in the field of 在⋯領域
 fighter | L2
 n. 戰士；鬥士；拳擊手 | firefighter 消防員
 n. 戰鬥機 | fighter jet 戰鬥機
-例: The firefighters worked all night to put out the fire. | 消防員徹夜工作撲滅火勢。
+例: The young fighter trained hard every day for his first boxing match. | 那位年輕的拳擊手每天為他的第一場拳擊賽努力訓練。
 相關: fight(衍生字,打鬥) / warrior(同義字,戰士) / soldier(相關字,士兵) / boxer(相關字,拳擊手)
 
 figure | L2
@@ -2129,10 +2129,10 @@ adj. 正式的；正規的 | formal dress 正式服裝；formal education 正規
 相關: informal(反義字,非正式的) / casual(反義字,休閒的) / formally(衍生字,正式地) / official(同義字,正式的)
 
 former | L2
-adj. 以前的；前任的 | former president 前總統
+adj. 以前的；前任的 | former president 前總統；字首 ex- 也有「前任的」意思：ex-wife 前妻
 n. 前者（the former） | the former … the latter 前者⋯後者
 例: Of tea and coffee, I prefer the former. | 茶和咖啡之中，我比較喜歡前者。
-相關: latter(反義字,後者) / previous(同義字,先前的) / formerly(衍生字,以前) / ex-(相關字,前任的)
+相關: latter(反義字,後者) / previous(同義字,先前的) / formerly(衍生字,以前)
 
 forward | L2
 adj. 前面的；向前的 | a forward movement 向前的動作
@@ -2921,7 +2921,7 @@ limit | L2
 n. 限制；界限 | speed limit 速限；set a limit on 對⋯設限；within limits 在限度內
 v. 限制 | limit A to B 把 A 限制在 B
 例: The speed limit on this road is fifty kilometers per hour. | 這條路的速限是每小時五十公里。
-相關: limitation(衍生字,限制) / limited(衍生字,有限的) / restrict(同義字,限制) / unlimited(反義字,無限的)
+相關: limitation(衍生字,限制) / limited(衍生字,有限的) / restrict(同義字,限制) / unlimited(衍生字,無限的)
 
 link | L2
 n. 連結；關聯 | a link between A and B A 和 B 之間的關聯
@@ -4601,7 +4601,7 @@ n. 一份；股份 | do one's share 盡自己的本分
 shelf | L2
 n. 架子；層架 | 複數 shelves；on the shelf 在架上
 例: Put the books back on the shelf after you read them. | 書看完後要放回書架上。
-相關: bookshelf(複合字,書架) / shelves(衍生字,shelf 的複數) / cabinet(相關字,櫥櫃) / rack(同義字,架子)
+相關: bookshelf(複合字,書架) / cabinet(相關字,櫥櫃) / rack(同義字,架子)
 
 shell | L2
 n. 殼；貝殼 | seashell 貝殼；come out of one's shell 不再害羞

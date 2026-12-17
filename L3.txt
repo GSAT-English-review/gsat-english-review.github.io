@@ -599,7 +599,7 @@ v. 輕鬆地走過 | breeze through 輕鬆通過
 bride | L3
 n. 新娘 | the bride and groom 新娘與新郎
 例: The bride wore a beautiful white dress at the wedding. | 新娘在婚禮上穿著漂亮的白紗。
-相關: bridegroom(相關字,新郎) / groom(相關字,新郎) / bridesmaid(衍生字,伴娘) / wedding(相關字,婚禮)
+相關: bridegroom(相關字,新郎) / groom(相關字,新郎) / bridesmaid(複合字,伴娘) / wedding(相關字,婚禮)
 
 brilliant | L3
 adj. 傑出的；聰明的 | a brilliant idea 絕妙的主意
@@ -2559,7 +2559,7 @@ identity | L3
 n. 身分；本身 | an identity card 身分證；reveal one's identity 揭露身分
 n. 認同；特性 | national identity 國家認同
 例: Please show your identity card when you pick up the package. | 領取包裹時請出示身分證。
-相關: identify(衍生字,辨識) / identification(衍生字,身分證明) / ID(衍生字,身分證件) / individuality(同義字,個性)
+相關: identify(衍生字,辨識) / identification(衍生字,身分證明) / ID(相關字,身分證件；identification 的縮寫)
 
 ignorance | L3
 n. 無知；不知道 | out of ignorance 出於無知；ignorance of 不知道⋯
@@ -3825,7 +3825,7 @@ pickle | L3
 n. 醃黃瓜；醃菜 | a jar of pickles 一罐醃菜
 v. 醃漬 | pickled vegetables 醃菜
 例: My grandma makes pickled cabbage every winter. | 我奶奶每年冬天都會醃高麗菜。
-相關: preserve(同義字,醃漬保存) / cucumber(相關字,黃瓜) / vinegar(相關字,醋) / sour(相關字,酸的)
+相關: preserve(相關字,保存) / cucumber(相關字,黃瓜) / vinegar(相關字,醋) / sour(相關字,酸的)
 
 pill | L3
 n. 藥丸；藥片 | take a pill 吃藥；sleeping pills 安眠藥
@@ -4864,8 +4864,8 @@ n. 相似；相似處 | similarity between A and B A 和 B 之間的相似處
 相關: similar(衍生字,相似的) / resemblance(同義字,相似) / likeness(同義字,相似) / difference(反義字,差異)
 
 sin | L3
-n. （宗教或道德上的）罪；罪惡 | commit a sin 犯罪
-v. 犯罪 |
+n. （宗教或道德上的）罪；罪惡 | commit a sin 犯（宗教或道德上的）罪
+v. 犯（宗教或道德上的）罪；做錯事 |
 例: In many religions, lying is considered a sin. | 在許多宗教中，說謊被視為一種罪。
 相關: sinner(衍生字,罪人) / crime(易混淆字,法律上的罪) / evil(同義字,邪惡) / virtue(反義字,美德)
 
@@ -6059,7 +6059,7 @@ n. 擦拭；濕紙巾 | baby wipes 嬰兒濕紙巾
 wisdom | L3
 n. 智慧；明智 | wisdom tooth 智齒
 例: My grandmother's words are full of wisdom. | 我奶奶說的話充滿智慧。
-相關: wise(衍生字,有智慧的) / knowledge(相關字,知識) / intelligence(同義字,智力) / foolishness(反義字,愚蠢)
+相關: wise(衍生字,有智慧的) / knowledge(相關字,知識) / intelligence(相關字,智力) / foolishness(反義字,愚蠢)
 
 wrap | L3
 v. 包；裹 | wrap A in B 用 B 包 A；wrap up 包好；結束

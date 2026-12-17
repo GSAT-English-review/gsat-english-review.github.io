@@ -1682,7 +1682,7 @@ n. 侏儒；矮人 | Snow White and the Seven Dwarfs 白雪公主與七個小矮
 v. 使相形見絀 | be dwarfed by 被⋯比下去；顯得矮小
 adj. 矮小的 |
 例: The old temple is dwarfed by the tall buildings around it. | 那座老廟在周圍的高樓襯托下顯得矮小。
-相關: giant(反義字,巨人) / tiny(同義字,極小的) / overshadow(同義字,使相形見絀) / midget(同義字,侏儒)
+相關: giant(反義字,巨人) / tiny(同義字,極小的) / overshadow(同義字,使相形見絀)
 
 dwell | L5
 v. 居住；老是想著 | dwell on／upon 老是想著⋯；詳述
@@ -2356,7 +2356,7 @@ handicap | L5
 n. 殘障；不利條件 |
 v. 妨礙；使處於不利地位 | be handicapped by 受⋯阻礙
 例: Not knowing English can be a big handicap when traveling abroad. | 出國旅行時，不懂英文可能是很大的障礙。
-相關: handicapped(衍生字,殘障的) / disability(同義字,殘疾) / disadvantage(同義字,不利條件) / obstacle(同義字,障礙)
+相關: handicapped(衍生字,殘障的；舊說法、常帶冒犯性，現在多用 disabled) / disability(同義字,殘疾) / disadvantage(同義字,不利條件) / obstacle(同義字,障礙)
 
 handicraft | L5
 n. 手工藝；手工藝品 | traditional handicrafts 傳統手工藝品
@@ -2829,9 +2829,9 @@ n. 少年；小夥子 |
 相關: boy(同義字,男孩) / youth(同義字,年輕人) / lass(反義字,少女) / guy(同義字,傢伙)
 
 lame | L5
-adj. 跛的；（藉口）站不住腳的；遜的 | a lame excuse 蹩腳的藉口
+adj. 跛的；（藉口）站不住腳的；遜的 | a lame excuse 蹩腳的藉口；注意：用來形容人「跛的」已過時且多帶冒犯性（形容動物仍常用），指人請用 disabled 或 walk with a limp
 例: "My dog ate my homework" is a lame excuse. | 「我的狗吃了我的作業」是個蹩腳的藉口。
-相關: limp(相關字,跛行) / weak(同義字,薄弱的) / unconvincing(同義字,無說服力的) / disabled(同義字,殘障的)
+相關: limp(相關字,跛行) / weak(同義字,薄弱的) / unconvincing(同義字,無說服力的) / disabled(相關字,身心障礙的；指人時用這個字)
 
 landlady | L5
 n. 女房東；女店主 |
@@ -4321,7 +4321,7 @@ n. 避難所；庇護 | take refuge in 到⋯避難；wildlife sanctuary 野生�
 字根: re-(向後) + fug(逃) + -e | 逃回去的地方 | fugitive, refugee
 
 refute | L5
-v. 反駁；駁斥 | refute a claim 駁斥說法
+v. 反駁；駁斥 | refute a claim 駁斥說法；注意：核心意思是「提出證據證明對方錯」，比 deny（否認）更強
 例: The scientist used new data to refute the old theory. | 這位科學家用新資料駁斥了舊理論。
 相關: refutation(衍生字,反駁) / disprove(同義字,證明為誤) / deny(同義字,否認) / confirm(反義字,證實)
 
@@ -4562,7 +4562,7 @@ n. 沙沙聲 | the rustle of leaves 樹葉的沙沙聲
 sacred | L5
 adj. 神聖的；宗教的 | be sacred to 對⋯是神聖的
 例: This mountain is sacred to the local indigenous people. | 這座山對當地原住民而言是神聖的。
-相關: holy(同義字,神聖的) / divine(同義字,神的) / sacrifice(衍生字,犧牲) / secular(反義字,世俗的)
+相關: holy(同義字,神聖的) / divine(同義字,神的) / secular(反義字,世俗的)
 字根: sacr(神聖) + -ed(形容詞) | 神聖的 | sacrifice, sacrament
 
 saddle | L5
@@ -5132,7 +5132,7 @@ stereotype | L5
 n. 刻板印象 | break the stereotype 打破刻板印象
 v. 對⋯有刻板印象 | be stereotyped as 被定型為⋯
 例: The film challenges the stereotype that girls are not good at science. | 這部電影挑戰了「女生不擅長科學」的刻板印象。
-相關: stereotypical(衍生字,刻板的) / prejudice(相關字,偏見) / bias(相關字,偏見) / cliché(同義字,陳腔濫調)
+相關: stereotypical(衍生字,刻板的) / prejudice(相關字,偏見) / bias(相關字,偏見) / cliché(相關字,陳腔濫調)
 字根: stereo(堅固的) + type(印記) | 原指印刷鉛版，引申為固定不變的印象 | stereo, typical
 
 stern | L5
@@ -5981,7 +5981,7 @@ adj. 怪異的；奇怪的 |
 wharf | L5
 n. 碼頭 |
 例: Tamsui Fisherman's Wharf is a great place to watch the sunset. | 淡水漁人碼頭是看夕陽的好地方。
-相關: pier(同義字,碼頭) / dock(同義字,船塢) / harbor(相關字,港口) / port(相關字,港口)
+相關: pier(同義字,碼頭) / dock(同義字,碼頭) / harbor(相關字,港口) / port(相關字,港口)
 
 wheelchair | L5
 n. 輪椅 | in a wheelchair 坐輪椅

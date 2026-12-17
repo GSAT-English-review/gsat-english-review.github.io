@@ -1454,7 +1454,7 @@ n. 創造力；創意 |
 相關: creative(衍生字,有創意的) / originality(同義字,獨創性) / imagination(同義字,想像力) / innovation(同義字,創新)
 
 cripple | L4
-v. 使跛腳；使殘廢；嚴重削弱 | be crippled by 因⋯而癱瘓
+v. 使跛腳；使殘廢；嚴重削弱 | be crippled by 因⋯而癱瘓；注意：用來指人帶冒犯性，現在多用在比喻（經濟、系統癱瘓）
 n. 跛子（具冒犯性，宜改用 disabled person） |
 例: The country's economy was crippled by the long war. | 那個國家的經濟因長期戰爭而癱瘓。
 相關: disable(同義字,使殘障) / damage(同義字,損害) / weaken(同義字,削弱) / disabled(相關字,身心障礙的)
@@ -2632,7 +2632,7 @@ adv. 此外；而且 | 用於正式寫作，同 moreover／in addition
 gallery | L4
 n. 畫廊；美術館 | art gallery 美術館
 例: We visited a small art gallery near Huashan 1914 Creative Park. | 我們參觀了華山1914文創園區附近的一間小畫廊。
-相關: museum(同義字,博物館) / exhibition(相關字,展覽) / painting(相關字,畫作) / art gallery(片語,美術館)
+相關: museum(相關字,博物館) / exhibition(相關字,展覽) / painting(相關字,畫作) / art gallery(片語,美術館)
 
 gangster | L4
 n. 歹徒；幫派分子 |
@@ -2972,7 +2972,7 @@ host | L4
 n. 主人；主持人；東道主 | host country 主辦國；host family 寄宿家庭
 v. 主辦；主持 | host a party 舉辦派對
 n. 一大群；許多 | a host of 許多的⋯
-例: Taipei hosted the Summer Universiade in 2017. | 台北在2017年主辦了世界大學運動會。
+例: The new phone has a host of useful features. | 這支新手機有許多實用的功能。
 相關: hostess(衍生字,女主人) / guest(反義字,客人) / organize(同義字,籌辦) / emcee(同義字,司儀)
 
 hostel | L4
@@ -4234,7 +4234,7 @@ organic | L4
 adj. 有機的 | organic food 有機食品；organic farming 有機農業
 adj. 器官的；有機體的 |
 例: Organic vegetables are more expensive but contain no chemicals. | 有機蔬菜較貴但不含化學物質。
-相關: organ(衍生字,器官) / organism(衍生字,有機體) / natural(同義字,天然的) / chemical(相關字,化學的)
+相關: organ(衍生字,器官) / organism(衍生字,有機體) / natural(相關字,天然的) / chemical(相關字,化學的)
 
 otherwise | L4
 adv. 否則；不然 | 祈使句, otherwise + 句子

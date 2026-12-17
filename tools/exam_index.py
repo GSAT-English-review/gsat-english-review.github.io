@@ -38,7 +38,7 @@ for grp in IRREG.replace('\n', '').split('|'):
 PREFER_BASE = {'found', 'felt', 'fell', 'saw', 'spoke', 'bore', 'rose', 'left', 'lit', 'lain', 'ate', 'drew', 'flew', 'meant', 'sang'}
 PREFER_SELF = {'ground', 'bound', 'wound', 'lay', 'better', 'best', 'more', 'most', 'less', 'least', 'data', 'media'}
 
-def lemmas(t):
+def _lemmas_raw(t):
     """Candidate headword keys for a lowercase token (the token itself first)."""
     out = []
     def add(x):
@@ -69,11 +69,28 @@ def lemmas(t):
         add(t[:-2]); add(t[:-1])
         if re.search(r'(.)\1er$', t): add(t[:-3])
     if t.endswith('est'):
-        add(t[:-3]); add(t[:-2])
+        add(t[:-3]); add(t[:-2]); add(t[:-3] + 'e')   # finest → fine
         if re.search(r'(.)\1est$', t): add(t[:-4])
     if t.endswith('ily'): add(t[:-3] + 'y')
     if t.endswith('ly') and len(t) > 4: add(t[:-2])
     return out
+
+# 2026-12 修正：去字尾時避免配錯字（舊版會把 cared 同時配給 car 與 care、sites 配給 sit、adding 配給 ad）
+KEEP_SHORT = {'suit'}          # suited 是 suit 的過去分詞，不是 suite
+
+
+def lemmas(t):
+    out = _lemmas_raw(t)
+    drop = set()
+    for x in out:
+        # 1) 不發音 e：x 與 x+'e' 都是候選，而且 token 以 x+'e' 開頭（cared、sites、stripes、United、refugees、faded）→ 只留 x+'e'
+        if x + 'e' in out and t.startswith(x + 'e') and x not in KEEP_SHORT and x != t:
+            drop.add(x)
+        # 2) 雙寫子音：adding／added 已經對到 add，就不要再拆成 ad
+        if len(x) >= 2 and x + x[-1] in out and t.startswith(x + x[-1]) and x != t:
+            drop.add(x)
+    return [x for x in out if x not in drop]
+
 
 FUNCTION_WORDS = set('''a an the
 i me my mine myself you your yours yourself yourselves he him his himself she her hers herself it its itself
@@ -213,6 +230,31 @@ def phrase_text(s):
     s = BOILER.sub(' ', s).lower().replace('’', "'")
     return ' '.join(re.findall(r"[a-z0-9]+(?:['-][a-z0-9]+)*", s))
 
+
+# 2026-12：綜合測驗／文意選填／篇章結構／混合題的空格題號原本是裸數字（cared 40 about），改標成 __40__。
+# 題號範圍從原卷說明「第 11 題至第 20 題」讀出；日期（25 June）與單位（20 square kilometers）不轉換。
+BLANK_SECTIONS = ['綜合測驗', '文意選填', '篇章結構', '混合題']
+MONTHS = r'(?:January|February|March|April|May|June|July|August|September|October|November|December)'
+BLANK_RE = re.compile(r'(?<![\d.$,#/:-])\b(\d{1,2})\b(?![\d%.,:/-]\d|\s*(?:%|percent|years?|minutes?|hours?|days?|miles?|kilograms?|km|kg|square|meters?|feet|people|times|million|billion|steps|AD|BC|' + MONTHS + r')\b)(?!\.\s*\()(?!-\d)')
+
+
+def question_ranges(txt):
+    flat = re.sub(r'\s+', '', txt)
+    out = {}
+    for sec in BLANK_SECTIONS:
+        m = re.search(re.escape(sec) + r'.{0,120}?第(\d+)(?:題)?至第?(\d+)題', flat)
+        if m: out[sec] = (int(m.group(1)), int(m.group(2)))
+    return out
+
+
+def mark_blanks(s, rng):
+    lo, hi = rng
+    def rep(m):
+        if not (lo <= int(m.group(1)) <= hi) or re.search(MONTHS + r'\s+$', s[:m.start()]):
+            return m.group(0)
+        return f'__{m.group(1)}__'
+    return BLANK_RE.sub(rep, s)
+
 def build(exam_dir, out_path, phrase_file=None):
     phrases = [l.strip() for l in open(phrase_file, encoding='utf-8') if l.strip()] if phrase_file else []
     PRX = [(ph, phrase_regex(ph)) for ph in phrases]
@@ -220,11 +262,14 @@ def build(exam_dir, out_path, phrase_file=None):
     sentences, index = [], {}
     report = {}
     for yi, y in enumerate(years):
-        parsed = parse_exam(open(os.path.join(exam_dir, f'{y}.txt'), encoding='utf-8').read())
+        raw_txt = open(os.path.join(exam_dir, f'{y}.txt'), encoding='utf-8').read()
+        parsed = parse_exam(raw_txt)
+        qr = question_ranges(raw_txt)
         report[y] = {s: len(v) for s, v in parsed.items()}
         for sec, sents in parsed.items():
             si = SECTIONS.index(sec)
             for s in sents:
+                if sec in qr: s = mark_blanks(s, qr[sec])
                 sid = len(sentences); sentences.append([yi, si, s])
                 hits = {k for k in match_sentence(s) if k not in FUNCTION_WORDS}
                 pt = phrase_text(s)
