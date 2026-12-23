@@ -6,7 +6,9 @@
 
 | 編號 | 決定 | 內容 |
 |---|---|---|
-| P1 | 新增「複合字」類型（選項 1B） | 相關字類型由 6 種增為 7 種：衍生字、**複合字**、同義字、反義字、易混淆字、片語、相關字。兩個（或以上）能獨立使用的英文字組成的字（sunrise、bookshelf、football、website、wheelchair）標「複合字」；「衍生字」只留給詞幹＋詞綴或轉類（happy→unhappy、transport→transportation）。複合字不論有無連字號（absent-minded、well-being）都算。 |
+| P1 | 新增「複合字」類型（選項 1B） | 相關字類型由 6 種增為 7 種：衍生字、**複合字**、同義字、反義字、易混淆字、片語、相關字。兩個（或以上）能獨立使用的英文字組成的字（sunrise、bookshelf、football、website、wheelchair）標「複合字」；「衍生字」只留給詞幹＋詞綴或轉類（transport→transportation、happy→happiness）。複合字不論有無連字號（absent-minded、well-being）都算。 |
+| P3 | 否定字首（選項 A，2026-12-18） | 本字加 un-／in-／im-／il-／ir-／dis-／non- 且意思相反（happy／unhappy、honest／dishonest），兩邊都標「反義字」。意思不是相反的（discover、undo、unlike、misunderstand、helpless）不在此列。 |
+| P4 | 同源字族（選項 B，2026-12-18） | 只在拉丁文／古法文同源、不是英文加詞綴的字（poor／poverty、voice／vocal、receive／recipient），可保留「衍生字」。字源其實無關（民間字源，例如 outrage／rage、sorrow／sorry）或是平行複合字（lifetime／lifelong）才改。 |
 | P2 | 同字根字欄採嚴格標準（選項 2A） | 字根行第三欄只放**共用同一個字根**的字。只共用文法性字首或字尾（en-、sur-、dis-、over-、-ize、-or、-ress、-cule、-tion⋯）的字不得列入。例外：本身有具體意思的構詞成分（kilo- 千、micro- 小、tele- 遠、auto- 自己、bio- 生命、geo- 地、photo- 光、phone 聲音、graph／gram 寫、meter 測量、scope 看、thermo- 熱、mono- 單一、multi- 多、tri- 三⋯），可以列共用它的字。找不到可靠同字根字時，第三欄留空，不硬湊。字源不同但拼字相同者（airport 的 port＝港口 vs transport 的 port＝搬運）不得列為同字根。 |
 | — | 第 3 項（重建 exams.json）、第 4 項（冒犯性用語） | 尚未決定 |
 

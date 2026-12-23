@@ -88,7 +88,7 @@ n. 準確；精確 | with accuracy 準確地
 字根: ac-(朝向) + cur(照料) + -acy(名詞字尾) | 用心照料而不出錯 | accurate, cure
 
 accuse | L4
-v. 指控；控告；指責 | accuse sb. of N／V-ing 指控某人⋯；易混：charge sb. with
+v. 指控；控告；指責 | accuse sb. of N／V-ing 指控某人⋯；比較：charge sb. with（介系詞用 with）
 例: The man was accused of stealing a bicycle from the parking lot. | 那名男子被控從停車場偷了一輛腳踏車。
 相關: accusation(衍生字,指控) / charge(同義字,控告) / blame(同義字,責怪) / defend(反義字,為⋯辯護)
 
@@ -142,7 +142,6 @@ v. 調整；適應 | adjust to N／V-ing 適應；adjust the volume 調整音量
 n. 調整；適應（adjustment） | make adjustments 做調整
 例: You can adjust the height of this chair to fit your desk. | 你可以調整這張椅子的高度來配合書桌。
 相關: adapt(同義字,適應) / modify(同義字,修改) / adjustable(衍生字,可調整的) / adjust to(片語,適應)
-字根: ad-(朝向) + just(正確的) | 使變得正確適當 | justify, justice
 
 admirable | L4
 adj. 令人欽佩的；極好的 |
@@ -220,7 +219,7 @@ amateur | L4
 adj. 業餘的 | an amateur photographer 業餘攝影師
 n. 業餘愛好者；外行人 |
 例: My father is an amateur photographer who loves taking pictures of birds. | 我爸爸是業餘攝影師，喜歡拍鳥。
-相關: professional(反義字,職業的；專業人士) / beginner(同義字,初學者) / hobbyist(同義字,業餘愛好者) / expert(反義字,專家)
+相關: professional(反義字,職業的；專業人士) / beginner(相關字,初學者) / hobbyist(同義字,業餘愛好者) / expert(反義字,專家)
 字根: amat(愛) + -eur(人) | 出於喜愛而做的人 | amorous, amiable
 
 ambitious | L4
@@ -255,7 +254,7 @@ ancestor | L4
 n. 祖先；祖宗 | worship ancestors 祭祖
 例: During Tomb Sweeping Day, many families visit the graves of their ancestors. | 清明節時，許多家庭會去掃祖先的墓。
 相關: ancestral(衍生字,祖先的) / ancestry(衍生字,血統) / descendant(反義字,後代) / forefather(同義字,祖先)
-字根: ante-(在前) + cess(走) + -or(人) | 走在前面的人 | predecessor, ancient
+字根: ante-(在前) + cess(走) + -or(人) | 走在前面的人 | predecessor
 
 anniversary | L4
 n. 週年紀念（日） | wedding anniversary 結婚紀念日
@@ -785,7 +784,7 @@ v. 停止；終止 | cease to V／V-ing 停止⋯；cease fire 停火
 celebration | L4
 n. 慶祝；慶祝活動 | in celebration of 為慶祝⋯
 例: There was a big celebration in the village after the team won the championship. | 球隊贏得冠軍後，村子裡舉行了盛大的慶祝活動。
-相關: celebrate(衍生字,慶祝) / festival(同義字,節慶) / party(同義字,派對) / ceremony(相關字,典禮)
+相關: celebrate(衍生字,慶祝) / festival(相關字,節慶) / party(同義字,派對) / ceremony(相關字,典禮)
 
 cement | L4
 n. 水泥 |
@@ -861,13 +860,13 @@ circulate | L4
 v. 循環；流通；傳播 | Blood circulates through the body. 血液在全身循環
 例: Rumors about the new teacher quickly circulated around the school. | 有關新老師的謠言很快在全校傳開。
 相關: circulation(衍生字,循環；發行量) / flow(同義字,流動) / spread(同義字,散布) / circle(相關字,圓)
-字根: circul(小圓圈) + -ate(動詞字尾) | 繞圈移動 | circular, circuit
+字根: circul(小圓圈) + -ate(動詞字尾) | 繞圈移動 | circular, circle
 
 circulation | L4
 n. 循環；流通；發行量 | blood circulation 血液循環；in circulation 流通中
 例: Regular exercise can improve your blood circulation. | 規律運動可以改善血液循環。
 相關: circulate(衍生字,循環) / flow(同義字,流動) / distribution(同義字,散布) / circulatory(衍生字,循環的)
-字根: circul(小圓圈) + -ation(名詞字尾) | 繞圈流動 | circular, circuit
+字根: circul(小圓圈) + -ation(名詞字尾) | 繞圈流動 | circular, circle
 
 circumstance | L4
 n. 情況；環境（常用複數） | under／in no circumstances 絕不；under the circumstances 在這種情況下
@@ -1018,7 +1017,7 @@ n. 競爭；比賽 | in competition with 與⋯競爭；enter a competition 參�
 competitive | L4
 adj. 競爭的；好勝的；有競爭力的 | competitive price 有競爭力的價格；a highly competitive market 競爭激烈的市場
 例: Getting into a top university in Taiwan is very competitive. | 在台灣要考上頂尖大學競爭非常激烈。
-相關: compete(衍生字,競爭) / competition(衍生字,競爭) / ambitious(同義字,有野心的) / cooperative(反義字,合作的)
+相關: compete(衍生字,競爭) / competition(衍生字,競爭) / ambitious(相關字,有野心的) / cooperative(反義字,合作的)
 
 competitor | L4
 n. 競爭者；對手；參賽者 |
@@ -1099,7 +1098,7 @@ v. 承認；坦白；告解 | confess to N／V-ing 承認⋯；confess that 坦�
 confidence | L4
 n. 信心；自信；信任 | have confidence in 對⋯有信心；in confidence 祕密地
 例: Speaking in front of the class helped her build confidence. | 在全班面前說話幫助她建立了自信。
-相關: confident(衍生字,有信心的) / confidential(衍生字,機密的) / self-esteem(同義字,自尊) / doubt(反義字,懷疑)
+相關: confident(衍生字,有信心的) / confidential(衍生字,機密的) / self-esteem(相關字,自尊) / doubt(反義字,懷疑)
 字根: con-(完全) + fid(信任) + -ence(名詞字尾) | 完全信任 | confide, fidelity
 
 confine | L4
@@ -1117,7 +1116,7 @@ n. 困惑；混亂；混淆 | in confusion 困惑地；cause confusion 造成混
 congratulate | L4
 v. 恭喜；祝賀 | congratulate sb. on N／V-ing 恭喜某人⋯
 例: Everyone congratulated Amy on passing her driving test. | 大家都恭喜艾咪通過駕照考試。
-相關: congratulation(衍生字,祝賀) / congratulations(片語,恭喜) / praise(同義字,讚美) / celebrate(相關字,慶祝)
+相關: congratulation(衍生字,祝賀) / congratulations(片語,恭喜) / praise(相關字,讚美) / celebrate(相關字,慶祝)
 字根: con-(一起) + grat(愉快) + -ulate(動詞字尾) | 一起感到高興 | grateful, gratitude
 
 congress | L4
@@ -1141,7 +1140,7 @@ v. 征服；克服 | conquer one's fear 克服恐懼
 conscience | L4
 n. 良心 | have a clear／guilty conscience 問心無愧／良心不安
 例: He had a guilty conscience after cheating on the test. | 他考試作弊後良心不安。
-相關: conscientious(衍生字,盡責的) / conscious(易混淆字,有意識的) / morality(同義字,道德) / guilt(相關字,內疚)
+相關: conscientious(衍生字,盡責的) / conscious(易混淆字,有意識的) / morality(相關字,道德) / guilt(相關字,內疚)
 字根: con-(完全) + sci(知道) + -ence(名詞字尾) | 內心完全明白是非 | science, conscious
 
 consequence | L4
@@ -1166,7 +1165,7 @@ n. 保守的人 |
 consist | L4
 v. 組成；在於 | consist of 由⋯組成（不用被動）；consist in 在於
 例: The test consists of fifty multiple-choice questions and two essays. | 這份考試包含五十題選擇題和兩篇作文。
-相關: be made up of(片語,由⋯組成) / be composed of(片語,由⋯組成) / comprise(同義字,包含) / consistent(衍生字,一致的)
+相關: be made up of(片語,由⋯組成) / be composed of(片語,由⋯組成) / comprise(同義字,包含) / consistent(相關字,一致的)
 字根: con-(一起) + sist(站) | 站在一起構成 | insist, resist
 
 consistent | L4
@@ -1436,7 +1435,7 @@ craft | L4
 n. 手藝；工藝；船隻；飛行器 | arts and crafts 美術工藝
 v. 精心製作 |
 例: The local market sells many traditional crafts made by aboriginal artists. | 當地市集販售許多原住民藝術家製作的傳統工藝品。
-相關: craftsman(衍生字,工匠) / skill(同義字,技藝) / handicraft(衍生字,手工藝) / aircraft(衍生字,飛機)
+相關: craftsman(複合字,工匠) / skill(同義字,技藝) / handicraft(複合字,手工藝) / aircraft(複合字,飛機)
 
 cram | L4
 v. 塞滿；死記硬背；臨時抱佛腳 | cram for an exam 為考試臨時抱佛腳；cram school 補習班
@@ -1446,12 +1445,12 @@ v. 塞滿；死記硬背；臨時抱佛腳 | cram for an exam 為考試臨時抱
 creation | L4
 n. 創造；創作；作品 |
 例: The Eiffel Tower was the creation of the engineer Gustave Eiffel. | 艾菲爾鐵塔是工程師艾菲爾的作品。
-相關: create(衍生字,創造) / creative(衍生字,有創意的) / invention(同義字,發明) / destruction(反義字,毀滅)
+相關: create(衍生字,創造) / creative(衍生字,有創意的) / invention(相關字,發明) / destruction(反義字,毀滅)
 
 creativity | L4
 n. 創造力；創意 |
 例: The art teacher encourages us to use our creativity and imagination. | 美術老師鼓勵我們發揮創造力和想像力。
-相關: creative(衍生字,有創意的) / originality(同義字,獨創性) / imagination(同義字,想像力) / innovation(同義字,創新)
+相關: creative(衍生字,有創意的) / originality(同義字,獨創性) / imagination(相關字,想像力) / innovation(相關字,創新)
 
 cripple | L4
 v. 使跛腳；使殘廢；嚴重削弱 | be crippled by 因⋯而癱瘓；注意：用來指人帶冒犯性，現在多用在比喻（經濟、系統癱瘓）
@@ -1684,7 +1683,7 @@ v. 使沮喪；使蕭條；按下 | be depressed about 對⋯感到沮喪
 depression | L4
 n. 沮喪；憂鬱症；不景氣 | suffer from depression 罹患憂鬱症；the Great Depression 經濟大蕭條
 例: Depression is a serious illness that needs professional treatment. | 憂鬱症是需要專業治療的嚴重疾病。
-相關: depress(衍生字,使沮喪) / sadness(同義字,悲傷) / recession(同義字,經濟衰退) / anxiety(相關字,焦慮)
+相關: depress(衍生字,使沮喪) / sadness(相關字,悲傷) / recession(相關字,經濟衰退) / anxiety(相關字,焦慮)
 字根: de-(向下) + press(壓) + -ion(名詞字尾) | 被往下壓的狀態 | pressure, impression
 
 deserve | L4
@@ -1836,7 +1835,7 @@ v. 解散；解僱；不予考慮 | dismiss a class 下課；dismiss sb. from a 
 disorder | L4
 n. 混亂；失調；疾病 | eating disorder 飲食失調；in disorder 雜亂無章
 例: After the party, the living room was in complete disorder. | 派對過後，客廳一片凌亂。
-相關: order(衍生字,秩序) / chaos(同義字,混亂) / mess(同義字,凌亂) / illness(同義字,疾病)
+相關: order(反義字,秩序) / chaos(同義字,混亂) / mess(同義字,凌亂) / illness(同義字,疾病)
 
 dispute | L4
 n. 爭論；糾紛 | in dispute 爭論中；a dispute over 對⋯的糾紛
@@ -1893,7 +1892,7 @@ divorce | L4
 n. 離婚 | get a divorce 離婚
 v. 與⋯離婚；分離 | get divorced 離婚
 例: After ten years of marriage, they decided to get a divorce. | 結婚十年後，他們決定離婚。
-相關: divorced(衍生字,離婚的) / separation(同義字,分居) / marriage(反義字,婚姻) / split up(片語,分手)
+相關: divorced(衍生字,離婚的) / separation(相關字,分居) / marriage(反義字,婚姻) / split up(片語,分手)
 
 dominant | L4
 adj. 主要的；支配的；顯性的 | a dominant role 主導的角色；dominant gene 顯性基因
@@ -1938,7 +1937,7 @@ n. 恐懼 |
 相關: dreadful(衍生字,可怕的) / fear(同義字,害怕) / be afraid of(片語,害怕) / terror(同義字,恐懼)
 
 drift | L4
-v. 漂流；遊蕩；漸漸 | drift apart 漸行漸遠；drift off to sleep 漸漸睡著
+v. 漂流；遊蕩；不知不覺陷入（某狀態） | drift apart 漸行漸遠；drift off to sleep 漸漸睡著
 n. 漂流；趨勢；大意 | get the drift 了解大意
 例: The small boat drifted out to sea after the rope broke. | 繩子斷了之後，小船漂到了海上。
 相關: float(同義字,漂浮) / wander(同義字,漫遊) / drifter(衍生字,流浪者) / drift apart(片語,漸行漸遠)
@@ -2004,7 +2003,7 @@ n. 耳機 | 常用複數 earphones；wear earphones 戴耳機
 economic | L4
 adj. 經濟的；經濟學的 | economic growth 經濟成長；易混：economical 節約的
 例: The country has enjoyed strong economic growth over the past ten years. | 這個國家過去十年經濟成長強勁。
-相關: economy(衍生字,經濟) / economical(易混淆字,節約的) / financial(同義字,財政的) / economics(衍生字,經濟學)
+相關: economy(衍生字,經濟) / economical(易混淆字,節約的) / financial(相關字,財務的；金融的) / economics(衍生字,經濟學)
 
 economical | L4
 adj. 節約的；經濟實惠的 | be economical with 節省⋯
@@ -2029,7 +2028,7 @@ n. 經濟；節約 | economy class 經濟艙；the global economy 全球經濟
 efficiency | L4
 n. 效率；效能 | energy efficiency 能源效率
 例: The new computer system has greatly improved the efficiency of our work. | 新的電腦系統大幅提高了我們的工作效率。
-相關: efficient(衍生字,有效率的) / productivity(同義字,生產力) / effectiveness(同義字,效力) / inefficiency(反義字,無效率)
+相關: efficient(衍生字,有效率的) / productivity(相關字,生產力) / effectiveness(易混淆字,效力) / inefficiency(衍生字,無效率)
 字根: ef-(向外) + fic(做) + -iency(名詞字尾) | 做出成果的能力 | efficient, factory
 
 elastic | L4
@@ -2041,7 +2040,7 @@ n. 鬆緊帶 |
 electrician | L4
 n. 電工；電氣技師 |
 例: We called an electrician to fix the lights in the kitchen. | 我們請了一位電工來修理廚房的燈。
-相關: electric(衍生字,電的) / electricity(衍生字,電) / plumber(相關字,水管工) / technician(同義字,技術人員)
+相關: electric(衍生字,電的) / electricity(衍生字,電) / plumber(相關字,水管工) / technician(相關字,技術人員)
 
 electronics | L4
 n. 電子學；電子產品 | consumer electronics 消費性電子產品
@@ -2100,7 +2099,7 @@ n. 強調；重點 | put／place emphasis on 強調；複數 emphases
 empire | L4
 n. 帝國；企業王國 | the Roman Empire 羅馬帝國
 例: The Roman Empire once controlled most of Europe. | 羅馬帝國一度統治歐洲大部分地區。
-相關: emperor(衍生字,皇帝) / imperial(衍生字,帝國的) / kingdom(同義字,王國) / dynasty(相關字,朝代)
+相關: emperor(相關字,皇帝) / imperial(相關字,帝國的) / kingdom(相關字,王國) / dynasty(相關字,朝代)
 
 enclose | L4
 v. 圍住；隨函附上 | Enclosed is / Please find enclosed 隨函附上⋯
@@ -2324,7 +2323,7 @@ explosive | L4
 adj. 爆炸的；易爆的；爆發性的 | an explosive situation 一觸即發的局勢
 n. 炸藥 |
 例: Gas is highly explosive, so you must be careful when using it. | 瓦斯極易爆炸，使用時必須小心。
-相關: explode(衍生字,爆炸) / explosion(衍生字,爆炸) / dangerous(同義字,危險的) / bomb(相關字,炸彈)
+相關: explode(衍生字,爆炸) / explosion(衍生字,爆炸) / dangerous(相關字,危險的) / bomb(相關字,炸彈)
 
 expose | L4
 v. 暴露；揭發；使接觸 | expose A to B 使 A 接觸／暴露於 B；be exposed to 接觸到
@@ -2440,7 +2439,7 @@ v. 為⋯提供資金 | finance a project 資助計畫
 financial | L4
 adj. 財務的；金融的 | financial aid 經濟援助；financial crisis 金融危機
 例: Many college students apply for financial aid to pay their tuition. | 許多大學生申請助學貸款或補助來支付學費。
-相關: finance(衍生字,財務) / economic(同義字,經濟的) / monetary(同義字,貨幣的) / financially(衍生字,財務上)
+相關: finance(衍生字,財務) / economic(相關字,經濟的) / monetary(相關字,貨幣的) / financially(衍生字,財務上)
 
 firecracker | L4
 n. 鞭炮；爆竹 | set off firecrackers 放鞭炮
@@ -2541,7 +2540,7 @@ n. 創立者；創辦人 |
 fragrance | L4
 n. 香味；芳香；香水 |
 例: The fragrance of the jasmine flowers filled the garden. | 茉莉花的香氣瀰漫整個花園。
-相關: fragrant(衍生字,芳香的) / scent(同義字,香味) / perfume(同義字,香水) / odor(反義字,臭味)
+相關: fragrant(衍生字,芳香的) / scent(同義字,香味) / perfume(同義字,香水) / stench(反義字,惡臭)
 
 fragrant | L4
 adj. 芳香的 |
@@ -2579,7 +2578,7 @@ frown | L4
 v. 皺眉 | frown at 對⋯皺眉；frown on／upon 不贊成
 n. 皺眉 |
 例: The teacher frowned when she saw my messy handwriting. | 老師看到我凌亂的字跡時皺起了眉頭。
-相關: scowl(同義字,皺眉怒視) / smile(反義字,微笑) / grimace(同義字,做鬼臉) / frown upon(片語,不贊成)
+相關: scowl(同義字,皺眉怒視) / smile(反義字,微笑) / grimace(相關字,臉部扭曲；做鬼臉) / frown upon(片語,不贊成)
 
 frustration | L4
 n. 挫折；沮喪 | in frustration 沮喪地
@@ -2637,7 +2636,7 @@ n. 畫廊；美術館 | art gallery 美術館
 gangster | L4
 n. 歹徒；幫派分子 |
 例: The movie is about a gangster who tries to start a new life. | 這部電影講述一名幫派分子試圖重新開始人生。
-相關: gang(衍生字,幫派) / criminal(同義字,罪犯) / mobster(同義字,黑幫分子) / police(反義字,警察)
+相關: gang(衍生字,幫派) / criminal(相關字,罪犯) / mobster(同義字,黑幫分子) / police(相關字,警察)
 
 gaze | L4
 v. 凝視；注視 | gaze at 凝視⋯
@@ -2755,12 +2754,12 @@ n. 畢業；畢業典禮 | graduation ceremony 畢業典禮
 grammar | L4
 n. 文法 |
 例: Good grammar is important when you write an English composition. | 寫英文作文時，正確的文法很重要。
-相關: grammatical(衍生字,文法的) / syntax(同義字,句法) / vocabulary(相關字,字彙) / sentence(相關字,句子)
+相關: grammatical(衍生字,文法的) / syntax(相關字,句法) / vocabulary(相關字,字彙) / sentence(相關字,句子)
 
 grammatical | L4
 adj. 文法的；合乎文法的 | a grammatical error 文法錯誤
 例: The teacher circled all the grammatical errors in my essay. | 老師把我作文裡所有的文法錯誤都圈了起來。
-相關: grammar(衍生字,文法) / ungrammatical(反義字,不合文法的) / correct(同義字,正確的) / grammatically(衍生字,文法上)
+相關: grammar(衍生字,文法) / ungrammatical(衍生字,不合文法的) / correct(相關字,正確的) / grammatically(衍生字,文法上)
 
 grapefruit | L4
 n. 葡萄柚 |
@@ -3006,13 +3005,13 @@ n. 人文學科（the humanities） | study the humanities 研讀人文學科
 humidity | L4
 n. 濕度；潮濕 | high humidity 高濕度
 例: The humidity in Taipei makes summer feel even hotter than it really is. | 台北的濕度讓夏天感覺比實際更熱。
-相關: humid(衍生字,潮濕的) / moisture(同義字,濕氣) / dampness(同義字,潮濕) / dry(反義字,乾燥的)
+相關: humid(衍生字,潮濕的) / moisture(同義字,濕氣) / dampness(同義字,潮濕) / dryness(反義字,乾燥)
 字根: humid(潮濕的) + -ity(名詞字尾) | 潮濕的狀態 | humid, humidifier
 
 hurricane | L4
 n. 颶風 | be hit by a hurricane 遭颶風侵襲
 例: Thousands of people lost their homes after the hurricane hit the coast. | 颶風侵襲海岸後，數千人失去家園。
-相關: typhoon(相關字,颱風) / tornado(相關字,龍捲風) / storm(同義字,暴風雨) / cyclone(相關字,氣旋)
+相關: typhoon(相關字,颱風) / tornado(相關字,龍捲風) / storm(相關字,暴風雨) / cyclone(相關字,氣旋)
 
 hydrogen | L4
 n. 氫 | hydrogen bomb 氫彈
@@ -3135,7 +3134,7 @@ n. 影響；衝擊 | have an impact on 對⋯有影響
 v. 影響；衝擊 | impact (on) sth 影響⋯
 例: Social media has had a huge impact on the way young people make friends. | 社群媒體對年輕人交友的方式產生了極大影響。
 相關: influence(同義字,影響) / effect(同義字,影響) / affect(相關字,影響) / have an impact on(片語,對⋯有影響)
-字根: im-(進入) + pact(撞擊) | 撞進去的力量 | compact
+字根: im-(進入) + pact(固定；釘入) | 用力釘進去、撞進去 | compact
 
 imply | L4
 v. 暗示；意味著 | imply that 暗示⋯
@@ -3233,7 +3232,7 @@ innocence | L4
 n. 無罪；天真；純真 | prove one's innocence 證明某人清白
 例: The lawyer worked hard to prove her client's innocence. | 律師努力證明她的委託人是清白的。
 相關: innocent(衍生字,無罪的) / guilt(反義字,有罪) / purity(同義字,純潔) / naivety(同義字,天真)
-字根: in-(不) + noc(傷害) + -ence(名詞字尾) | 不傷害人的狀態 | innocent, harmless
+字根: in-(不) + noc(傷害) + -ence(名詞字尾) | 不傷害人的狀態 | innocent, noxious
 
 input | L4
 n. 輸入；投入；意見 | input from ⋯提供的意見
@@ -3269,7 +3268,7 @@ v. 鼓舞；激勵；激發 | inspire sb to V 激勵某人做⋯；be inspired b
 install | L4
 v. 安裝；設置 | install software 安裝軟體；install A in B 在 B 裝 A
 例: My father installed a new air conditioner in my bedroom. | 我爸爸在我房間裝了新冷氣。
-相關: installation(衍生字,安裝) / set up(同義字,設置) / uninstall(反義字,解除安裝) / equip(同義字,配備)
+相關: installation(衍生字,安裝) / set up(片語,設置) / uninstall(衍生字,解除安裝) / equip(同義字,配備)
 字根: in-(進入) + stall(位置) | 放進一個位置 | installment, stall
 
 instinct | L4
@@ -3314,7 +3313,7 @@ intelligence | L4
 n. 智力；智慧 | artificial intelligence (AI) 人工智慧
 n. 情報 | intelligence agency 情報機構
 例: Artificial intelligence is changing the way we study and work. | 人工智慧正在改變我們學習和工作的方式。
-相關: intelligent(衍生字,聰明的) / wisdom(同義字,智慧) / IQ(相關字,智商) / stupidity(反義字,愚蠢)
+相關: intelligent(衍生字,聰明的) / wisdom(相關字,智慧) / IQ(相關字,智商) / stupidity(反義字,愚蠢)
 字根: intel(在⋯之間) + lig(選擇) + -ence(名詞字尾) | 在選項間做出判斷的能力 | intelligent, select
 
 intelligent | L4
@@ -3527,7 +3526,7 @@ landslide/mudslide | L4
 n. 山崩；土石流 | cause landslides 造成山崩
 n. （選舉）壓倒性勝利（landslide） | win by a landslide 以壓倒性勝利獲勝
 例: The heavy rain from the typhoon caused several landslides in the mountains. | 颱風帶來的豪雨在山區造成數起土石流。
-相關: typhoon(相關字,颱風) / earthquake(相關字,地震) / flood(相關字,洪水) / disaster(同義字,災害)
+相關: typhoon(相關字,颱風) / earthquake(相關字,地震) / flood(相關字,洪水) / disaster(相關字,災害)
 
 largely | L4
 adv. 大部分；主要地 | be largely due to 主要是由於
@@ -3562,7 +3561,7 @@ v. (1) 傾斜；倚靠 | lean against 靠著⋯；lean on 依賴⋯；lean forwa
 adj. (2) 瘦的；（肉）脂肪少的 | lean meat 瘦肉
 adj. (2) 貧乏的；收益少的 | a lean year 歉收的一年
 例: Don't lean against the door of the MRT train. | 不要倚靠捷運車門。
-相關: rely on(同義字,依賴) / slim(同義字,苗條的) / fat(反義字,肥的) / tilt(同義字,傾斜)
+相關: lean on(片語,依賴) / slim(同義字,苗條的) / fat(反義字,肥的) / tilt(同義字,傾斜)
 
 learned | L4
 adj. 博學的；有學問的（讀 [ˋlɝnɪd]） | a learned professor 博學的教授
@@ -3788,7 +3787,7 @@ n. 量度；尺度 | a measure of ⋯的衡量標準
 mechanic | L4
 n. 技工；機械工 | a car mechanic 汽車修理工
 例: The mechanic fixed my scooter in less than an hour. | 技師不到一小時就修好我的機車。
-相關: mechanical(衍生字,機械的) / mechanics(衍生字,力學) / technician(同義字,技術員) / engineer(相關字,工程師)
+相關: mechanical(衍生字,機械的) / mechanics(衍生字,力學) / technician(相關字,技術員) / engineer(相關字,工程師)
 
 mechanical | L4
 adj. 機械的 | mechanical engineering 機械工程
@@ -3823,7 +3822,7 @@ merit | L4
 n. 優點；價值；功績 | the merits and demerits of ⋯的優缺點；on one's own merits 憑本身條件
 v. 值得 | merit attention 值得注意
 例: Each plan has its own merits, so it's hard to choose. | 每個計畫各有優點，所以很難選擇。
-相關: advantage(同義字,優點) / virtue(同義字,美德) / demerit(反義字,缺點) / deserve(同義字,值得)
+相關: advantage(同義字,優點) / virtue(同義字,美德) / demerit(衍生字,缺點) / deserve(同義字,值得)
 
 messenger | L4
 n. 信差；送信人 | shoot the messenger 遷怒於傳話人
@@ -3889,7 +3888,7 @@ adj. 令人難受的；惡劣的 | miserable weather 惡劣的天氣
 misfortune | L4
 n. 不幸；厄運 | have the misfortune to V 不幸做⋯
 例: She had the misfortune to lose her wallet on the first day of the trip. | 她不幸在旅行第一天就弄丟皮夾。
-相關: fortune(反義字,好運) / bad luck(同義字,厄運) / disaster(同義字,災難) / unfortunate(衍生字,不幸的)
+相關: fortune(衍生字,運氣) / bad luck(同義字,厄運) / disaster(相關字,災難) / unfortunate(相關字,不幸的)
 字根: mis-(壞) + fortune(運氣) | 壞運氣 | fortunate
 
 mislead | L4
@@ -3901,7 +3900,7 @@ v. 誤導；使誤入歧途 | mislead sb into V-ing 誤導某人做⋯
 misunderstand | L4
 v. 誤會；誤解 | misunderstand sb 誤會某人
 例: Don't misunderstand me—I'm just trying to help. | 別誤會我，我只是想幫忙。
-相關: misunderstanding(衍生字,誤會) / understand(反義字,了解) / misinterpret(同義字,誤解) / confuse(相關字,混淆)
+相關: misunderstanding(衍生字,誤會) / understand(衍生字,了解) / misinterpret(同義字,誤解) / confuse(相關字,混淆)
 字根: mis-(錯誤) + understand(了解) | 了解錯了 |
 
 moderate | L4
@@ -3999,7 +3998,7 @@ n. 倍數 | a multiple of 5 五的倍數
 murderer | L4
 n. 謀殺犯；兇手 | a convicted murderer 已定罪的殺人犯
 例: The police finally caught the murderer after a long investigation. | 經過長期調查，警方終於抓到兇手。
-相關: murder(衍生字,謀殺) / killer(同義字,殺手) / criminal(同義字,罪犯) / victim(相關字,受害者)
+相關: murder(衍生字,謀殺) / killer(同義字,殺手) / criminal(相關字,罪犯) / victim(相關字,受害者)
 
 murmur | L4
 v. 低聲說；喃喃自語 | murmur to oneself 喃喃自語
@@ -4036,7 +4035,7 @@ n. 國籍；民族 | dual nationality 雙重國籍；of + 國家 nationality ⋯
 nearsighted | L4
 adj. 近視的 | be nearsighted 近視
 例: Many Taiwanese students become nearsighted because they spend so much time on screens. | 許多台灣學生因為長時間看螢幕而近視。
-相關: shortsighted(同義字,近視的；短視的) / farsighted(反義字,遠視的) / glasses(相關字,眼鏡) / myopia(同義字,近視)
+相關: shortsighted(同義字,近視的；短視的) / farsighted(反義字,遠視的) / glasses(相關字,眼鏡) / myopia(相關字,近視（名詞）)
 
 needy | L4
 adj. 貧困的 | the needy 窮人（集合名詞）；needy families 貧困家庭
@@ -4142,7 +4141,7 @@ obstacle | L4
 n. 障礙；阻礙 | an obstacle to ⋯的障礙；overcome obstacles 克服障礙
 例: Lack of money was the biggest obstacle to her studying abroad. | 缺錢是她出國留學最大的障礙。
 相關: barrier(同義字,障礙) / difficulty(同義字,困難) / hurdle(同義字,阻礙) / overcome(相關字,克服)
-字根: ob-(對著) + sta(站) + -cle(名詞字尾) | 站在前面擋路的東西 | stand, stable
+字根: ob-(對著) + sta(站) + -cle(名詞字尾) | 站在前面擋路的東西 | stable, distance
 
 obtain | L4
 v. 獲得；取得 | obtain permission 取得許可
@@ -4153,7 +4152,7 @@ v. 獲得；取得 | obtain permission 取得許可
 occasional | L4
 adj. 偶爾的；不常的 | an occasional visit 偶爾的拜訪
 例: Apart from occasional showers, the weather will be sunny tomorrow. | 除了偶有陣雨外，明天天氣晴朗。
-相關: occasion(衍生字,場合) / occasionally(衍生字,偶爾) / frequent(反義字,頻繁的) / rare(同義字,罕見的)
+相關: occasion(衍生字,場合) / occasionally(衍生字,偶爾) / frequent(反義字,頻繁的) / infrequent(同義字,不常的)
 字根: oc-(朝向) + cas(落下) + -ion + -al(形容詞字尾) | 偶然落下的時機 | occasion, case
 
 occupation | L4
@@ -4167,7 +4166,7 @@ occupy | L4
 v. 占據；占用（空間、時間） | be occupied with／in 忙於⋯；occupy oneself with 使自己忙於⋯
 v. 占領 | occupy a city 占領城市
 例: Most of my time is occupied with schoolwork and club activities. | 我大部分的時間都被課業和社團活動占據。
-相關: occupation(衍生字,職業；占領) / occupant(衍生字,居住者) / take up(同義字,占用) / vacant(反義字,空著的)
+相關: occupation(衍生字,職業；占領) / occupant(衍生字,居住者) / take up(片語,占用) / vacate(反義字,空出；搬離)
 字根: oc-(朝向) + cupy(抓取) | 抓住不放 | occupation, capture
 
 offend | L4
@@ -4273,7 +4272,7 @@ v. 俯瞰 | a room overlooking the sea 俯瞰大海的房間
 v. 寬恕；不計較 |
 例: The teacher overlooked a small mistake in my answer. | 老師忽略了我答案中的一個小錯誤。
 相關: ignore(同義字,忽視) / neglect(同義字,疏忽) / miss(同義字,錯過) / look over(易混淆字,檢查)
-字根: over(在上) + look(看) | 從上面看過去 | overcome, overtake
+字根: over(在上) + look(看) | 從上面看過去 | 
 
 overnight | L4
 adv. 一夜之間；在夜裡 | stay overnight 過夜；become famous overnight 一夜成名
@@ -4367,7 +4366,7 @@ n. 義大利麵（總稱） | 不可數；spaghetti 為其中一種
 pebble | L4
 n. 小圓石；鵝卵石 | a pebble beach 礫石海灘
 例: Qixingtan Beach in Hualien is famous for its smooth pebbles. | 花蓮七星潭以光滑的鵝卵石聞名。
-相關: stone(同義字,石頭) / rock(同義字,岩石) / gravel(相關字,碎石) / sand(相關字,沙)
+相關: stone(相關字,石頭) / rock(相關字,岩石) / gravel(相關字,碎石) / sand(相關字,沙)
 
 peculiar | L4
 adj. 奇怪的；不尋常的 | a peculiar smell 怪味
@@ -4497,7 +4496,7 @@ n. 內科醫師；醫生 | consult a physician 就醫
 physicist | L4
 n. 物理學家 | a nuclear physicist 核物理學家
 例: Albert Einstein is one of the most famous physicists in history. | 愛因斯坦是史上最有名的物理學家之一。
-相關: physics(衍生字,物理學) / physician(易混淆字,醫師) / scientist(同義字,科學家) / chemist(相關字,化學家)
+相關: physics(衍生字,物理學) / physician(易混淆字,醫師) / scientist(相關字,科學家) / chemist(相關字,化學家)
 字根: physic(自然) + -ist(人) | 研究自然的人 | physics, physical
 
 physics | L4
@@ -4509,12 +4508,12 @@ n. 物理學 | 字尾有 s 但為不可數單數名詞
 pianist | L4
 n. 鋼琴家；鋼琴演奏者 | a concert pianist 鋼琴演奏家
 例: The young pianist played Chopin beautifully at the concert. | 這位年輕鋼琴家在音樂會上完美演奏了蕭邦。
-相關: piano(衍生字,鋼琴) / musician(同義字,音樂家) / violinist(相關字,小提琴家) / concert(相關字,音樂會)
+相關: piano(衍生字,鋼琴) / musician(相關字,音樂家) / violinist(相關字,小提琴家) / concert(相關字,音樂會)
 
 pickpocket | L4
 n. 扒手 | Beware of pickpockets. 小心扒手。
 例: Be careful with your wallet; there are pickpockets in crowded night markets. | 小心你的皮夾，擁擠的夜市裡有扒手。
-相關: thief(同義字,小偷) / robber(相關字,搶匪) / steal(相關字,偷) / shoplifter(相關字,商店扒手)
+相關: thief(相關字,小偷) / robber(相關字,搶匪) / steal(相關字,偷) / shoplifter(相關字,商店扒手)
 
 pioneer | L4
 n. 先驅；拓荒者 | a pioneer in／of ⋯的先驅
@@ -4526,7 +4525,7 @@ pirate | L4
 n. 海盜；盜版者 | software pirate 軟體盜版者
 v. 盜版；剽竊 | pirated DVDs 盜版DVD
 例: It is illegal to download pirated movies from the Internet. | 從網路下載盜版電影是違法的。
-相關: piracy(衍生字,海盜行為；盜版) / copyright(相關字,著作權) / illegal(相關字,違法的) / thief(同義字,竊賊)
+相關: piracy(衍生字,海盜行為；盜版) / copyright(相關字,著作權) / illegal(相關字,違法的) / thief(相關字,竊賊)
 
 plentiful | L4
 adj. 豐富的；充足的 | a plentiful supply of 充足的⋯供應
@@ -4676,9 +4675,9 @@ adj. 原始的；早期的；簡陋的 | primitive tools 原始工具；primitiv
 字根: prim(第一) + -itive(形容詞字尾) | 最早期的 | prime, primary
 
 privacy | L4
-n. 隱私；隱居 | invade sb's privacy 侵犯某人的隱私；in privacy 私下
+n. 隱私；隱居 | invade sb's privacy 侵犯某人的隱私；in the privacy of one's own home 在自家私人空間
 例: Teenagers often want more privacy from their parents. | 青少年常希望父母給他們更多隱私。
-相關: private(衍生字,私人的) / secrecy(同義字,祕密) / publicity(反義字,公開) / personal(相關字,個人的)
+相關: private(衍生字,私人的) / secrecy(相關字,祕密) / publicity(反義字,公開) / personal(相關字,個人的)
 字根: priv(個人的；分開) + -acy(名詞字尾) | 與他人分開的狀態 | private, deprive
 
 privilege | L4
@@ -4730,7 +4729,7 @@ n. 專業人士；職業選手 |
 professor | L4
 n. 教授 | a professor of history 歷史系教授
 例: The professor encouraged students to ask questions after class. | 教授鼓勵學生下課後發問。
-相關: lecturer(相關字,講師) / scholar(相關字,學者) / university(相關字,大學) / teacher(同義字,教師)
+相關: lecturer(相關字,講師) / scholar(相關字,學者) / university(相關字,大學) / teacher(相關字,教師)
 字根: pro-(在前) + fess(說) + -or(人) | 公開講授的人 | profession, confess
 
 profitable | L4
@@ -4768,7 +4767,7 @@ pronoun | L4
 n. 代名詞 | personal pronoun 人稱代名詞；relative pronoun 關係代名詞
 例: "He," "she," and "it" are personal pronouns. | 「he」、「she」和「it」是人稱代名詞。
 相關: noun(相關字,名詞) / preposition(相關字,介系詞) / grammar(相關字,文法) / relative pronoun(片語,關係代名詞)
-字根: pro-(代替) + noun(名詞) | 代替名詞的詞 | noun, pronounce
+字根: pro-(代替) + noun(名詞) | 代替名詞的詞 | noun
 
 pronunciation | L4
 n. 發音 | correct pronunciation 正確發音
@@ -4868,7 +4867,7 @@ v. 震動；發抖 | quake with fear 嚇得發抖
 quilt | L4
 n. 被子；棉被 | a cotton quilt 棉被
 例: It was so cold last night that I needed two quilts. | 昨晚好冷，我需要蓋兩條被子。
-相關: blanket(同義字,毯子) / pillow(相關字,枕頭) / sheet(相關字,床單) / bed(相關字,床)
+相關: blanket(相關字,毯子) / pillow(相關字,枕頭) / sheet(相關字,床單) / bed(相關字,床)
 
 quotation | L4
 n. 引言；引文 | a quotation from ⋯的引文；quotation marks 引號
@@ -4881,7 +4880,7 @@ n. 憤怒；狂怒 | in a rage 盛怒之下；road rage 路怒
 n. 風行；流行 | be all the rage 風靡一時
 v. 發怒；（風暴、疾病）肆虐 | rage through 肆虐⋯
 例: He flew into a rage when he found his car had been scratched. | 他發現車子被刮傷時勃然大怒。
-相關: fury(同義字,狂怒) / anger(同義字,憤怒) / outrage(衍生字,憤慨) / calm(反義字,平靜)
+相關: fury(同義字,狂怒) / anger(同義字,憤怒) / outrage(相關字,憤慨) / calm(反義字,平靜)
 
 rainfall | L4
 n. 降雨；降雨量 | heavy rainfall 豪雨；annual rainfall 年降雨量
@@ -4940,7 +4939,7 @@ n. 恢復；康復 | make a full recovery 完全康復；economic recovery 經�
 n. 取回；尋回 |
 例: We all wish you a quick recovery. | 我們都祝你早日康復。
 相關: recover(衍生字,恢復) / healing(同義字,痊癒) / improvement(同義字,改善) / decline(反義字,衰退)
-字根: re-(回) + cover(拿；得到) + -y(名詞字尾) | 重新得回 | recover
+字根: re-(回) + cover(源自拉丁 recuperare「取回」) + -y(名詞字尾) | 重新取回；與 cover「覆蓋」無關 | recover
 
 recreation | L4
 n. 消遣；娛樂 | recreation center 休閒中心
@@ -5281,7 +5280,7 @@ v. 押韻 | rhyme with 與⋯押韻
 rhythm | L4
 n. 節奏；韻律；規律 | a sense of rhythm 節奏感
 例: She has a good sense of rhythm, so she is a great dancer. | 她很有節奏感，所以舞跳得很好。
-相關: rhythmic(衍生字,有節奏的) / beat(同義字,節拍) / tempo(同義字,速度) / rhyme(易混淆字,押韻)
+相關: rhythmic(衍生字,有節奏的) / beat(同義字,節拍) / tempo(相關字,速度) / rhyme(易混淆字,押韻)
 
 romance | L4
 n. 戀愛；羅曼史；浪漫氣氛 | a summer romance 夏日戀情
@@ -5344,7 +5343,7 @@ n. 滿意；滿足 | to one's satisfaction 令某人滿意；job satisfaction �
 scarcely | L4
 adv. 幾乎不；勉強 | scarcely + had S + p.p. ⋯ when／before 一⋯就⋯（倒裝）
 例: Scarcely had I arrived home when it started to rain. | 我一到家就開始下雨了。
-相關: hardly(同義字,幾乎不) / barely(同義字,勉強) / rarely(同義字,很少) / scarce(衍生字,稀少的)
+相關: hardly(同義字,幾乎不) / barely(同義字,勉強) / rarely(相關字,很少) / scarce(衍生字,稀少的)
 
 scenery | L4
 n. 風景；景色（總稱，不可數） | beautiful scenery 美景
@@ -5355,7 +5354,7 @@ n. 舞台布景 |
 scold | L4
 v. 責罵；斥責 | scold sb for sth 因⋯責罵某人
 例: My mother scolded me for coming home so late. | 我媽媽罵我這麼晚回家。
-相關: blame(同義字,責怪) / criticize(同義字,批評) / praise(反義字,稱讚) / lecture(同義字,訓斥)
+相關: blame(相關字,責怪) / criticize(同義字,批評) / praise(反義字,稱讚) / lecture(同義字,訓斥)
 
 scratch | L4
 v. 抓；搔；刮傷 | scratch one's head 搔頭
@@ -5517,7 +5516,7 @@ sob | L4
 v. 啜泣；嗚咽 | sob one's heart out 哭得肝腸寸斷
 n. 啜泣聲 |
 例: The little girl sobbed quietly after losing her puppy. | 小女孩弄丟小狗後悄悄地啜泣。
-相關: cry(同義字,哭) / weep(同義字,哭泣) / wail(同義字,號哭) / laugh(反義字,笑)
+相關: cry(同義字,哭) / weep(同義字,哭泣) / wail(相關字,號哭) / laugh(反義字,笑)
 
 socket | L4
 n. 插座；凹處 | a power socket 電源插座；eye socket 眼窩
@@ -5539,7 +5538,7 @@ sophomore | L4
 n. （大學、美國高中）二年級生 | a sophomore in college 大二學生
 例: She is a sophomore majoring in economics. | 她是主修經濟的大二學生。
 相關: freshman(相關字,一年級生) / junior(相關字,三年級生) / senior(相關字,四年級生) / undergraduate(相關字,大學生)
-字根: soph(智慧) + mor(愚笨) | 半懂不懂的二年級生 | philosophy, moron
+字根: soph(智慧) | 源自舊稱 sophumer「辯論者」（sophism 詭辯）；「智慧＋愚笨」是後來的民間說法 | philosophy, sophisticated
 
 sorrowful | L4
 adj. 悲傷的；哀傷的 | a sorrowful look 悲傷的表情
@@ -5549,7 +5548,7 @@ adj. 悲傷的；哀傷的 | a sorrowful look 悲傷的表情
 souvenir | L4
 n. 紀念品 | a souvenir shop 紀念品店；as a souvenir 作為紀念
 例: I bought some pineapple cakes as souvenirs for my friends in Japan. | 我買了一些鳳梨酥當作送日本朋友的伴手禮。
-相關: gift(同義字,禮物) / memento(同義字,紀念品) / keepsake(同義字,紀念品) / tourist(相關字,觀光客)
+相關: gift(相關字,禮物) / memento(同義字,紀念品) / keepsake(同義字,紀念品) / tourist(相關字,觀光客)
 字根: sou-(在下) + venir(來) | 源自法文「想起」，喚起記憶之物 | convenient, revenue
 
 spare | L4
@@ -5597,7 +5596,7 @@ spiritual | L4
 adj. 精神的；心靈的 | spiritual needs 精神需求
 adj. 宗教的 | a spiritual leader 宗教領袖
 例: Reading and meditation can help satisfy our spiritual needs. | 閱讀和冥想能幫助滿足我們的心靈需求。
-相關: spirit(衍生字,精神) / mental(同義字,心理的) / religious(同義字,宗教的) / material(反義字,物質的)
+相關: spirit(衍生字,精神) / mental(相關字,心理的) / religious(同義字,宗教的) / material(反義字,物質的)
 字根: spirit(呼吸；精神) + -ual(形容詞字尾) | 與精神有關的 | spirit, inspire
 
 splendid | L4
@@ -5688,7 +5687,7 @@ n. 拍岸浪花 |
 surgeon | L4
 n. 外科醫師 | a heart surgeon 心臟外科醫師
 例: The surgeon successfully removed the tumor from the patient's brain. | 外科醫師成功切除了病人腦部的腫瘤。
-相關: surgery(衍生字,手術) / physician(相關字,內科醫師) / doctor(同義字,醫生) / operation(相關字,手術)
+相關: surgery(衍生字,手術) / physician(相關字,內科醫師) / doctor(相關字,醫生) / operation(相關字,手術)
 
 surgery | L4
 n. 手術；外科 | have／undergo surgery 動手術；plastic surgery 整形手術
@@ -5724,7 +5723,7 @@ syllable | L4
 n. 音節 | stress the first syllable 重音在第一音節
 例: The word "banana" has three syllables. | 「banana」這個字有三個音節。
 相關: vowel(相關字,母音) / consonant(相關字,子音) / stress(相關字,重音) / pronunciation(相關字,發音)
-字根: syl-(一起) + lab(拿) + -le | 一起拿的音 | label
+字根: syl-(一起) + lab(拿) + -le | 一起拿的音 | 
 
 sympathetic | L4
 adj. 同情的；體諒的 | be sympathetic to／toward 同情⋯
@@ -5766,13 +5765,13 @@ v. 開發；利用 | tap into 利用；開發
 technician | L4
 n. 技術人員；技師 | a lab technician 實驗室技術員
 例: A technician came to fix our Internet connection. | 一位技術人員來修我們的網路連線。
-相關: technical(衍生字,技術的) / mechanic(同義字,技工) / engineer(相關字,工程師) / expert(同義字,專家)
+相關: technical(衍生字,技術的) / mechanic(相關字,技工) / engineer(相關字,工程師) / expert(相關字,專家)
 字根: techn(技藝) + -ic + -ian(人) | 懂技藝的人 | technology, technique
 
 technological | L4
 adj. 科技的；技術的 | technological advances 科技進步
 例: Technological advances have made our lives more convenient. | 科技進步讓我們的生活更加便利。
-相關: technology(衍生字,科技) / technical(同義字,技術的) / scientific(相關字,科學的) / digital(相關字,數位的)
+相關: technology(衍生字,科技) / technical(相關字,技術的) / scientific(相關字,科學的) / digital(相關字,數位的)
 字根: techn(技藝) + -o + log(學問) + -ical(形容詞字尾) | 與技藝之學有關的 | technology, technique
 
 telegram | L4
@@ -5926,7 +5925,7 @@ v. 轉化 | translate into 轉化為⋯
 translation | L4
 n. 翻譯；譯文 | in translation 以譯文形式
 例: I read the Japanese novel in translation. | 我讀的是這本日本小說的譯本。
-相關: translate(衍生字,翻譯) / translator(衍生字,譯者) / interpretation(同義字,口譯) / version(相關字,版本)
+相關: translate(衍生字,翻譯) / translator(衍生字,譯者) / interpretation(易混淆字,口譯) / version(相關字,版本)
 字根: trans-(越過) + lat(帶) + -ion(名詞字尾) | 帶過去的結果 | translate, relation
 
 translator | L4
@@ -5949,9 +5948,9 @@ adj. 極好的；了不起的 |
 字根: trem(顫抖) + -endous(形容詞字尾) | 大到令人顫抖的 | tremble, tremor
 
 tribal | L4
-adj. 部落的；種族的 | tribal culture 部落文化
+adj. 部落的；部族的 | tribal culture 部落文化
 例: The museum shows the tribal culture of Taiwan's indigenous peoples. | 這間博物館展示台灣原住民族的部落文化。
-相關: tribe(衍生字,部落) / ethnic(同義字,種族的) / indigenous(相關字,原住民的) / native(相關字,本土的)
+相關: tribe(衍生字,部落) / ethnic(相關字,種族的) / indigenous(相關字,原住民的) / native(相關字,本土的)
 
 triumph | L4
 n. 勝利；成功；（勝利的）喜悅 | in triumph 得意洋洋地
@@ -5971,7 +5970,7 @@ n. 拔河；激烈爭奪 | play tug-of-war 拔河
 
 twinkle | L4
 v. （星星、燈光）閃爍；（眼睛）發亮 | twinkle with 閃耀著⋯
-n. 閃爍；眼睛發亮 | in the twinkle of an eye 一眨眼的功夫
+n. 閃爍；眼睛發亮 | in the twinkling of an eye 一眨眼的功夫
 例: The stars twinkled in the clear night sky. | 星星在晴朗的夜空中閃爍。
 相關: sparkle(同義字,閃耀) / glitter(同義字,閃爍) / shine(同義字,發光) / flash(相關字,閃光)
 
@@ -6059,7 +6058,7 @@ adv. 非常；很 | very much 非常
 adj. 正是的；恰好的 | the very + N 正是那個⋯；at the very beginning 一開始
 adj. 極端的；最 | at the very end 在最後
 例: This is the very book I have been looking for. | 這正是我一直在找的那本書。
-相關: extremely(同義字,極其) / exact(同義字,正是的) / quite(同義字,相當) / the very thing(片語,正是需要的東西)
+相關: extremely(同義字,極其) / exact(同義字,正是的) / quite(相關字,相當) / the very thing(片語,正是需要的東西)
 
 vessel | L4
 n. 船；艦 | a fishing vessel 漁船
@@ -6201,7 +6200,7 @@ n. 殘骸；失事 | a car wreck 車禍殘骸
 n. 身心交瘁的人 | a nervous wreck 神經緊繃的人
 v. 毀壞；破壞 | wreck one's plans 毀了計畫
 例: The rain wrecked our plans for a barbecue. | 這場雨毀了我們烤肉的計畫。
-相關: wreckage(衍生字,殘骸) / shipwreck(衍生字,船難) / destroy(同義字,毀壞) / ruin(同義字,破壞)
+相關: wreckage(衍生字,殘骸) / shipwreck(複合字,船難) / destroy(同義字,毀壞) / ruin(同義字,破壞)
 
 wrinkle | L4
 n. 皺紋；皺褶 | get wrinkles 長皺紋

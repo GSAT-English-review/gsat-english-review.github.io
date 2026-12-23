@@ -38,7 +38,7 @@ v. 大量存在；富於 | abound in/with 富含；充滿
 absentminded | L6
 adj. 心不在焉的；健忘的 |
 例: My absentminded grandfather often forgets where he puts his glasses. | 我健忘的爺爺常忘記把眼鏡放在哪裡。
-相關: forgetful(同義字,健忘的) / distracted(同義字,分心的) / attentive(反義字,專心的) / absent(相關字,缺席的)
+相關: forgetful(同義字,健忘的) / distracted(同義字,分心的) / attentive(反義字,專心的) / absent(複合字,缺席的)
 
 abstraction | L6
 n. 抽象概念；抽象 | in the abstract 抽象地（片語用 abstract）
@@ -163,7 +163,7 @@ adj. 急性的；嚴重的 | acute pain 劇痛；an acute shortage 嚴重短缺
 adj. 敏銳的 | an acute sense of smell 敏銳的嗅覺
 例: There is an acute shortage of nurses in many hospitals. | 許多醫院嚴重缺乏護理師。
 相關: chronic(反義字,慢性的) / severe(同義字,嚴重的) / keen(同義字,敏銳的) / sharp(同義字,尖銳的)
-字根: acu(尖銳) + -te(形容詞) | 尖銳的 | acupuncture, accurate
+字根: acu(尖銳) + -te(形容詞) | 尖銳的 | acupuncture
 
 adaptation | L6
 n. 適應 | adaptation to the environment 對環境的適應
@@ -240,7 +240,7 @@ alcoholic | L6
 adj. 含酒精的 | alcoholic drinks 酒精飲料
 n. 酗酒者 |
 例: Alcoholic drinks cannot be sold to people under eighteen in Taiwan. | 在台灣，酒精飲料不能賣給未滿十八歲的人。
-相關: alcohol(衍生字,酒精) / alcoholism(衍生字,酗酒) / non-alcoholic(反義字,不含酒精的) / drunk(相關字,酒醉的)
+相關: alcohol(衍生字,酒精) / alcoholism(衍生字,酗酒) / non-alcoholic(衍生字,不含酒精的) / drunk(相關字,酒醉的)
 
 alienate | L6
 v. 使疏遠；離間 | alienate A from B 使 A 與 B 疏遠
@@ -277,13 +277,13 @@ ambiguity | L6
 n. 模稜兩可；含糊 | avoid ambiguity 避免含糊
 例: To avoid ambiguity, the rules should be written clearly. | 為了避免模稜兩可，規則應該寫得清楚。
 相關: ambiguous(衍生字,模稜兩可的) / vagueness(同義字,含糊) / clarity(反義字,清楚) / uncertainty(同義字,不確定)
-字根: ambi(兩邊) + ig(驅使) + -uity(名詞) | 往兩邊走 | ambiguous, ambivalent
+字根: ambi(兩邊) + ig(驅使) + -uity(名詞) | 往兩邊走 | ambiguous
 
 ambiguous | L6
 adj. 模稜兩可的；含糊的 | an ambiguous answer 含糊的答案
 例: His answer was so ambiguous that no one knew what he really meant. | 他的回答很含糊，沒有人知道他真正的意思。
 相關: ambiguity(衍生字,模稜兩可) / vague(同義字,模糊的) / unclear(同義字,不清楚的) / clear(反義字,清楚的) / explicit(反義字,明確的)
-字根: ambi(兩邊) + ig(驅使) + -uous(形容詞) | 可往兩邊解釋的 | ambiguity, ambivalent
+字根: ambi(兩邊) + ig(驅使) + -uous(形容詞) | 可往兩邊解釋的 | ambiguity
 
 ambulance | L6
 n. 救護車 | call an ambulance 叫救護車
@@ -387,13 +387,13 @@ anticipate | L6
 v. 預期；預料 | anticipate V-ing 預期⋯；anticipate that 預料⋯
 例: We didn't anticipate so many people coming to the concert. | 我們沒預料到會有這麼多人來聽演唱會。
 相關: anticipation(衍生字,預期) / expect(同義字,預期) / predict(同義字,預測) / foresee(同義字,預見)
-字根: anti-(之前) + cip(拿) + -ate(動詞) | 事先拿到 | participate, capture
+字根: ante-(之前，此處拼作 anti) + cip(拿) + -ate(動詞) | 事先拿到 | participate, capture
 
 anticipation | L6
 n. 預期；期待 | in anticipation of 預期⋯；期待⋯
 例: Fans waited outside in anticipation of the singer's arrival. | 歌迷在外面等著，期待歌手抵達。
 相關: anticipate(衍生字,預期) / expectation(同義字,期待) / excitement(相關字,興奮) / prediction(同義字,預測)
-字根: anti-(之前) + cip(拿) + -ation(名詞) | 事先拿到 | participate, capture
+字根: ante-(之前，此處拼作 anti) + cip(拿) + -ation(名詞) | 事先拿到 | participate, capture
 
 antonym | L6
 n. 反義字 | the antonym of ⋯的反義字
@@ -443,14 +443,14 @@ artery | L6
 n. 動脈 | blocked arteries 動脈阻塞
 n. 交通幹道 | a main traffic artery 主要交通幹道
 例: Eating too much fat can block your arteries. | 吃太多脂肪會造成動脈阻塞。
-相關: vein(反義字,靜脈) / blood vessel(相關字,血管) / heart(相關字,心臟) / highway(相關字,幹道)
+相關: vein(相關字,靜脈) / blood vessel(相關字,血管) / heart(相關字,心臟) / highway(相關字,幹道)
 
 articulate | L6
 v. 清楚表達；清晰發音 | articulate one's ideas 清楚表達想法
 adj. 口齒清晰的；善於表達的 |
 例: She is an articulate speaker who can explain complex ideas simply. | 她是個善於表達的講者，能把複雜的概念講得很簡單。
 相關: articulation(衍生字,表達；發音) / express(同義字,表達) / eloquent(同義字,有口才的) / inarticulate(反義字,口齒不清的)
-字根: artic(關節) + -ulate(動詞) | 像關節一樣分節清楚 | article, artery
+字根: artic(關節) + -ulate(動詞) | 像關節一樣分節清楚 | article
 
 artifact | L6
 n. 人工製品；文物 | ancient artifacts 古代文物
@@ -663,7 +663,7 @@ boycott | L6
 v. 抵制；杯葛 | boycott a product 抵制某產品
 n. 抵制 | call for a boycott of 呼籲抵制
 例: Consumers boycotted the company after the food safety scandal. | 食安醜聞後，消費者抵制了那家公司。
-相關: ban(同義字,禁止) / embargo(同義字,禁運) / reject(同義字,拒絕) / support(反義字,支持)
+相關: ban(相關字,禁止) / embargo(同義字,禁運) / reject(同義字,拒絕) / support(反義字,支持)
 
 breakdown | L6
 n. 故障；崩潰 | a nervous breakdown 精神崩潰；car breakdown 車子拋錨
@@ -691,7 +691,7 @@ n. 釀造的飲料 |
 brink | L6
 n. 邊緣 | on the brink of 瀕臨⋯
 例: Many animals are on the brink of extinction. | 許多動物正瀕臨絕種。
-相關: edge(同義字,邊緣) / verge(同義字,邊緣) / on the verge of(片語,瀕臨) / border(同義字,邊界)
+相關: edge(同義字,邊緣) / verge(同義字,邊緣) / on the verge of(片語,瀕臨) / border(相關字,邊界)
 
 brisk | L6
 adj. 輕快的；活潑的 | a brisk walk 快走
@@ -783,7 +783,7 @@ n. 俘虜 |
 captivity | L6
 n. 囚禁；圈養 | in captivity 被囚禁；被圈養
 例: Animals born in captivity may not be able to survive in the wild. | 圈養出生的動物可能無法在野外生存。
-相關: captive(衍生字,被俘的) / imprisonment(同義字,監禁) / confinement(同義字,限制) / freedom(反義字,自由)
+相關: captive(衍生字,被俘的) / imprisonment(同義字,監禁) / confinement(同義字,監禁；拘禁) / freedom(反義字,自由)
 字根: capt(抓) + -ivity(名詞) | 被抓住的狀態 | capture, captive
 
 carbohydrate | L6
@@ -1078,7 +1078,7 @@ compatible | L6
 adj. 相容的；能共處的 | be compatible with 與⋯相容
 例: This software is not compatible with older computers. | 這個軟體與舊型電腦不相容。
 相關: compatibility(衍生字,相容性) / incompatible(反義字,不相容的) / harmonious(同義字,和諧的) / suitable(同義字,適合的)
-字根: com-(一起) + pat(忍受；感受) + -ible(能夠) | 能一起承受的 | patient, sympathy
+字根: com-(一起) + pat(忍受；感受) + -ible(能夠) | 能一起承受的 | patient, compassion
 
 compensate | L6
 v. 補償；賠償 | compensate for 彌補；compensate sb for sth 賠償某人某物
@@ -1220,7 +1220,7 @@ n. 對抗；衝突 | avoid confrontation 避免衝突
 congressman/congresswoman | L6
 n. 國會議員 |
 例: The congressman voted against the new tax law. | 那位國會議員投票反對新稅法。
-相關: Congress(複合字,美國國會) / legislator(同義字,立法委員) / senator(相關字,參議員) / politician(相關字,政治人物)
+相關: Congress(複合字,美國國會) / legislator(同義字,議員；立法者) / senator(相關字,參議員) / politician(相關字,政治人物)
 字根: con-(一起) + gress(走) | 走到一起開會 | progress, aggression
 
 conquest | L6
@@ -1286,7 +1286,7 @@ n. 沉思；凝視 | be deep in contemplation 陷入沉思
 contestant | L6
 n. 參賽者；競爭者 |
 例: Each contestant has three minutes to sing a song. | 每位參賽者有三分鐘唱一首歌。
-相關: contest(衍生字,比賽) / competitor(同義字,競爭者) / participant(同義字,參加者) / candidate(同義字,候選人)
+相關: contest(衍生字,比賽) / competitor(同義字,競爭者) / participant(同義字,參加者) / candidate(相關字,候選人)
 
 contractor | L6
 n. 承包商；承包人 | a building contractor 建築承包商
@@ -1374,7 +1374,7 @@ n. 通信者 |
 corruption | L6
 n. 貪汙；腐敗 | political corruption 政治貪腐
 例: The mayor was arrested for corruption. | 市長因貪汙被捕。
-相關: corrupt(衍生字,貪汙的) / bribery(同義字,賄賂) / dishonesty(同義字,不誠實) / integrity(反義字,正直)
+相關: corrupt(衍生字,貪汙的) / bribery(相關字,賄賂) / dishonesty(同義字,不誠實) / integrity(反義字,正直)
 字根: cor-(完全) + rupt(破) + -ion(名詞) | 完全破壞 | interrupt, bankrupt
 
 cosmetic | L6
@@ -1400,7 +1400,7 @@ n. 四海為家的人 |
 counterpart | L6
 n. 對應的人或物；職位相當的人 | one's counterpart in ⋯中的對應者
 例: The Taiwanese foreign minister met his Japanese counterpart in Tokyo. | 台灣外交部長在東京與日本外相會面。
-相關: equivalent(同義字,相等物) / match(同義字,對手) / peer(同義字,同級者) / opposite number(片語,職位相當的人)
+相關: equivalent(同義字,相等物) / match(同義字,相匹配的人或物) / peer(同義字,同級者) / opposite number(片語,職位相當的人)
 
 coverage | L6
 n. 新聞報導 | media coverage 媒體報導
@@ -1512,7 +1512,7 @@ adj. 習慣的；慣例的 | It is customary to V 按慣例要⋯
 daffodil | L6
 n. 黃水仙 |
 例: Daffodils bloom in early spring in many parts of Europe. | 在歐洲許多地方，黃水仙在早春開花。
-相關: flower(相關字,花) / tulip(相關字,鬱金香) / bloom(相關字,開花) / narcissus(同義字,水仙)
+相關: flower(相關字,花) / tulip(相關字,鬱金香) / bloom(相關字,開花) / narcissus(相關字,水仙)
 
 dandruff | L6
 n. 頭皮屑 | anti-dandruff shampoo 去頭皮屑洗髮精
@@ -1529,7 +1529,7 @@ adj. 致命的 | a deadly disease 致命的疾病
 adj. 極度的；死一般的 | deadly silence 死寂
 adv. 極度地 | deadly serious 非常認真
 例: The deadly virus spread quickly across the country. | 那種致命病毒在全國迅速蔓延。
-相關: fatal(同義字,致命的) / lethal(同義字,致命的) / mortal(同義字,致死的) / harmless(反義字,無害的) / dead(相關字,死的)
+相關: fatal(同義字,致命的) / lethal(同義字,致命的) / mortal(同義字,致死的) / harmless(反義字,無害的) / dead(衍生字,死的)
 
 decent | L6
 adj. 像樣的；體面的 | a decent job 像樣的工作；a decent meal 像樣的一餐
@@ -1598,7 +1598,7 @@ adj. 慎重的；從容的 |
 v. 仔細考慮 | deliberate on/over 仔細考慮⋯
 例: The fire was not an accident; it was deliberate. | 這場火災不是意外，而是蓄意的。
 相關: deliberately(衍生字,故意地) / intentional(同義字,故意的) / on purpose(片語,故意地) / accidental(反義字,意外的) / careful(同義字,慎重的)
-字根: de-(加強) + liber(秤) + -ate(動詞) | 仔細秤量 | liberty, equilibrium
+字根: de-(加強) + liber(秤) + -ate(動詞) | 仔細秤量 | equilibrium
 
 delinquent | L6
 adj. 違法的；行為不良的 | juvenile delinquent 少年犯
@@ -1708,12 +1708,12 @@ deteriorate | L6
 v. 惡化；變壞 | deteriorate into 惡化成
 例: His health deteriorated quickly after he stopped exercising. | 他停止運動後健康迅速惡化。
 相關: deterioration(衍生字,惡化) / worsen(同義字,惡化) / decline(同義字,衰退) / degrade(同義字,退化) / improve(反義字,改善)
-字根: deterior(較差) + -ate(動詞) | 變得更差 | deterioration, inferior
+字根: deterior(較差) + -ate(動詞) | 變得更差 | deterioration
 
 devalue | L6
 v. 使貶值；貶低 | devalue the currency 使貨幣貶值
 例: Don't devalue your own hard work by comparing yourself to others. | 不要因為和別人比較就貶低自己的努力。
-相關: devaluation(衍生字,貶值) / depreciate(同義字,貶值) / belittle(同義字,貶低) / value(反義字,重視) / appreciate(反義字,升值)
+相關: devaluation(衍生字,貶值) / depreciate(同義字,貶值) / belittle(同義字,貶低) / value(衍生字,重視) / appreciate(反義字,升值)
 字根: de-(向下) + value(價值) | 降低價值 | value, evaluate
 
 diabetes | L6
@@ -1762,7 +1762,7 @@ n. 聽寫；口述 | give a dictation 舉行聽寫
 dictator | L6
 n. 獨裁者 |
 例: The country was ruled by a cruel dictator for thirty years. | 這個國家被一個殘暴的獨裁者統治了三十年。
-相關: dictatorship(衍生字,獨裁政治) / tyrant(同義字,暴君) / despot(同義字,專制君主) / democracy(反義字,民主)
+相關: dictatorship(衍生字,獨裁政治) / tyrant(同義字,暴君) / despot(同義字,專制君主) / democracy(相關字,民主)
 字根: dict(說) + -ator(人) | 說了算的人 | dictate, predict
 
 differentiate | L6
@@ -1810,7 +1810,7 @@ n. （電腦）目錄 |
 disability | L6
 n. 殘疾；身心障礙 | people with disabilities 身心障礙者；learning disability 學習障礙
 例: The school offers extra help to students with learning disabilities. | 學校為有學習障礙的學生提供額外協助。
-相關: disable(衍生字,使殘疾) / disabled(衍生字,身心障礙的) / handicap(同義字,殘障) / impairment(同義字,損傷) / ability(衍生字,能力)
+相關: disable(衍生字,使殘疾) / disabled(衍生字,身心障礙的) / handicap(同義字,殘障) / impairment(同義字,損傷) / ability(反義字,能力)
 
 disable | L6
 v. 使失去能力；使殘疾 | be disabled 身心障礙的
@@ -2265,7 +2265,7 @@ v. 使豐富；使富裕；充實 | enrich one's life 豐富某人的生活
 n. 豐富；充實（enrichment） |
 例: Traveling abroad can enrich your life experience. | 出國旅行能豐富你的人生經驗。
 相關: improve(同義字,改善) / enhance(同義字,提高) / impoverish(反義字,使貧困)
-字根: en-(使) + rich(富有) | 使富有 | rich, enlarge
+字根: en-(使) + rich(富有) | 使富有 | rich
 
 epidemic | L6
 n. 流行病；傳染病；盛行 | an epidemic of ⋯的流行
@@ -2314,7 +2314,7 @@ n. 爆發；噴發 | volcanic eruption 火山爆發
 escalate | L6
 v. 逐步升級；擴大；加劇 | escalate into 演變成⋯
 例: The argument quickly escalated into a fight. | 爭吵迅速升級成打架。
-相關: escalation(衍生字,升級) / escalator(衍生字,手扶梯) / intensify(同義字,加劇) / worsen(同義字,惡化) / de-escalate(反義字,緩和)
+相關: escalation(衍生字,升級) / escalator(衍生字,手扶梯) / intensify(同義字,加劇) / worsen(同義字,惡化) / de-escalate(衍生字,緩和)
 
 essence | L6
 n. 本質；精髓 | in essence 本質上；the essence of ⋯的本質
@@ -2425,7 +2425,7 @@ expire | L6
 v. 到期；失效 | expire on 於⋯到期
 v. 斷氣；死亡 |
 例: My passport will expire next month, so I need to renew it. | 我的護照下個月到期，所以需要更新。
-相關: expiration(衍生字,到期) / run out(片語,到期) / lapse(同義字,失效) / renew(反義字,更新)
+相關: expiration(衍生字,到期) / run out(片語,到期) / lapse(同義字,失效) / renew(相關字,更新)
 字根: ex-(出) + (s)pire(呼吸) | 呼出最後一口氣 | inspire, respire
 
 explicit | L6
@@ -2566,7 +2566,7 @@ n. 閃光；信號彈 |
 fleet | L6
 n. 艦隊；船隊；車隊 | a fleet of 一隊⋯
 例: The company has a fleet of over two hundred taxis. | 這家公司擁有超過兩百輛計程車的車隊。
-相關: navy(相關字,海軍) / squadron(同義字,中隊) / convoy(同義字,護航隊) / armada(同義字,艦隊)
+相關: navy(相關字,海軍) / squadron(相關字,中隊) / convoy(相關字,護航隊) / armada(同義字,艦隊)
 
 flicker | L6
 v. 閃爍；搖曳 |
@@ -3046,7 +3046,7 @@ v. 推論；推斷 | infer A from B 從 B 推斷出 A；infer that 推斷⋯
 inference | L6
 n. 推論；推斷 | make an inference 做出推論；by inference 據推論
 例: Reading questions on the exam often test your ability to make inferences. | 考試的閱讀題常考你推論的能力。
-相關: infer(衍生字,推論) / conclusion(同義字,結論) / deduction(同義字,推論) / assumption(同義字,假設)
+相關: infer(衍生字,推論) / conclusion(同義字,結論) / deduction(同義字,推論) / assumption(相關字,假設)
 字根: in-(進入) + fer(帶來) + -ence(名詞) | 帶入的結論 | infer, transfer
 
 ingenious | L6
@@ -3232,7 +3232,7 @@ v. 侵入；打擾 | intrude on/into 侵擾；打擾
 intruder | L6
 n. 入侵者；闖入者 |
 例: The alarm went off when an intruder entered the house. | 有闖入者進入屋內時警報響了。
-相關: intrude(衍生字,侵入) / burglar(同義字,竊賊) / trespasser(同義字,擅入者) / invader(同義字,侵略者)
+相關: intrude(衍生字,侵入) / burglar(相關字,竊賊) / trespasser(同義字,擅入者) / invader(同義字,侵略者)
 字根: in-(進入) + trud(推) + -er(人) | 推擠進去的人 | intrude, protrude
 
 invaluable | L6
@@ -3578,7 +3578,7 @@ n. 商品；貨物（不可數） | official merchandise 官方周邊商品
 v. 推銷；銷售 |
 例: Fans lined up for hours to buy the band's official merchandise. | 粉絲排了好幾個小時的隊購買樂團的官方周邊商品。
 相關: merchant(衍生字,商人) / goods(同義字,商品) / products(同義字,產品) / commodity(同義字,商品)
-字根: merc(交易) + -handise | 源自古法文 marchandise「商人的貨物」 | merchant, commerce, market
+字根: merc(交易) | 源自古法文 marchandise（marchand「商人」＋ -ise）「商人的貨物」 | merchant, commerce, market
 
 merge | L6
 v. 合併；融合 | merge with／into 與⋯合併；融入⋯
@@ -3589,7 +3589,7 @@ metaphor | L6
 n. 隱喻；暗喻 | a metaphor for 象徵⋯的隱喻；mixed metaphor 混雜比喻
 例: The poet uses the ocean as a metaphor for loneliness and freedom. | 詩人以大海作為孤獨與自由的隱喻。
 相關: metaphorical(衍生字,隱喻的) / simile(易混淆字,明喻) / symbol(相關字,象徵) / figurative(相關字,比喻的)
-字根: meta(轉換) + phor(攜帶) | 把意思轉移到另一事物上 | metamorphosis, euphoria
+字根: meta(轉換) + phor(攜帶) | 把意思轉移到另一事物上 | euphoria
 
 metropolitan | L6
 adj. 大都市的；都會區的 | metropolitan area 都會區
@@ -3607,7 +3607,7 @@ v. 遷徙；移居 | migrate from A to B 從 A 遷徙到 B
 migration | L6
 n. 遷徙；移居 | seasonal migration 季節性遷徙
 例: The annual migration of black-faced spoonbills attracts many bird watchers to Tainan. | 黑面琵鷺每年的遷徙吸引許多賞鳥人士到台南。
-相關: migrate(衍生字,遷徙) / immigration(相關字,移入) / emigration(相關字,移出) / movement(同義字,移動)
+相關: migrate(衍生字,遷徙) / immigration(相關字,移入) / emigration(相關字,移出) / movement(相關字,移動)
 字根: migr(遷移) + -ation(名詞字尾) | 遷移的行為 | migrant, emigrate, immigrate
 
 militant | L6
@@ -3657,7 +3657,7 @@ missionary | L6
 n. 傳教士 | 如馬偕（George Mackay）是來台傳教士
 adj. 傳教的 | missionary work 傳教工作
 例: The Canadian missionary built a hospital and a school in northern Taiwan. | 那位加拿大傳教士在北台灣蓋了一所醫院和一所學校。
-相關: mission(衍生字,使命；傳教) / preacher(同義字,傳教者) / church(相關字,教會) / convert(相關字,使改變信仰)
+相關: mission(衍生字,使命；傳教) / preacher(相關字,傳道者) / church(相關字,教會) / convert(相關字,使改變信仰)
 字根: miss(送) + -ion + -ary(人) | 被派送出去傳教的人 | mission, dismiss, transmit
 
 mobilize | L6
@@ -3669,7 +3669,7 @@ v. 動員；調動 | mobilize troops／support 動員軍隊／召集支持
 modernization | L6
 n. 現代化 | the modernization of agriculture 農業現代化
 例: The modernization of the old harbor brought new jobs to the town. | 舊港口的現代化為小鎮帶來新的工作機會。
-相關: modernize(衍生字,使現代化) / modern(衍生字,現代的) / development(同義字,發展) / innovation(相關字,創新)
+相關: modernize(衍生字,使現代化) / modern(衍生字,現代的) / development(相關字,發展) / innovation(相關字,創新)
 
 mold | L6
 n. 模子；模型 | 英式拼法 mould；cast in the same mold 如出一轍
@@ -3688,7 +3688,7 @@ n. 動量 |
 monopoly | L6
 n. 獨占；壟斷；專賣 | have a monopoly on 獨占⋯
 例: For many years, the company had a monopoly on the sale of tobacco in Taiwan. | 多年來，這家公司獨占台灣的菸草銷售。
-相關: monopolize(衍生字,壟斷) / competition(反義字,競爭) / control(同義字,控制) / market(相關字,市場)
+相關: monopolize(衍生字,壟斷) / competition(反義字,競爭) / control(相關字,控制) / market(相關字,市場)
 字根: mono(單一) + pol(販賣) + -y | 只有一方能販賣 | monotonous, monologue
 
 monotonous | L6
@@ -3700,7 +3700,7 @@ adj. 單調的；無變化的 | a monotonous job／voice 單調的工作／聲�
 monotony | L6
 n. 單調；千篇一律 | break the monotony 打破單調
 例: To break the monotony of studying, she takes a short walk every hour. | 為了打破讀書的單調，她每小時散步一下。
-相關: monotonous(衍生字,單調的) / boredom(同義字,無聊) / routine(相關字,例行公事) / variety(反義字,變化)
+相關: monotonous(衍生字,單調的) / boredom(相關字,無聊) / routine(相關字,例行公事) / variety(反義字,變化)
 字根: mono(單一) + ton(音調) + -y(名詞字尾) | 只有一個音調 | monotonous, tone, monopoly
 
 morale | L6
@@ -3712,13 +3712,13 @@ morality | L6
 n. 道德；道德觀 | public morality 公共道德；sexual morality 性道德
 n. 道德性；是否合乎道德 | the morality of 某事的道德性
 例: Students debated the morality of using animals in scientific experiments. | 學生們辯論在科學實驗中使用動物是否合乎道德。
-相關: moral(衍生字,道德的) / ethics(同義字,倫理) / virtue(同義字,美德) / immorality(反義字,不道德)
+相關: moral(衍生字,道德的) / ethics(同義字,倫理) / virtue(相關字,美德) / immorality(反義字,不道德)
 字根: mor(習俗) + -al + -ity(名詞字尾) | 源自拉丁文 mos「習俗、行為規範」 | moral, morale
 
 motto | L6
 n. 座右銘；格言；校訓 | live by the motto 奉行⋯的座右銘
 例: "Never give up" has been my motto since I started high school. | 自從上高中以來，「永不放棄」一直是我的座右銘。
-相關: slogan(同義字,口號) / proverb(同義字,諺語) / saying(同義字,格言) / maxim(同義字,格言)
+相關: slogan(同義字,口號) / proverb(相關字,諺語) / saying(同義字,格言) / maxim(同義字,格言)
 
 mournful | L6
 adj. 悲傷的；哀痛的 | a mournful voice／look 悲傷的聲音／神情
@@ -3753,7 +3753,7 @@ mythology | L6
 n. 神話（總稱）；神話學 | Greek mythology 希臘神話
 例: Many English words, such as "echo," come from Greek mythology. | 許多英文字，例如 echo，都來自希臘神話。
 相關: myth(衍生字,神話) / mythical(衍生字,神話的) / legend(同義字,傳說) / folklore(相關字,民間傳說)
-字根: myth(故事) + -ology(學問) | 研究神話故事的學問 | myth, biology, psychology
+字根: myth(故事) + -ology(學問) | 研究神話故事的學問 | myth, mythical
 
 narrate | L6
 v. 敘述；講述；旁白 | narrate a story／documentary 講故事／為紀錄片旁白
@@ -3777,7 +3777,7 @@ n. 敘述者；旁白 | first-person narrator 第一人稱敘述者
 nationalism | L6
 n. 民族主義；國家主義 | rising nationalism 高漲的民族主義
 例: Strong nationalism can unite a country but can also lead to conflict with neighbors. | 強烈的民族主義能團結一個國家，但也可能導致與鄰國的衝突。
-相關: nationalist(衍生字,民族主義者) / patriotism(同義字,愛國心) / national(衍生字,國家的) / internationalism(反義字,國際主義)
+相關: nationalist(衍生字,民族主義者) / patriotism(相關字,愛國心) / national(衍生字,國家的) / internationalism(反義字,國際主義)
 
 naturalist | L6
 n. 博物學家；自然學家 |
@@ -3804,7 +3804,7 @@ n. 航行；導航 | a navigation system 導航系統；GPS navigation 衛星導
 negotiation | L6
 n. 談判；協商 | be under negotiation 協商中；enter into negotiations with 與⋯展開談判
 例: After weeks of negotiation, the workers and the company reached an agreement. | 經過數週的談判，勞資雙方終於達成協議。
-相關: negotiate(衍生字,談判) / negotiator(衍生字,談判者) / bargain(同義字,討價還價) / compromise(相關字,妥協)
+相關: negotiate(衍生字,談判) / negotiator(衍生字,談判者) / bargaining(同義字,討價還價) / compromise(相關字,妥協)
 
 neon | L6
 n. 氖 | neon light／sign 霓虹燈
@@ -3818,7 +3818,7 @@ adj. 中性的；（顏色）素淡的 | neutral colors 中性色
 n. （汽車的）空檔 | put the car in neutral 打空檔
 例: Switzerland remained neutral during both world wars. | 瑞士在兩次世界大戰期間都保持中立。
 相關: neutrality(衍生字,中立) / impartial(同義字,公正的) / biased(反義字,有偏見的) / neutralize(衍生字,使中和)
-字根: ne(不) + uter(兩者之一) + -al | 不屬於任何一方 | neither, neutrality
+字根: ne(不) + uter(兩者之一) + -al | 不屬於任何一方 | neutrality, neuter
 
 newlywed | L6
 n. 新婚者（常用複數 newlyweds） | a newlywed couple 新婚夫婦
@@ -3859,7 +3859,7 @@ v. 滋養；養育 | well-nourished 營養良好的
 v. 培養；懷有（感情、希望） | nourish a hope 懷抱希望
 n. 營養；滋養品（nourishment） |
 例: Plants get the nourishment they need from the soil and sunlight. | 植物從土壤和陽光中獲得所需的養分。
-相關: nutrition(同義字,營養) / nurture(同義字,養育) / feed(同義字,餵養) / malnourished(反義字,營養不良的)
+相關: nutrition(同義字,營養) / nurture(同義字,養育) / feed(同義字,餵養) / malnourished(衍生字,營養不良的)
 字根: nutri(餵養) + -ish(動詞字尾) | 源自拉丁文 nutrire「餵養」 | nutrition, nurse, nutrient
 
 nuisance | L6
@@ -3889,21 +3889,21 @@ n. 營養；營養學 | good／poor nutrition 營養良好／不良
 nutritious | L6
 adj. 有營養的 | a nutritious meal／diet 營養的一餐／飲食
 例: My mother always prepares a nutritious breakfast before I go to school. | 我媽媽總是在我上學前準備營養的早餐。
-相關: nourishing(同義字,滋養的) / healthy(同義字,健康的) / wholesome(同義字,有益健康的) / junk food(反義字,垃圾食物)
+相關: nourishing(同義字,滋養的) / healthy(同義字,健康的) / wholesome(同義字,有益健康的) / unhealthy(反義字,不健康的) / junk food(相關字,垃圾食物)
 字根: nutri(餵養) + -tious(形容詞字尾) | 能滋養的 | nutrient, nutrition, nourish
 
 obligation | L6
 n. 義務；責任 | be under an obligation to V 有義務⋯；feel an obligation to V 覺得有義務⋯
 例: Parents have a legal obligation to send their children to school. | 父母有送孩子上學的法律義務。
 相關: oblige(衍生字,迫使) / obligatory(衍生字,義務的) / duty(同義字,責任) / responsibility(同義字,責任)
-字根: ob(朝向) + lig(綁) + -ation | 被綁住的責任 | oblige, religion, ligament
+字根: ob(朝向) + lig(綁) + -ation | 被綁住的責任 | oblige, ligament, league
 
 oblige | L6
 v. 迫使；使負義務 | be obliged to V 不得不⋯
 v. 施恩惠；幫忙 | be obliged to sb 感激某人
 例: Students are obliged to wear uniforms on Mondays. | 學生星期一必須穿制服。
 相關: obligation(衍生字,義務) / force(同義字,強迫) / compel(同義字,迫使) / grateful(相關字,感激的)
-字根: ob(朝向) + lig(綁) | 被綁住、受約束 | obligation, religion, league
+字根: ob(朝向) + lig(綁) | 被綁住、受約束 | obligation, ligament, league
 
 obscure | L6
 adj. 不清楚的；難懂的 | for some obscure reason 由於某種不明原因
@@ -4056,7 +4056,7 @@ n. 開始；開端 | at／from the outset 一開始／從一開始
 
 overhead | L6
 adv. 在頭頂上；在空中 | fly overhead 從頭頂飛過
-adj. 頭頂上的；高架的 | an overhead bridge 天橋
+adj. 頭頂上的；高架的 | overhead lights 頭頂上的燈；an overhead compartment 頭頂置物櫃
 n. 經常性開支；營運費用 | reduce overheads 降低營運費用
 例: A flock of birds flew overhead as we walked along the river. | 我們沿著河邊散步時，一群鳥從頭頂飛過。
 相關: above(同義字,在上方) / overhead compartment(片語,座位上方置物櫃) / expenses(同義字,開支) / costs(同義字,成本)
@@ -4105,7 +4105,7 @@ adj. 差勁的；令人鄙視的 | a pathetic excuse 爛藉口
 patriotic | L6
 adj. 愛國的 | patriotic songs 愛國歌曲
 例: Many patriotic songs were played on National Day. | 國慶日播放了許多愛國歌曲。
-相關: patriot(衍生字,愛國者) / patriotism(衍生字,愛國心) / nationalistic(同義字,民族主義的) / traitor(反義字,叛徒)
+相關: patriot(衍生字,愛國者) / patriotism(衍生字,愛國心) / nationalistic(相關字,民族主義的) / traitor(相關字,叛徒)
 字根: patri(父親；祖國) + -otic | 熱愛祖國的 | patriot, paternal, patron
 
 PDA/personal digital assistant | L6
@@ -4261,7 +4261,7 @@ n. 水壺；大罐 | a pitcher of water 一壺水
 plight | L6
 n. 困境；苦境 | the plight of refugees 難民的困境
 例: The documentary shows the plight of stray dogs living on the streets. | 這部紀錄片呈現流浪狗在街頭生活的困境。
-相關: predicament(同義字,困境) / difficulty(同義字,困難) / dilemma(同義字,兩難) / trouble(同義字,麻煩)
+相關: predicament(同義字,困境) / difficulty(同義字,困難) / dilemma(相關字,兩難) / trouble(同義字,麻煩)
 
 pneumonia | L6
 n. 肺炎 | catch／develop pneumonia 得肺炎；p 不發音
@@ -4284,7 +4284,7 @@ n. 盜獵者；偷獵者 |
 pollutant | L6
 n. 汙染物 | air pollutants 空氣汙染物
 例: Factories and cars release harmful pollutants into the air. | 工廠和汽車把有害的汙染物排放到空氣中。
-相關: pollute(衍生字,汙染) / pollution(衍生字,汙染) / contaminant(同義字,汙染物) / toxin(同義字,毒素)
+相關: pollute(衍生字,汙染) / pollution(衍生字,汙染) / contaminant(同義字,汙染物) / toxin(相關字,毒素)
 字根: pollut(弄髒) + -ant(物) | 弄髒環境的東西 | pollute, pollution
 
 ponder | L6
@@ -4296,7 +4296,7 @@ v. 沉思；仔細考慮 | ponder on／over 思考⋯
 populate | L6
 v. 居住於；使有人居住 | densely populated 人口稠密的
 例: Taipei is one of the most densely populated cities in Asia. | 台北是亞洲人口最稠密的城市之一。
-相關: population(衍生字,人口) / inhabit(同義字,居住於) / settle(同義字,定居) / colonize(同義字,殖民)
+相關: population(衍生字,人口) / inhabit(同義字,居住於) / settle(同義字,定居) / colonize(相關字,殖民)
 字根: popul(人民) + -ate(動詞字尾) | 使有人民 | population, popular, public
 
 posture | L6
@@ -4304,7 +4304,7 @@ n. 姿勢；體態 | good／bad posture 良好／不良的姿勢
 n. 態度；立場 |
 例: Sitting with poor posture for hours can cause back pain. | 長時間姿勢不良地坐著可能會導致背痛。
 相關: pose(同義字,姿勢) / position(同義字,姿勢) / stance(同義字,立場) / attitude(同義字,態度)
-字根: post(放置) + -ure(名詞字尾) | 身體擺放的方式 | position, pose, posit
+字根: post(放置) + -ure(名詞字尾) | 身體擺放的方式 | position, posit, deposit
 
 precede | L6
 v. 在⋯之前；先於 | be preceded by 之前有⋯
@@ -4328,7 +4328,7 @@ predecessor | L6
 n. 前任；前輩 | 反義為 successor
 n. 前身；原有的事物 |
 例: The new principal is much stricter than her predecessor. | 新校長比前任校長嚴格得多。
-相關: successor(反義字,繼任者) / forerunner(同義字,先驅) / ancestor(同義字,祖先) / precede(相關字,在前)
+相關: successor(反義字,繼任者) / forerunner(同義字,先驅) / ancestor(相關字,祖先) / precede(相關字,在前)
 字根: pre(之前) + de(離開) + cess(走) + -or(人) | 先離開位置的人 | successor, process
 
 prediction | L6
@@ -4348,7 +4348,7 @@ prejudice | L6
 n. 偏見；歧視 | prejudice against 對⋯的偏見
 v. 使有偏見；損害 |
 例: We should not judge people based on prejudice against their race or religion. | 我們不應該因為對種族或宗教的偏見而評斷他人。
-相關: prejudiced(衍生字,有偏見的) / bias(同義字,偏見) / discrimination(同義字,歧視) / stereotype(相關字,刻板印象)
+相關: prejudiced(衍生字,有偏見的) / bias(同義字,偏見) / discrimination(相關字,歧視) / stereotype(相關字,刻板印象)
 字根: pre(之前) + jud(判斷) + -ice | 事先就下判斷 | judge, judicial
 
 preliminary | L6
@@ -4382,7 +4382,7 @@ v. 規定 | as prescribed by law 依法規定
 prescription | L6
 n. 處方；藥方 | a prescription for 治⋯的處方；available only on prescription 憑處方購買
 例: You need a doctor's prescription to buy this kind of medicine. | 你需要醫生的處方才能買這種藥。
-相關: prescribe(衍生字,開處方) / medication(相關字,藥物) / pharmacy(相關字,藥局) / remedy(同義字,療法)
+相關: prescribe(衍生字,開處方) / medication(相關字,藥物) / pharmacy(相關字,藥局) / remedy(相關字,療法)
 字根: pre(之前) + script(寫) + -ion | 事先寫下的東西 | description, subscription, manuscript
 
 preside | L6
@@ -4584,7 +4584,7 @@ n. 問卷 | fill in／out a questionnaire 填寫問卷
 racism | L6
 n. 種族歧視；種族主義 | fight against racism 對抗種族歧視
 例: The famous athlete spoke out against racism after fans shouted insults at him. | 這位知名運動員在球迷對他辱罵後公開反對種族歧視。
-相關: racist(衍生字,種族主義者) / racial(衍生字,種族的) / discrimination(同義字,歧視) / prejudice(同義字,偏見)
+相關: racist(衍生字,種族主義者) / racial(衍生字,種族的) / discrimination(相關字,歧視) / prejudice(相關字,偏見)
 
 radiant | L6
 adj. 容光煥發的；喜氣洋洋的 | a radiant smile 燦爛的笑容
@@ -4876,7 +4876,7 @@ n. 儲藏；寶庫 | a reservoir of knowledge 知識寶庫
 residential | L6
 adj. 住宅的；居住的 | a residential area 住宅區
 例: Factories are not allowed to be built in residential areas. | 住宅區內不允許興建工廠。
-相關: residence(衍生字,住所) / resident(衍生字,居民) / commercial(反義字,商業的) / industrial(反義字,工業的)
+相關: residence(衍生字,住所) / resident(衍生字,居民) / commercial(相關字,商業的) / industrial(相關字,工業的)
 字根: re(向後) + sid(坐) + -ential | 坐下來不走的 | reside, preside
 
 resistant | L6
@@ -4951,7 +4951,7 @@ n. 重新上演；復古流行 |
 rhetoric | L6
 n. 修辭；修辭學 | the art of rhetoric 修辭的藝術
 n. 花言巧語；空話 | empty rhetoric 空洞的言詞
-例: Voters are tired of political rhetoric and want real action. | 選民厭倦了政治口號，希望看到實際行動。
+例: Voters are tired of political rhetoric and want real action. | 選民厭倦了政客的空話，希望看到實際行動。
 相關: rhetorical(衍生字,修辭的) / rhetorical question(片語,反問句) / eloquence(同義字,口才) / oratory(同義字,演講術)
 
 rhythmic | L6
@@ -5037,7 +5037,7 @@ n. 拯救；救星 | be sb's salvation 是某人的救星
 n. （宗教）救贖 | the Salvation Army 救世軍
 例: Music was her salvation during the most difficult time of her life. | 在她人生最艱難的時期，音樂是她的救贖。
 相關: save(衍生字,拯救) / rescue(同義字,救援) / redemption(同義字,救贖) / damnation(反義字,天譴；永罰)
-字根: salv(安全；拯救) + -ation(名詞字尾) | 使安全 | salvage, safe, salute
+字根: salv(安全；拯救) + -ation(名詞字尾) | 使安全 | save, salvage, safe, salute
 
 sanction | L6
 n. 制裁（常用複數） | impose sanctions on 對⋯實施制裁
@@ -5223,7 +5223,7 @@ n. 簡單；簡樸 | for the sake of simplicity 為了簡單起見
 simplify | L6
 v. 簡化 | simplify the process 簡化流程；simplified Chinese 簡體中文
 例: The government simplified the application process so it only takes ten minutes. | 政府簡化了申請流程，現在只需要十分鐘。
-相關: simplification(衍生字,簡化) / simple(衍生字,簡單的) / clarify(同義字,闡明) / complicate(反義字,使複雜)
+相關: simplification(衍生字,簡化) / simple(衍生字,簡單的) / clarify(相關字,闡明) / complicate(反義字,使複雜)
 字根: simpl(單一) + -ify(使) | 使單純 | simple, simplicity
 
 simultaneous | L6
@@ -5349,7 +5349,7 @@ sociology | L6
 n. 社會學 | major in sociology 主修社會學
 例: She chose to study sociology because she is interested in how people live together. | 她選擇讀社會學，因為她對人們如何共同生活很感興趣。
 相關: sociologist(衍生字,社會學家) / psychology(相關字,心理學) / anthropology(相關字,人類學) / society(衍生字,社會)
-字根: soci(同伴；社會) + -ology(學問) | 研究社會的學問 | biology, psychology
+字根: soci(同伴；社會) + -ology(學問) | 研究社會的學問 | society, social, sociable
 
 sodium | L6
 n. 鈉 | sodium chloride 氯化鈉（食鹽）；low-sodium 低鈉的
@@ -5509,13 +5509,13 @@ stability | L6
 n. 穩定；穩定性 | political／economic stability 政治／經濟穩定
 例: Parents want their children to find jobs that offer stability. | 父母希望孩子找到穩定的工作。
 相關: stable(衍生字,穩定的) / stabilize(衍生字,使穩定) / security(同義字,安全) / instability(反義字,不穩定)
-字根: sta(站立) + -bility | 站得穩的性質 | stable, stand, status
+字根: sta(站立) + -bility | 站得穩的性質 | stable, station, status
 
 stabilize | L6
 v. 使穩定；穩定下來 | stabilize prices 穩定物價
 例: The patient's condition has stabilized after the surgery. | 手術後病人的情況已經穩定下來。
 相關: stability(衍生字,穩定) / steady(同義字,使穩定) / balance(同義字,使平衡) / destabilize(反義字,使不穩定)
-字根: sta(站立) + -bil + -ize(使) | 使站得穩 | stable, stand
+字根: sta(站立) + -bil + -ize(使) | 使站得穩 | stable, stability
 
 stalk | L6
 n. （植物的）莖；梗 | a celery stalk 一根芹菜莖
@@ -5527,7 +5527,7 @@ stammer | L6
 v. 結巴；口吃 | stammer out an apology 結結巴巴地道歉
 n. 口吃 | have a stammer 有口吃
 例: He was so nervous that he stammered when he introduced himself. | 他緊張到自我介紹時都結巴了。
-相關: stutter(同義字,口吃) / hesitate(相關字,猶豫) / mumble(相關字,含糊地說) / fluent(反義字,流利的)
+相關: stutter(同義字,口吃) / hesitate(相關字,猶豫) / mumble(相關字,含糊地說) / fluent(相關字,流利的)
 
 staple | L6
 n. 主食；主要產品 | a staple food 主食
@@ -5570,7 +5570,7 @@ n. 身高；身材 | small in stature 身材矮小
 n. 聲望；地位 | an artist of international stature 具國際聲望的藝術家
 例: Although he is short in stature, he is one of the best basketball players in school. | 雖然他身材矮小，卻是學校最好的籃球員之一。
 相關: height(同義字,身高) / status(同義字,地位) / reputation(同義字,名聲) / statue(易混淆字,雕像)
-字根: sta(站立) + -ture | 站立的高度 | statue, status, stand
+字根: sta(站立) + -ture | 站立的高度 | statue, status, station
 
 steamer | L6
 n. 蒸籠；蒸鍋 | a bamboo steamer 竹蒸籠
@@ -5613,7 +5613,7 @@ v. 扼殺；壓制 | strangle the economy 扼殺經濟
 strategic | L6
 adj. 戰略的；策略上的 | a strategic plan 策略計畫；strategic location 戰略位置
 例: Taiwan has a strategic location in East Asia. | 台灣在東亞具有戰略位置。
-相關: strategy(衍生字,策略) / tactical(同義字,戰術的) / planned(同義字,計畫的) / important(同義字,重要的)
+相關: strategy(衍生字,策略) / tactical(相關字,戰術的) / planned(同義字,計畫的) / important(相關字,重要的)
 
 stunt | L6
 n. 特技；噱頭 | a publicity stunt 宣傳噱頭；stunt man 特技演員
@@ -5695,7 +5695,7 @@ suffocate | L6
 v. （使）窒息；悶死 | feel suffocated 感到窒息
 例: Never leave a child alone in a hot car, or the child could suffocate. | 千萬別把小孩單獨留在悶熱的車裡，否則孩子可能會窒息。
 相關: suffocation(衍生字,窒息) / smother(同義字,使窒息) / choke(同義字,窒息) / breathe(反義字,呼吸)
-字根: suf(在下) + foc(咽喉) + -ate | 源自拉丁文 suffocare「掐住咽喉」 | suffer, suffix
+字根: suf(在下) + foc(咽喉) + -ate | 源自拉丁文 suffocare「掐住咽喉」 | 
 
 suite | L6
 n. 套房 | a hotel suite 飯店套房；the presidential suite 總統套房
@@ -5794,7 +5794,7 @@ symptom | L6
 n. 症狀；徵兆 | symptoms of 的症狀
 例: Common symptoms of the flu include fever, coughing, and a sore throat. | 流感的常見症狀包括發燒、咳嗽和喉嚨痛。
 相關: symptomatic(衍生字,有症狀的) / sign(同義字,徵兆) / indication(同義字,跡象) / diagnosis(相關字,診斷)
-字根: sym(一起) + ptom(落下) | 源自希臘文 symptōma「一起發生的事」 | symmetry, sympathy
+字根: sym(一起) + ptom(落下) | 源自希臘文 symptōma「一起發生的事」 | 
 
 synonym | L6
 n. 同義字 | a synonym for 的同義字
@@ -5870,7 +5870,7 @@ adj. 誇張做作的 | a theatrical gesture 誇張的手勢
 theft | L6
 n. 偷竊；竊盜 | identity theft 身分盜用；car theft 汽車竊案
 例: The police are investigating a series of bike thefts near the train station. | 警方正在調查火車站附近一連串的腳踏車竊案。
-相關: thief(衍生字,小偷) / robbery(同義字,搶劫) / burglary(同義字,入室竊盜) / steal(相關字,偷)
+相關: thief(衍生字,小偷) / robbery(易混淆字,搶劫) / burglary(相關字,入室竊盜) / steal(相關字,偷)
 
 theoretical | L6
 adj. 理論的；理論上的 | theoretical knowledge 理論知識
@@ -6229,7 +6229,7 @@ n. 鈾 | enriched uranium 濃縮鈾
 urgency | L6
 n. 緊急；急迫 | a sense of urgency 急迫感；as a matter of urgency 作為急事
 例: There is a sense of urgency about solving the problem of climate change. | 解決氣候變遷問題有其急迫性。
-相關: urgent(衍生字,緊急的) / emergency(同義字,緊急情況) / importance(同義字,重要) / priority(相關字,優先)
+相關: urgent(衍生字,緊急的) / emergency(相關字,緊急情況) / importance(相關字,重要) / priority(相關字,優先)
 字根: urg(驅使) + -ency | 驅使人立刻行動的狀態 | urge, urgent
 
 urine | L6
@@ -6304,7 +6304,7 @@ variable | L6
 adj. 多變的；可變的 | variable weather 多變的天氣
 n. 變數；變因 | control the variables 控制變因
 例: In a science experiment, you should change only one variable at a time. | 在科學實驗中，一次只應改變一個變因。
-相關: vary(衍生字,變化) / changeable(同義字,易變的) / factor(同義字,因素) / constant(反義字,常數；不變的)
+相關: vary(衍生字,變化) / changeable(同義字,易變的) / factor(相關字,因素) / constant(反義字,常數；不變的)
 字根: vari(變化) + -able | 能變化的 | vary, various, variety
 
 variation | L6
@@ -6406,7 +6406,7 @@ virtual | L6
 adj. 虛擬的 | virtual reality (VR) 虛擬實境
 adj. 實際上的；事實上的 | a virtual stranger 幾乎是陌生人
 例: With virtual reality glasses, students can explore the ocean floor in class. | 戴上虛擬實境眼鏡，學生可以在課堂上探索海底。
-相關: virtually(衍生字,幾乎；虛擬地) / digital(相關字,數位的) / online(相關字,線上的) / actual(反義字,實際的)
+相關: virtually(衍生字,幾乎；虛擬地) / digital(相關字,數位的) / online(相關字,線上的) / real(反義字,真實的)
 
 visualize | L6
 v. 想像；使具體化 | visualize sb V-ing 想像某人⋯
@@ -6443,7 +6443,7 @@ adj. 職業的；職業訓練的 | vocational school 職業學校；vocational t
 vogue | L6
 n. 時尚；流行 | be in vogue 正流行；come into vogue 開始流行
 例: Retro clothing from the 1990s is back in vogue among young people. | 1990 年代的復古服飾在年輕人間重新流行起來。
-相關: fashion(同義字,流行) / trend(同義字,趨勢) / craze(同義字,熱潮) / out of date(反義字,過時的)
+相關: fashion(同義字,流行) / trend(同義字,趨勢) / craze(同義字,熱潮) / out of date(相關字,過時的)
 
 vomit | L6
 v. 嘔吐 | vomit up 吐出
@@ -6485,7 +6485,7 @@ adj. 防水的；不透水的 | a waterproof jacket 防水外套
 adj. （論點）無懈可擊的（watertight） | a watertight argument 無懈可擊的論點
 v. 使防水 |
 例: Bring a waterproof jacket because it often rains in the mountains. | 帶件防水外套，因為山上常下雨。
-相關: water-resistant(相關字,防潑水的) / raincoat(相關字,雨衣) / leak(反義字,漏水) / sealed(同義字,密封的)
+相關: water-resistant(相關字,防潑水的) / raincoat(相關字,雨衣) / leaky(反義字,會漏水的) / sealed(同義字,密封的)
 
 whatsoever | L6
 adv. 絲毫；任何（用於否定，加強語氣） | no doubt whatsoever 毫無疑問

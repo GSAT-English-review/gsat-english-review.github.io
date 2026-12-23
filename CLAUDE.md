@@ -41,7 +41,7 @@ headword | L級別
 - headword 必須與 `index.html` 內 `RAW` 詞表的寫法一字不差，否則網頁查不到。
 - 「易錯：」「注意：」這類提醒寫在詞義行 `|` 後面的用法欄，不要另起一行詞義。
 - 詞性只能用 n. v. adj. adv. prep. conj. pron. aux. art. interj. num.；一字多義分行，最常用的在前。
-- 相關字類型只能是：衍生字、複合字、同義字、反義字、易混淆字、片語、相關字；括號內用半形逗號。衍生字只用於「詞幹＋詞綴」或轉類（happy→unhappy）；兩個能獨立使用的字組成的字（sunrise、bookshelf、website）標複合字（2026-12 決定）。
+- 相關字類型只能是：衍生字、複合字、同義字、反義字、易混淆字、片語、相關字；括號內用半形逗號。衍生字用於「詞幹＋詞綴」或轉類（transport→transportation、happy→happiness），也可用於只在拉丁文／古法文同源的字族（poor／poverty、voice／vocal）；加否定字首而意思相反的字（happy／unhappy、honest／dishonest）標反義字，雙向一致；兩個能獨立使用的字組成的字（sunrise、bookshelf、website）標複合字（2026-12 決定）。
 - 字根行第三欄（同字根字）只放共用同一字根的字，不放只共用字首或字尾的字（surface 不列 surpass）；kilo-、micro-、tele- 這類有具體意思的構詞成分可例外。找不到可靠的就留空（`字根: ⋯ | 說明 | `），網頁會自動不顯示（2026-12 決定）。
 - 字根只寫有可靠字源的；基礎字或不確定時整行省略，不可編造。
 - 中文用台灣用語，不可出現簡體字或中國大陸用語。
