@@ -173,7 +173,7 @@ adv. 整體而言；全部 | 常放在名詞後：society as a whole（整個社
 as far as | P
 conj. 就⋯而言；到⋯的程度 | as far as + 子句：as far as I know（據我所知）、as far as sth is concerned（就某事而言）；也可指距離「遠到⋯」
 例: As far as I know, the museum is closed on Mondays. | 據我所知，博物館星期一休館。
-相關: as long as(易混淆字,只要) / in terms of(同義字,就⋯而言) / regarding(同義字,關於)
+相關: as long as(易混淆字,只要) / in terms of(相關字,就⋯而言) / regarding(相關字,關於)
 
 as for | P
 prep. 至於；關於 | 放句首，as for + N，用來轉換話題；= as to, regarding
@@ -198,12 +198,12 @@ prep. 而不是；與⋯相對 | as opposed to + N／V-ing；用於對比兩者�
 as soon as | P
 conj. 一⋯就⋯ | as soon as + 子句；表未來時子句用現在式：I'll call you as soon as I arrive.；= the moment, once
 例: Please text me as soon as you get home safely. | 你一平安到家就傳訊息給我。
-相關: the moment(同義字,一⋯就) / immediately(同義字,立刻) / no sooner than(相關字,一⋯就)
+相關: the moment(同義字,一⋯就) / immediately(相關字,立刻) / no sooner than(相關字,一⋯就)
 
 as such | P
-adv. 因此；就其本身而言 | 指代前面提到的身分或性質：He is a minor, and as such, he cannot vote.；放否定句中表「嚴格說來的」
-例: She is the team captain, and as such, she must set a good example. | 她是隊長，因此她必須以身作則。
-相關: therefore(同義字,因此) / accordingly(同義字,因此) / per se(相關字,本身)
+adv. 以這個身分；就其本身而言 | 指代前面提到的身分或性質：He is a minor, and as such, he cannot vote.（身為未成年人，他不能投票）；放否定句中表「嚴格說來的」：not a promotion as such；不要把它當成一般的 therefore 用
+例: She is the team captain, and as such, she must set a good example. | 她是隊長，身為隊長，她必須以身作則。
+相關: therefore(易混淆字,因此) / per se(同義字,本身) / in itself(同義字,本身)
 
 as though | P
 conj. 好像；彷彿 | as though + 子句；用法與 as if 相同，與事實相反時用假設語氣
@@ -248,7 +248,7 @@ adj. 困惑的；不知所措的 | be at a loss + for words（說不出話）／
 at all | P
 adv. 根本；完全 | 用於否定句加強語氣：not at all（一點也不）；用於疑問句、條件句表「到底；究竟」
 例: I didn't understand the lecture at all because the professor spoke too fast. | 我完全聽不懂那堂課，因為教授講得太快了。
-相關: not at all(片語,一點也不) / in the least(同義字,絲毫) / by no means(同義字,絕不)
+相關: not at all(片語,一點也不) / in the least(同義字,絲毫) / by no means(相關字,絕不)
 
 at any rate | P
 adv. 無論如何；至少 | 放句首或句中，用來把話題拉回重點或修正前面說法；= anyway, in any case
@@ -258,7 +258,7 @@ adv. 無論如何；至少 | 放句首或句中，用來把話題拉回重點或
 at first | P
 adv. 起初；一開始 | 暗示後來情況改變，常與 but later 對比；易混淆：first（首先，列舉順序）、at first sight（第一眼）
 例: At first, I found living alone difficult, but now I really enjoy it. | 起初我覺得獨居很辛苦，但現在我很享受。
-相關: in the beginning(同義字,起初) / initially(同義字,最初) / at last(反義字,最後) / first of all(易混淆字,首先)
+相關: in the beginning(同義字,起初) / initially(同義字,最初) / at last(易混淆字,終於) / first of all(易混淆字,首先)
 
 at least | P
 adv. 至少；起碼 | at least + 數量；也可放句首表示「至少（還有好的一面）」；反義 at most
@@ -273,7 +273,7 @@ adv. 最多；至多 | at most + 數量；= no more than；反義 at least
 at odds with | P
 adj. 與⋯不和；與⋯矛盾 | be at odds with + 人（意見不合）／事物（不一致）；= in conflict with, inconsistent with
 例: The mayor's words are at odds with his actions, so many citizens no longer trust him. | 市長言行不一，所以許多市民不再信任他。
-相關: in conflict with(同義字,與⋯衝突) / disagree with(同義字,不同意) / in harmony with(反義字,與⋯和諧)
+相關: in conflict with(同義字,與⋯衝突) / disagree with(相關字,不同意) / in harmony with(反義字,與⋯和諧)
 
 at once | P
 adv. 立刻；馬上 | 放句尾，= immediately, right away
@@ -293,13 +293,13 @@ adj. 處於危險中的 | be at risk of + N／V-ing（有⋯的風險）；put s
 
 at stake | P
 adj. 瀕臨危險的；攸關成敗的 | be at stake（放在 be 動詞後）：Our future is at stake.；指可能失去的重要事物
-例: With the championship at stake, every player gave their best in the final game. | 由於冠軍攸關此戰，每位球員都在決賽中全力以赴。
+例: With the championship at stake, every player gave their best in the final game. | 冠軍就看這一戰，每位球員都在決賽中全力以赴。
 相關: at risk(同義字,處於危險中) / in jeopardy(同義字,瀕臨危險) / stake(相關字,利害關係；賭注)
 
 at the expense of | P
 prep. 以⋯為代價；犧牲 | at the expense of + N；= at the cost of；常用於批評為了某事而犧牲重要的東西
 例: Some students study all night at the expense of their health. | 有些學生犧牲健康熬夜讀書。
-相關: at the cost of(同義字,以⋯為代價) / sacrifice(同義字,犧牲) / expense(相關字,費用；代價)
+相關: at the cost of(同義字,以⋯為代價) / sacrifice(相關字,犧牲) / expense(相關字,費用；代價)
 
 at the mercy of | P
 adj. 任由⋯擺布；受⋯支配 | be at the mercy of + N（天氣、命運、他人）；強調無力控制
@@ -345,7 +345,7 @@ adj. 專心於；全神貫注於 | be absorbed in + N／V-ing；= be lost in, co
 be accompanied by | P
 adj. 由⋯陪同；伴隨著 | be accompanied by + N（人或事物）；主動 accompany sb 陪伴某人（不加 with）
 例: Children under twelve must be accompanied by an adult in the swimming pool. | 十二歲以下的兒童在游泳池必須由大人陪同。
-相關: go with(同義字,伴隨) / escort(相關字,護送) / accompany(相關字,陪伴；伴奏)
+相關: go with(相關字,伴隨) / escort(相關字,護送) / accompany(相關字,陪伴；伴奏)
 
 be accustomed to | P
 adj. 習慣於 | be／get accustomed to + N／V-ing（to 是介系詞）；= be used to；易錯：不可接原形動詞
@@ -385,7 +385,7 @@ adj. 與⋯有關；和⋯聯想在一起 | be associated with + N；主動 asso
 be attached to | P
 adj. 喜愛；依戀 | be attached to + 人或物（感情上）；也可表「附屬於；附在⋯上」
 例: The old man is deeply attached to the house where he grew up. | 那位老人對他成長的房子有很深的感情。
-相關: be fond of(同義字,喜愛) / attachment(相關字,依戀；附件) / detach(反義字,分開)
+相關: be fond of(同義字,喜愛) / attachment(相關字,依戀；附件) / detach(相關字,分開；拆下)
 
 be aware of | P
 adj. 知道；察覺 | be aware of + N／V-ing；be aware that + 子句；反義 be unaware of；= be conscious of
@@ -410,7 +410,7 @@ adj. 有能力做；能夠 | be capable of + N／V-ing；易錯：不可接 to +
 be characterized by | P
 adj. 以⋯為特色 | be characterized by + N；= be marked by, feature；描述地方、時代、風格的特徵
 例: Taiwanese night markets are characterized by lively crowds and delicious street food. | 台灣夜市的特色是熱鬧的人潮和美味的小吃。
-相關: be marked by(同義字,以⋯為特徵) / feature(同義字,以⋯為特色) / characteristic(相關字,特徵)
+相關: be marked by(同義字,以⋯為特徵) / feature(相關字,以⋯為特色) / characteristic(相關字,特徵)
 
 be committed to | P
 adj. 致力於；投入 | be committed to + N／V-ing（to 是介系詞）；= be devoted to, be dedicated to；易錯：不可接原形動詞
@@ -500,7 +500,7 @@ adj. 對⋯不可或缺的；極重要的 | be essential to／for + N／V-ing；
 be exposed to | P
 adj. 暴露於；接觸到 | be exposed to + N（危險、陽光、新事物）；expose A to B；名詞 exposure
 例: Children who are exposed to different languages at an early age often learn them faster. | 從小接觸不同語言的孩子通常學得比較快。
-相關: be subjected to(同義字,遭受) / exposure(相關字,暴露；接觸) / be protected from(反義字,受到保護)
+相關: be subjected to(相關字,遭受) / exposure(相關字,暴露；接觸) / be protected from(反義字,受到保護)
 
 be faced with | P
 adj. 面臨；面對 | be faced with + N（問題、困難、選擇）；主動 face sth；= be confronted with
@@ -525,7 +525,7 @@ adj. 受夠了；厭煩 | be fed up with + N／V-ing；口語語氣強；= be si
 be filled with | P
 adj. 充滿 | be filled with + N（物品或情緒）；= be full of；fill A with B
 例: Her eyes were filled with tears when she heard the good news. | 聽到好消息時，她的眼裡充滿淚水。
-相關: be full of(同義字,充滿) / be crowded with(同義字,擠滿) / be packed with(同義字,塞滿) / empty(反義字,空的)
+相關: be full of(同義字,充滿) / be crowded with(相關字,擠滿) / be packed with(同義字,塞滿) / empty(反義字,空的)
 
 be fond of | P
 adj. 喜歡 | be fond of + N／V-ing；語氣比 like 稍強，常指長期的喜好；易錯：不可接原形動詞
@@ -563,7 +563,7 @@ adj. 傾向於；有意 | be inclined to + 原形V；= tend to, be likely to, be
 相關: tend to(同義字,傾向於) / be apt to(同義字,容易) / be prone to(同義字,易於) / inclination(相關字,傾向)
 
 be independent of | P
-adj. 不依賴；獨立於 | be independent of + N（注意介系詞是 of，不是 from）；反義 be dependent on
+adj. 不依賴；獨立於 | be independent of + N（最常用 of；independent from 也有人用，但考試建議用 of）；反義 be dependent on
 例: After getting her first job, she became financially independent of her parents. | 找到第一份工作後，她在經濟上不再依賴父母。
 相關: be dependent on(反義字,依賴) / self-reliant(同義字,自立的) / independence(相關字,獨立)
 
@@ -600,7 +600,7 @@ adj. 以⋯聞名 | be known for + 特色／原因；= be famous for, be noted f
 be likely to | P
 adj. 可能會 | 主詞 + be likely to + 原形V；也可用 It is likely that + 子句；反義 be unlikely to；易錯：likely 是形容詞，不可說 He likely to come
 例: It is likely to rain this afternoon, so remember to bring an umbrella. | 今天下午可能會下雨，記得帶傘。
-相關: be apt to(同義字,容易) / probably(同義字,很可能) / be unlikely to(反義字,不太可能) / be bound to(相關字,必定)
+相關: be apt to(同義字,容易) / probably(相關字,很可能) / be unlikely to(反義字,不太可能) / be bound to(相關字,必定)
 
 be made up of | P
 adj. 由⋯組成 | be made up of + N；= consist of, be composed of；主動 make up（構成）
@@ -675,7 +675,7 @@ adj. 厭倦；受夠 | be sick of + N／V-ing；= be tired of, be fed up with；
 be similar to | P
 adj. 與⋯相似 | be similar to + N；similar in + 方面；反義 be different from；易錯：不可說 be similar with
 例: The climate in southern Taiwan is similar to that in Southeast Asia. | 台灣南部的氣候與東南亞的相似。
-相關: be alike(同義字,相像) / resemble(同義字,類似) / be different from(反義字,與⋯不同) / similarity(相關字,相似之處)
+相關: be alike(相關字,相像) / resemble(同義字,類似) / be different from(反義字,與⋯不同) / similarity(相關字,相似之處)
 
 be subject to | P
 adj. 易受⋯影響；受⋯支配 | be subject to + N（change, approval, delay, law）；to 是介系詞；常見 Prices are subject to change.
@@ -720,7 +720,7 @@ adj. 易受⋯傷害；容易受影響 | be vulnerable to + N（攻擊、疾病�
 be willing to | P
 adj. 願意 | be willing to + 原形V；反義 be unwilling to, be reluctant to；名詞 willingness
 例: Are you willing to give up your free time to help others? | 你願意放棄空閒時間去幫助別人嗎？
-相關: be ready to(同義字,樂意) / be eager to(同義字,渴望) / be reluctant to(反義字,不情願)
+相關: be ready to(同義字,樂意) / be eager to(相關字,渴望) / be reluctant to(反義字,不情願)
 
 be worthy of | P
 adj. 值得 | be worthy of + N／being p.p.：be worthy of respect；易混淆：be worth + N／V-ing（值得，主動形表被動）
@@ -745,17 +745,17 @@ v. 信任；相信⋯的存在或價值 | believe in + N（God, ghosts, oneself,
 belong to | P
 v. 屬於；是⋯的成員 | belong to + N；不用進行式，不可寫 be belonged to 或 am belonging to
 例: The old house on the hill belongs to a famous writer who rarely leaves it. | 山丘上那棟老房子屬於一位很少出門的知名作家。
-相關: belongings(相關字,隨身物品) / own(同義字,擁有) / be a member of(片語,是⋯的一員)
+相關: belongings(相關字,隨身物品) / own(相關字,擁有，主受詞相反) / be a member of(片語,是⋯的一員)
 
 benefit from | P
 v. 從⋯中獲益；受惠於 | benefit from + N／V-ing；主詞是受益者；比較 A benefit B（A 使 B 受益）
-例: Students who read regularly benefit from a larger vocabulary and better writing skills. | 經常閱讀的學生能從更多的字彙和更好的寫作能力中獲益。
+例: Students can benefit greatly from reading English news every day. | 學生每天讀英文新聞能獲益良多。
 相關: profit from(同義字,從⋯獲利) / gain from(同義字,從⋯得到) / suffer from(反義字,受⋯之苦) / beneficial(相關字,有益的)
 
 blame sb for | P
 v. 因⋯責怪某人；把⋯歸咎於某人 | blame sb for + N／V-ing；= blame sth on sb；被動 be blamed for；另有 be to blame for（該為⋯負責，以主動式不定詞表被動意思）
 例: Don't blame your little brother for breaking the vase; it was the cat. | 別因為花瓶破了而怪你弟弟，是貓弄的。
-相關: blame sth on sb(片語,把⋯怪到某人頭上) / accuse sb of(易混淆字,指控某人) / criticize(同義字,批評) / be to blame(片語,該負責)
+相關: blame sth on sb(片語,把⋯怪到某人頭上) / accuse sb of(易混淆字,指控某人) / criticize(相關字,批評) / be to blame(片語,該負責)
 
 bounce back | P
 v. 恢復；重新振作；反彈 | 後面不接受詞；bounce back from + N（從挫折、疾病中恢復）
@@ -782,7 +782,7 @@ v. 爆發；突然發生 | 主詞是戰爭、火災、疾病、爭吵；不及�
 
 break through | P
 v. 突破；衝破 | break through + N（障礙、限制、防線）；名詞 breakthrough（重大突破）
-例: Scientists finally broke through the limits of old technology and built a faster battery. | 科學家終於突破舊技術的限制，做出充電更快的電池。
+例: Scientists finally broke through the limits of old technology and built a battery that charges much faster. | 科學家終於突破舊技術的限制，做出充電快得多的電池。
 相關: breakthrough(相關字,突破) / overcome(同義字,克服) / penetrate(同義字,穿透)
 
 break up | P
@@ -940,7 +940,7 @@ v. 看見；瞥見 | catch sight of + N；反義 lose sight of（看不見）
 catch up with | P
 v. 趕上；追上 | catch up with + 人／事；= keep up with 是「跟上（維持同步）」，catch up with 是「從落後追上」
 例: After missing two weeks of school, Tom studied hard to catch up with his classmates. | 缺課兩週後，湯姆用功讀書以趕上同學。
-相關: keep up with(易混淆字,跟上) / fall behind(反義字,落後) / overtake(同義字,超越)
+相關: keep up with(易混淆字,跟上) / fall behind(反義字,落後) / overtake(相關字,超越)
 
 check out | P
 v. 查看；看看 | check out + N／check N out；口語「看一下」
@@ -952,7 +952,7 @@ v. 借出（圖書館的書） | check out a book from the library
 cheer up | P
 v. 使振作；高興起來 | cheer up／cheer sb up；Cheer up! 振作點！
 例: We bought her flowers to cheer her up after she failed the test. | 她考試沒過後，我們買花讓她開心起來。
-相關: encourage(同義字,鼓勵) / lift one's spirits(同義字,使振奮) / depress(反義字,使沮喪) / cheer on(易混淆字,為⋯加油)
+相關: encourage(相關字,鼓勵) / lift one's spirits(同義字,使振奮) / depress(反義字,使沮喪) / cheer on(易混淆字,為⋯加油)
 
 come about | P
 v. 發生；產生 | 不及物，不可用被動；How did it come about? 這怎麼發生的？
@@ -1099,7 +1099,7 @@ depend on | P
 v. 依賴；依靠 | depend on + 人／N；depend on sb to + 原形V；= rely on、count on
 v. 取決於 | It depends on + N／wh- 子句
 例: Whether we go hiking this weekend really depends on the weather. | 我們這個週末去不去爬山，完全取決於天氣。
-相關: rely on(同義字,依賴) / count on(同義字,指望) / dependent(相關字,依賴的) / independent(反義字,獨立的)
+相關: rely on(同義字,依賴) / count on(同義字,指望) / dependent(相關字,依賴的) / be independent of(反義字,不依賴)
 
 deprive sb of | P
 v. 剝奪某人的⋯ | deprive sb of + N；被動 be deprived of；同句型：rob sb of、strip sb of
@@ -1194,7 +1194,7 @@ conj. 儘管；雖然 | even though + 子句（陳述事實）；= although；�
 ever since | P
 adv. 從那時起一直 | 句尾用法：He has lived here ever since.；主要子句用現在完成式
 conj. 自從⋯以來 | ever since + 過去式子句
-例: Ever since she moved to Tainan, she has fallen in love with the local food. | 自從搬到台南，她就愛上了當地的美食。
+例: Ever since she moved to Tainan, she has loved the local food. | 自從搬到台南，她就一直很愛當地的美食。
 相關: since(同義字,自從) / from then on(同義字,從那時起) / from now on(易混淆字,從現在起)
 
 except for | P
@@ -1355,7 +1355,7 @@ v. 逃避；擺脫（義務） | get out of + N／V-ing：get out of doing chore
 get over | P
 v. 克服；從⋯中恢復 | get over + N（疾病、失落、震驚、困難）；= recover from、overcome
 例: It took her several months to get over the loss of her beloved dog. | 她花了好幾個月才走出失去愛犬的傷痛。
-相關: recover from(同義字,從⋯恢復) / overcome(同義字,克服) / bounce back(同義字,恢復)
+相關: recover from(同義字,從⋯恢復) / overcome(同義字,克服) / bounce back(相關字,恢復)
 
 get rid of | P
 v. 擺脫；丟棄；除去 | get rid of + N；= dispose of、eliminate；別漏掉 of
@@ -1405,7 +1405,7 @@ v. 引起；導致 | give rise to + N；多用於負面或抽象結果；= cause
 相關: cause(同義字,導致) / lead to(同義字,導致) / bring about(同義字,帶來) / trigger(同義字,引發)
 
 give up | P
-v. 放棄；戒除 | give up + N／V-ing；別寫 give up to V；give up on + 人 對某人失去希望
+v. 放棄；戒除 | give up + N／V-ing；別寫 give up to V；give up on + 人／事 對⋯不再抱希望、放棄
 例: Never give up on your dreams, even when things get difficult. | 即使事情變得困難，也永遠不要放棄你的夢想。
 相關: quit(同義字,放棄；停止) / abandon(同義字,放棄) / persist(反義字,堅持) / give in(易混淆字,讓步)
 
@@ -1567,7 +1567,7 @@ adv. 就某種意義而言；在某方面來說 | 放句首加逗號；= in a wa
 in accordance with | P
 prep. 依照；與⋯一致 | in accordance with + N（rules／law／wishes）；正式用語，= according to、in line with
 例: The funeral was held in accordance with the old man's wishes. | 葬禮依照老人的遺願舉行。
-相關: according to(同義字,根據) / in line with(同義字,與⋯一致) / in compliance with(同義字,遵照) / violate(反義字,違反)
+相關: according to(同義字,根據) / in line with(同義字,與⋯一致) / in compliance with(同義字,遵照) / in violation of(反義字,違反)
 
 in addition | P
 adv. 此外；另外 | 獨立使用，放句首加逗號；= besides、moreover、furthermore；易錯：後面若接名詞要用 in addition to
@@ -1595,7 +1595,7 @@ conj. 以防；萬一 | in case + 子句（用現在式表未來，不可接 wil
 adv. 單獨放句尾：just in case 以防萬一 |
 prep. in case of + N 萬一發生⋯ |
 例: Bring some extra cash with you in case your credit card doesn't work abroad. | 多帶點現金，以防你的信用卡在國外不能用。
-相關: in case of(片語,萬一發生) / lest(同義字,以免) / in any case(易混淆字,無論如何) / if(相關字,如果)
+相關: in case of(片語,萬一發生) / lest(相關字,以免) / in any case(易混淆字,無論如何) / if(相關字,如果)
 
 in charge of | P
 adj. 負責；管理 | be in charge of + N／V-ing；= be responsible for、take charge of；易錯：in the charge of sb 是「由某人負責」（主詞是被管理的事物）
@@ -1605,7 +1605,7 @@ adj. 負責；管理 | be in charge of + N／V-ing；= be responsible for、take
 in common | P
 adv. 共同地；共有 | have + N + in common (with)；常見 have much／a lot／nothing in common；易錯：common sense 是名詞片語「常識」，與 in common 無關
 例: My sister and I have nothing in common except our love of spicy food. | 我和姊姊除了都愛吃辣以外沒有任何共同點。
-相關: have sth in common(片語,有共同點) / shared(同義字,共有的) / mutual(同義字,共同的) / unique(反義字,獨特的)
+相關: have sth in common(片語,有共同點) / shared(相關字,共有的) / mutual(相關字,共同的) / unique(相關字,獨特的)
 
 in conclusion | P
 adv. 總之；最後 | 用於文章或演講的結尾段，放句首加逗號；= to conclude、to sum up、in summary
@@ -1705,11 +1705,10 @@ adv. 親自；本人 | 接在動詞後：apply／come／meet + in person；= per
 in place of | P
 prep. 代替；取代 | in place of + N；= instead of；也可寫 in sb's place；易錯：in place 單獨用是「在適當位置；就緒」，take place 是「發生」
 例: Many restaurants now use paper straws in place of plastic ones. | 現在許多餐廳用紙吸管代替塑膠吸管。
-相關: instead of(同義字,代替) / replace(同義字,取代) / take the place of(片語,取代) / take place(易混淆字,發生)
+相關: instead of(同義字,代替) / replace(相關字,取代) / take the place of(片語,取代) / take place(易混淆字,發生)
 
 in practice | P
 adv. 實際上；在實行時 | 常與 in theory（理論上）對比；= in reality
-adj. out of practice 荒疏；生疏 |
 例: The plan sounds great in theory, but in practice it would cost too much money. | 這計畫理論上聽起來很好，但實際上會花太多錢。
 相關: in reality(同義字,實際上) / in theory(反義字,理論上) / practical(相關字,實際的) / put sth into practice(片語,實行)
 
@@ -1747,7 +1746,7 @@ adv. 簡言之；總之 | 用來簡短總結前文，放句首加逗號；= in b
 in spite of | P
 prep. 儘管 | in spite of + N／V-ing；= despite（despite 後面不加 of）；易錯：後面不可接子句；接子句要用 although／though，或寫 in spite of the fact that + 子句
 例: In spite of the heavy rain, the baseball game continued until the end. | 儘管下大雨，棒球比賽仍一直進行到結束。
-相關: despite(同義字,儘管) / although(相關字,雖然) / regardless of(同義字,不管) / because of(反義字,因為)
+相關: despite(同義字,儘管) / although(相關字,雖然) / regardless of(同義字,不管) / because of(相關字,因為)
 
 in terms of | P
 prep. 就⋯而言；從⋯方面來看 | in terms of + N（cost／quality／size）；= with regard to、as far as sth is concerned；易錯：in terms of 不是「以條件」；be on good terms with 是「與⋯關係良好」
@@ -1852,7 +1851,7 @@ insist on | P
 v. 堅持；堅決要求 | insist on + N／V-ing（on 是介系詞）；insist on sb's + V-ing
 v. 接子句：insist that + S + (should) 原形V（表要求時用原形動詞） |
 例: My mother insists on cooking dinner herself instead of ordering takeout. | 我媽媽堅持自己煮晚餐，而不叫外送。
-相關: persist in(易混淆字,堅持做) / demand(同義字,要求) / stick to(同義字,堅持) / give in(反義字,讓步)
+相關: persist in(易混淆字,堅持做) / demand(同義字,要求) / stick to(相關字,堅持) / give in(反義字,讓步)
 
 instead of | P
 prep. 代替；而不是 | instead of + N／V-ing；= in place of、rather than；易錯：instead 單獨用是副詞，放句首或句尾，不接受詞
@@ -1892,7 +1891,7 @@ v. 跟上；與⋯並駕齊驅 | keep pace with + N（changes／technology／sb�
 keep sb from | P
 v. 阻止某人做 | keep sb from + V-ing；= prevent／stop sb from + V-ing；易錯：keep sb + V-ing 是「讓某人一直做」，意思相反
 例: The loud noise from the construction site kept me from sleeping last night. | 工地傳來的巨大噪音讓我昨晚無法入睡。
-相關: prevent sb from(同義字,阻止某人) / stop sb from(同義字,阻止某人) / prohibit sb from(同義字,禁止) / keep away from(易混淆字,遠離)
+相關: prevent sb from(同義字,阻止某人) / stop sb from(同義字,阻止某人) / prohibit sb from(相關字,禁止) / keep away from(易混淆字,遠離)
 
 keep sth in mind | P
 v. 記住；牢記 | keep sth in mind；受詞長時寫 keep in mind that + 子句；= bear sth in mind、remember
@@ -1918,7 +1917,7 @@ adv. 最後但同樣重要的是 | 用於列舉的最後一項，放句首加逗
 lay off | P
 v. 解僱；資遣（因經營不善） | lay off + N／lay N off；被動 be laid off；名詞 layoff；易錯：lay 的過去式、過去分詞是 laid，不要與 lie（躺）混淆
 例: Because of the economic crisis, the factory laid off nearly half of its workers. | 由於經濟危機，工廠資遣了將近一半的員工。
-相關: fire(同義字,開除) / dismiss(同義字,解僱) / hire(反義字,僱用) / layoff(相關字,裁員)
+相關: fire(易混淆字,開除) / dismiss(同義字,解僱) / hire(反義字,僱用) / layoff(相關字,裁員)
 
 lay out | P
 v. 擺設；安排（設計） | lay out + N／lay N out；名詞 layout 版面配置
@@ -1929,7 +1928,7 @@ v. 清楚陳述；提出（計畫、理由） | lay out a plan
 lead to | P
 v. 導致；造成 | lead to + N／V-ing（to 是介系詞）；= result in、cause、bring about；易錯：result from 是「起因於」，方向相反；主詞是原因才用 lead to
 例: Eating too much sugar may lead to serious health problems such as diabetes. | 吃太多糖可能導致糖尿病等嚴重健康問題。
-相關: result in(同義字,導致) / bring about(同義字,引起) / cause(同義字,造成) / result from(反義字,起因於)
+相關: result in(同義字,導致) / bring about(同義字,引起) / cause(同義字,造成) / result from(易混淆字,起因於)
 
 leave behind | P
 v. 遺留；忘了帶 | leave + N + behind；leave behind + N
@@ -1996,7 +1995,7 @@ v. 尋找 | look for + N；強調「找的過程」；find 強調「找到的結
 look forward to | P
 v. 期待；盼望 | look forward to + N／V-ing（to 是介系詞，後面接名詞或動名詞）；易錯：不可接原形動詞，不說 look forward to see you
 例: Many students are looking forward to the summer vacation after the exam. | 很多學生期待考完試後的暑假。
-相關: expect(同義字,預期) / anticipate(同義字,期待) / dread(反義字,害怕) / look back on(反義字,回顧)
+相關: expect(易混淆字,預期) / anticipate(同義字,期待) / dread(反義字,害怕) / look back on(反義字,回顧)
 
 look into | P
 v. 調查；研究 | look into + N（a problem／a case／a matter）；= investigate、examine
@@ -2047,7 +2046,7 @@ v. 與⋯失去聯絡 | lose track of old friends
 major in | P
 v. 主修 | major in + 學科；名詞 major 主修科目；minor in 輔修；易錯：major 當動詞時要加 in，不說 major English
 例: My cousin majors in computer science at National Taiwan University. | 我表哥在臺灣大學主修資訊工程。
-相關: specialize in(同義字,專攻) / minor in(相關字,輔修) / major(相關字,主修科目) / study(相關字,研讀)
+相關: specialize in(相關字,專攻) / minor in(相關字,輔修) / major(相關字,主修科目) / study(相關字,研讀)
 
 make a difference | P
 v. 有影響；產生改變（常指正面） | make a difference (to／in + N)；make a big／no difference；易錯：make no difference 是「沒有差別；不重要」；tell the difference 是「分辨差異」
@@ -2120,8 +2119,8 @@ v. 化妝；和好 | make up (with sb) 與某人和好
 
 make up for | P
 v. 彌補；補償 | make up for + N／V-ing；= compensate for
-例: He worked extra hours on weekends to make up for the time he had lost. | 他週末加班來彌補他浪費的時間。
-相關: compensate for(同義字,補償) / offset(同義字,抵銷) / make up(易混淆字,組成；編造) / atone for(同義字,贖罪)
+例: He worked extra hours on weekends to make up for the time he had lost. | 他週末加班來彌補他耽誤的時間。
+相關: compensate for(同義字,補償) / offset(同義字,抵銷) / make up(易混淆字,組成；編造) / atone for(相關字,贖罪)
 
 make up one's mind | P
 v. 下定決心；做決定 | make up one's mind + to 原形V；make up one's mind about + N；= decide、determine
@@ -2173,7 +2172,7 @@ adv. 不再 | 放 be 動詞／助動詞後、一般動詞前：S + no longer + V
 no matter | P
 conj. 無論；不管 | no matter + wh-詞（what／who／how／where／when）+ 子句；= whatever、however 等；易錯：不說 no matter + 名詞；no matter what 後要有完整子句或單獨放句尾
 例: No matter how busy she is, she always makes time to call her grandparents. | 無論多忙，她總會撥時間打電話給祖父母。
-相關: whatever(同義字,無論什麼) / however(同義字,無論如何) / regardless of(同義字,不管) / it doesn't matter(易混淆字,沒關係)
+相關: whatever(同義字,無論什麼) / however(同義字,無論多麼) / regardless of(相關字,不管) / it doesn't matter(易混淆字,沒關係)
 
 no wonder | P
 adv. 難怪 | No wonder + (that) 子句；也可單獨說 No wonder.；= It is no wonder that
@@ -2213,7 +2212,7 @@ prep. 由於；因為 | on account of + N／V-ing；= because of、owing to、du
 on average | P
 adv. 平均來說 | 放句首或句尾；= on the average；the average + N 平均的⋯
 例: On average, Taiwanese high school students sleep fewer than seven hours a night. | 平均來說，台灣高中生每晚睡不到七小時。
-相關: per capita(相關字,每人平均) / typically(同義字,通常) / in general(同義字,一般來說) / average(相關字,平均)
+相關: per capita(相關字,每人平均) / typically(相關字,通常) / in general(相關字,一般來說) / average(相關字,平均)
 
 on behalf of | P
 prep. 代表；為了⋯（的利益） | on behalf of + N；= on sb's behalf、representing；易錯：in the name of 多指「以⋯名義」，on behalf of 是「代表某人發言或行事」
@@ -2243,7 +2242,7 @@ prep. 根據；以⋯為基礎 | on the basis of + N（evidence／grades／exper
 on the contrary | P
 adv. 正好相反；反而 | 用來否定前面的說法並提出相反看法，常接在否定句後；= quite the opposite；易錯：on the contrary 是推翻前句；比較兩件不同事物用 in contrast 或 on the other hand
 例: He is not lazy at all. On the contrary, he is the hardest-working student in our class. | 他一點也不懶。正好相反，他是我們班最用功的學生。
-相關: in contrast(易混淆字,相較之下) / on the other hand(易混淆字,另一方面) / conversely(同義字,相反地) / contrary to(片語,與⋯相反)
+相關: in contrast(易混淆字,相較之下) / on the other hand(易混淆字,另一方面) / conversely(易混淆字,反過來說) / contrary to(片語,與⋯相反)
 
 on the one hand | P
 adv. 一方面 | 常與 on the other hand 連用：On the one hand ..., on the other hand ...
@@ -2339,9 +2338,9 @@ v. 婉拒 | pass on sth 放棄、婉拒（口語：I'll pass on dessert.）
 相關: hand on(同義字,傳遞) / pass down(相關字,流傳) / convey(同義字,傳達) / pass away(易混淆字,去世)
 
 pave the way for | P
-v. 為⋯鋪路；為⋯做好準備 | pave the way for + N／V-ing；for 是介系詞；= prepare for、lay the foundation for
+v. 為⋯鋪路；使⋯成為可能 | pave the way for + N／V-ing；for 是介系詞；= prepare the way for、lay the foundation for；易錯：prepare for 是「自己為⋯做準備」，意思不同
 例: His early research on solar energy paved the way for today's cheaper solar panels. | 他早期對太陽能的研究為今日更便宜的太陽能板鋪了路。
-相關: lay the foundation for(同義字,為⋯打基礎) / prepare(同義字,準備) / lead to(相關字,導致)
+相關: lay the foundation for(同義字,為⋯打基礎) / prepare(相關字,準備) / lead to(相關字,導致)
 
 pay attention to | P
 v. 注意；留意 | pay attention to + N／V-ing（to 是介系詞，不接原形動詞）；可加形容詞 pay close／more attention to；= attend to、focus on
@@ -2461,7 +2460,7 @@ v. 發布；出版 | put out a statement 發表聲明
 put sth into practice | P
 v. 實行；付諸實踐 | put + idea／plan／theory + into practice；= carry out、implement；practice 在此為名詞「實行」
 例: It is time to put what you have learned in class into practice. | 現在該把你在課堂上學到的付諸實踐了。
-相關: carry out(同義字,執行) / implement(同義字,實施) / theory(反義字,理論) / put into effect(同義字,使生效)
+相關: carry out(同義字,執行) / implement(同義字,實施) / theory(相關字,理論) / put into effect(同義字,使生效)
 
 put together | P
 v. 組合；組裝；彙整 | put sth together；put together a team／a report 組隊、彙整報告
@@ -2540,9 +2539,9 @@ v. 導致；造成 | 原因 + result in + 結果（N／V-ing）；不用被動�
 相關: lead to(同義字,導致) / bring about(同義字,造成) / result from(易混淆字,起因於) / cause(同義字,引起)
 
 right away | P
-adv. 立刻；馬上 | 多放句尾；= immediately、at once、right now、in no time
+adv. 立刻；馬上 | 多放句尾；= immediately、at once、right now；比較 in no time 是「很快就（完成）」
 例: If you feel dizzy after the exercise, stop and tell the coach right away. | 如果運動後覺得頭暈，要停下來立刻告訴教練。
-相關: immediately(同義字,立刻) / at once(同義字,馬上) / later(反義字,稍後) / in no time(同義字,很快)
+相關: immediately(同義字,立刻) / at once(同義字,馬上) / later(反義字,稍後) / in no time(相關字,很快)
 
 rob sb of | P
 v. 搶劫某人的某物；剝奪 | rob sb／a place of sth；易混淆：steal sth from sb（steal 的受詞是物，rob 的受詞是人或地方）
@@ -2578,7 +2577,7 @@ v. 冒⋯的風險 | run the risk of + N／V-ing；= take the risk of、risk + V
 serve as | P
 v. 充當；擔任；作為 | serve as + N（身分或功能）；= act as、function as、work as
 例: The old train station now serves as a museum of local history. | 這座舊火車站現在作為地方歷史博物館。
-相關: act as(同義字,充當) / function as(同義字,起⋯作用) / work as(同義字,擔任) / serve(相關字,服務)
+相關: act as(同義字,充當) / function as(同義字,起⋯作用) / work as(相關字,擔任) / serve(相關字,服務)
 
 set aside | P
 v. 留出；撥出（時間、金錢） | set aside + time／money (for sth)；set sth aside；= save、put aside、reserve
@@ -2648,7 +2647,7 @@ adv. 到目前為止 | 常搭配現在完成式：So far, we have finished three
 so that | P
 conj. 以便；為了 | so that + 子句（常含 can／could／will／would）表目的；= in order that；易混淆：so + adj. + that 如此⋯以致
 例: She saved money every month so that she could travel to Japan after graduation. | 她每個月存錢，好讓自己畢業後可以去日本旅行。
-相關: in order that(同義字,為了) / in order to(同義字,為了) / so as to(同義字,為了) / such that(易混淆字,以致於)
+相關: in order that(同義字,為了) / in order to(相關字,為了) / so as to(相關字,為了) / such that(易混淆字,以致於)
 
 sooner or later | P
 adv. 遲早 | 放句首或句尾；= eventually、in the end、one day
@@ -2766,7 +2765,7 @@ v. 採取行動 | take action to V／against sth；常與形容詞連用 take im
 take advantage of | P
 v. 利用；趁機 | take advantage of + N（機會、資源）；也有負面意思「占⋯的便宜」：take advantage of sb；= make use of、exploit
 例: You should take advantage of the summer vacation to improve your English. | 你應該利用暑假來加強英文。
-相關: make use of(同義字,利用) / exploit(同義字,剝削；利用) / utilize(同義字,利用) / disadvantage(反義字,缺點)
+相關: make use of(同義字,利用) / exploit(同義字,剝削；利用) / utilize(同義字,利用) / disadvantage(相關字,缺點)
 
 take after | P
 v. （外表或個性）像（長輩） | take after + 父母或長輩；不用進行式、不用被動；= resemble、look like；易混淆：look after 照顧
@@ -2774,7 +2773,7 @@ v. （外表或個性）像（長輩） | take after + 父母或長輩；不用�
 相關: resemble(同義字,像) / look like(同義字,看起來像) / look after(易混淆字,照顧) / inherit(相關字,遺傳)
 
 take away | P
-v. 拿走；帶走 | take sth away (from sb)；take away one's right 剝奪權利；英式 takeaway 外帶（美式 to go）
+v. 拿走；帶走 | take sth away (from sb)；take away one's right 剝奪權利；英式 takeaway 外帶餐點（美式 takeout；點餐時說 to go）
 例: The teacher took away his phone because he was playing games in class. | 老師因為他上課玩遊戲而沒收他的手機。
 相關: remove(同義字,移除) / confiscate(同義字,沒收) / bring back(反義字,帶回) / deprive sb of(相關字,剝奪某人)
 
@@ -2951,10 +2950,10 @@ v. 移交 | turn sb／sth over to 把⋯交給（警方等）；= hand over
 相關: hand over(同義字,移交) / flip(同義字,翻轉) / overturn(相關字,推翻；翻覆) / turnover(相關字,營業額；流動率)
 
 turn to | P
-v. 求助於 | turn to sb for help／advice；= go to、resort to
+v. 求助於 | turn to sb for help／advice；= go to；比較 resort to 多指不得已採取（不好的手段）
 v. 轉向；翻到 | turn to page 20 翻到第二十頁
 例: When she has problems at school, she always turns to her older sister for advice. | 她在學校遇到問題時，總是向姊姊尋求建議。
-相關: resort to(同義字,訴諸) / rely on(相關字,依賴) / seek help(相關字,求助) / consult(同義字,請教)
+相關: resort to(相關字,訴諸) / rely on(相關字,依賴) / seek help(相關字,求助) / consult(同義字,請教)
 
 turn up | P
 v. 出現；露面 | 不及物；= show up、appear；turn up late 遲到

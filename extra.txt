@@ -49,7 +49,7 @@ app	n. 應用程式；App
 appropriateness	n. 適當性；恰當
 arabia	n. 阿拉伯（半島）
 arabians	n. 阿拉伯人
-arbor	n. 樹（Arbor Day 植樹節）
+arbor	n. 涼亭；藤架（Arbor Day 植樹節，arbor 源自拉丁文「樹」）
 archipelago	n. 群島
 argentina	n. 阿根廷
 argument	n. 爭吵；論點
@@ -62,7 +62,7 @@ asap	adv. 盡快（as soon as possible 的縮寫）
 ascenders	n. 往上走的人；攀登者
 asia	n. 亞洲
 asian	adj. 亞洲的；n. 亞洲人
-assam	n. 阿薩姆（印度省分，以紅茶聞名）
+assam	n. 阿薩姆（印度的一個邦，以紅茶聞名）
 atayal	n. 泰雅族（台灣原住民族）
 athena	n. 雅典娜（希臘神話智慧女神）
 athens	n. 雅典（希臘首都）
@@ -83,7 +83,7 @@ bakers	n. 麵包師傅（baker 的複數）
 bali	n. 峇里島（印尼）
 bandwagon	n. 潮流（jump on the bandwagon 跟風）
 bao	n. 姓氏「鮑」等（人名用字）
-bara'a	n. 收據式通行證（古伊斯蘭的旅行文件）
+bara'a	n. 完稅收據（中世紀伊斯蘭哈里發國一種當作通行證的文件）
 barcelona	n. 巴塞隆納（西班牙城市）
 basil	n. 羅勒；九層塔
 baton	n. 指揮棒；接力棒；警棍
@@ -233,7 +233,7 @@ countless	adj. 無數的
 covid	n. 新冠肺炎（COVID-19）
 coworkers	n. 同事
 craving	n. 渴望；（對食物的）強烈慾望
-crawlers	n. 爬蟲；爬行的蟲子
+crawlers	n. 爬行的蟲子（文中指家中的害蟲）
 craze	n. 狂熱；一時的流行
 creamy	adj. 奶油般的；滑順的
 crept	v. 悄悄移動；爬行（creep 的過去式、過去分詞）
@@ -245,7 +245,7 @@ crosswalk	n. 斑馬線；行人穿越道
 cuba	n. 古巴
 cuffs	n. 袖口；（血壓計的）壓脈帶
 culinary	adj. 烹飪的
-cumin	n. 孜然；小茴香
+cumin	n. 孜然
 curly	adj. 捲曲的
 customdesigned	adj. 特別設計的；量身打造的（custom-designed）
 customized	adj. 客製化的
@@ -761,7 +761,7 @@ picasso	n. 畢卡索（西班牙畫家）
 picnicking	v. 野餐（picnic 的 -ing 形）
 pilgrimage	n. 朝聖；進香（Mazu pilgrimage 媽祖遶境）
 pilotage	n. 領航；引水
-pinery	n. 松林
+pinery	n. 鳳梨園；鳳梨溫室（The Pinery 文中餐廳名，取自當地舊時的鳳梨田）；松林
 ping	ping-pong 乒乓球；桌球
 pingtung	n. 屏東
 pingxi	n. 平溪（新北地名，放天燈著名）
@@ -927,7 +927,7 @@ slew	v. 殺死（slay 的過去式）
 slid	v. 滑動；滑落（slide 的過去式、過去分詞）
 slung	v. 甩；掛（sling 的過去式、過去分詞）
 smartphone	n. 智慧型手機
-smear	v. 塗抹；n. 污漬；誹謗
+smear	v. 塗抹；n. 汙漬；誹謗
 smelly	adj. 有臭味的
 smith	n. 史密斯（姓氏）
 smoothie	n. 冰沙；果昔
