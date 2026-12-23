@@ -3503,7 +3503,7 @@ offer | L2
 v. 提供；提議 | offer sb sth 提供某人某物；offer to V 主動要做⋯
 n. 提議；提供 | accept／turn down an offer 接受／拒絕提議；job offer 工作機會
 例: He kindly offered to help me carry the heavy boxes. | 他好心主動幫我搬重箱子。
-相關: provide(同義字,提供) / suggest(同義字,提議) / refuse(反義字,拒絕) / supply(同義字,供應)
+相關: provide(同義字,提供) / suggest(同義字,提議) / refuse(相關字,拒絕) / supply(同義字,供應)
 
 official | L2
 adj. 官方的；正式的 | official language 官方語言；official website 官方網站
@@ -5391,7 +5391,7 @@ n. 語言 | mother tongue 母語
 tooth | L2
 n. 牙齒 | 複數 teeth；brush one's teeth 刷牙；have a sweet tooth 愛吃甜食
 例: My brother has a sweet tooth and eats chocolate every day. | 我弟弟愛吃甜食，每天都吃巧克力。
-相關: teeth(衍生字,tooth 的複數) / toothache(複合字,牙痛) / toothbrush(複合字,牙刷) / dentist(相關字,牙醫)
+相關: teeth(相關字,tooth 的複數) / toothache(複合字,牙痛) / toothbrush(複合字,牙刷) / dentist(相關字,牙醫)
 
 topic | L2
 n. 話題；主題 | change the topic 換話題
@@ -5827,7 +5827,7 @@ prep. 沒有；不 | without V-ing 沒有做⋯；do without 沒有⋯也行
 wolf | L2
 n. 狼 | 複數 wolves；cry wolf 喊狼來了；虛報警訊
 例: If you keep crying wolf, no one will believe you when you really need help. | 如果你一直喊狼來了，等你真的需要幫忙時就沒人會相信你。
-相關: wolves(衍生字,wolf 的複數) / fox(相關字,狐狸) / dog(相關字,狗) / cry wolf(片語,謊報警訊)
+相關: wolves(相關字,wolf 的複數) / fox(相關字,狐狸) / dog(相關字,狗) / cry wolf(片語,謊報警訊)
 
 wonder | L2
 v. 想知道；納悶 | wonder if／whether 想知道是否⋯；I wonder why 我很納悶為什麼

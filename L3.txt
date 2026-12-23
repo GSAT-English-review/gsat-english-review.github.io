@@ -2553,7 +2553,7 @@ ideal | L3
 adj. 理想的；完美的 | an ideal place for 適合⋯的理想地方
 n. 理想 | live up to one's ideals 實踐理想
 例: The weather is ideal for a picnic today. | 今天的天氣很適合野餐。
-相關: idealistic(衍生字,理想主義的) / perfect(同義字,完美的) / dream(同義字,夢想) / realistic(反義字,現實的)
+相關: idealistic(衍生字,理想主義的) / perfect(同義字,完美的) / dream(同義字,夢想) / realistic(相關字,現實的)
 
 identity | L3
 n. 身分；本身 | an identity card 身分證；reveal one's identity 揭露身分

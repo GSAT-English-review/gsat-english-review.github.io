@@ -4451,7 +4451,7 @@ phenomenon | L4
 n. 現象（複數 phenomena） | a natural phenomenon 自然現象；a social phenomenon 社會現象
 n. 非凡的人事物 |
 例: A rainbow is a beautiful natural phenomenon. | 彩虹是美麗的自然現象。
-相關: phenomenal(衍生字,驚人的) / event(同義字,事件) / occurrence(同義字,發生的事) / phenomena(衍生字,現象的複數)
+相關: phenomenal(衍生字,驚人的) / event(同義字,事件) / occurrence(同義字,發生的事) / phenomena(相關字,現象的複數)
 字根: phen(顯現) + -omenon(名詞字尾) | 顯現出來的事物 | phenomenal, emphasis
 
 philosopher | L4
