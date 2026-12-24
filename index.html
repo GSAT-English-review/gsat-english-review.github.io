@@ -183,7 +183,7 @@ body[data-mode=write] #ladder,body[data-mode=write] .ladhint,body[data-mode=writ
 .wfn{font:600 12.5px var(--f-mono);background:var(--wc);color:var(--surface);border-radius:6px;padding:1px 7px}
 .wfh b{font:700 17px var(--f-head)}.wfd{color:var(--muted);font-size:14px}
 .wft{margin:6px 0 8px;font:500 15.5px/1.55 var(--f-head);color:var(--muted)}
-.wslot{font:500 .82em var(--f-body);color:var(--wc,var(--accent));background:color-mix(in srgb,var(--wc,var(--accent)) 12%,transparent);border-radius:4px;padding:1px 5px;white-space:nowrap;cursor:default}
+.wslot{font:500 .82em var(--f-body);color:var(--wc,var(--accent));background:color-mix(in srgb,var(--wc,var(--accent)) 12%,transparent);border-radius:4px;padding:1px 5px;white-space:nowrap;cursor:default}.wslot.wsw{cursor:pointer}
 .wsents{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
 .wsent{display:flex;gap:8px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
 .wstar{all:unset;cursor:pointer;font-size:20px;line-height:1.2;color:var(--muted);flex:none;width:24px;text-align:center}
@@ -967,7 +967,7 @@ out.addEventListener("click", ev => {
   if (act) { onAct(act.dataset.act, act); return; }
   const go = ev.target.closest("[data-go]");
   if (go) { q.value = go.dataset.go; show(go.dataset.go); window.scrollTo({ top: 0, behavior: "smooth" }); return; }
-  if (ev.target.closest(".ex .en, .exsen") && !ev.target.closest("button, a, .wslot")) { const sel = getSelection(); if (!sel || sel.isCollapsed) tapWord(ev); }
+  if (ev.target.closest(".ex .en, .exsen") && !ev.target.closest("button, a, .wslot:not(.wsw)")) { const sel = getSelection(); if (!sel || sel.isCollapsed) tapWord(ev); }
 });
 
 
@@ -998,7 +998,8 @@ const WNOTE = `<p class="note">架構、句型、範例段落與拆題重點由�
 const WLV = ["全部", "基礎", "進階", "高分"];
 const wlvBar = d => { const v = +(flags.wLv || 0); return `<div class="wlvbar"><div class="blvs" role="group" aria-label="句子程度">${WLV.map((t, i) => `<button type="button" data-act="wlv" data-lv="${i}" aria-pressed="${v === i}">${t}</button>`).join("")}</div><p class="note wlvd">${d.levels.map(l => `<b class="wl${l[0]}">${l[1]}</b>${esc(l[2])}`).join("<br>")}</p></div>`; };
 const wByLv = (a, b) => a[1][4] - b[1][4];
-const wslot = s => esc(s).replace(/\[([^\]]+)\]/g, '<span class="wslot">$1</span>');
+// 填空格：文法代號（S、V、N、adj⋯）不能點；真正的單字（people、embarrassed⋯）加 wsw，可以點字查意思
+const wslot = s => esc(s).replace(/\[([^\]]+)\]/g, (_, t) => `<span class="wslot${/\b(?:[SVNAB]|V\d|adj)\b/.test(t) || !/[A-Za-z]/.test(t) ? "" : " wsw"}">${t}</span>`);
 const wModColor = i => `--wc:var(${["--t-der", "--t-phr", "--t-syn", "--t-col", "--t-ant", "--t-conf", "--accent", "--t-der", "--t-syn"][i % 9]})`;
 async function writeStart(st, url, opts) {
   nav(st, url, opts);
