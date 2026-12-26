@@ -390,6 +390,13 @@ PROMPTS = [
      "words": [["night market", "夜市"], ["hospitality", "熱情好客"], ["convenient", "方便的"], ["promote", "推廣"], ["social media", "社群媒體"], ["tourist", "觀光客"]]},
 ]
 
+# 第二批句型（tools/writing_more_sents.py）接在各模組最後
+sys.path.insert(0, __import__("os").path.dirname(__file__))
+from writing_more_sents import MORE
+for m in M:
+    old = {x[0] for x in m["sents"]}
+    for x in MORE.get(m["id"], []):
+        assert x[0] not in old, ("重複句型", m["id"], x[0]); m["sents"].append(x)
 # 自我檢查：每個模組的 sents 角色都在 frame 裡、model 角色也在
 for m in M:
     roles = [f[0] for f in m["frame"]]
@@ -514,7 +521,7 @@ for m in M:
     for s in m["sents"]: assert len(s) == 5 and s[4] in (1, 2, 3), (m["id"], s)
     for r in roles:
         for lv in (1, 2, 3):
-            assert any(s[3] == r and s[4] == lv for s in m["sents"]), (m["id"], "缺程度", r, lv)
+            assert sum(s[3] == r and s[4] == lv for s in m["sents"]) >= 2, (m["id"], "每個步驟每種程度至少兩句", r, lv)
 
 # 歷屆範文：每一年自己的一篇（tools/writing_essays.py）。段落任務頁的範例也從這裡取，
 # 所以上面各模組的 model／MODEL_LV 不再輸出（留著只當寫作參考）。
