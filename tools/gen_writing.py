@@ -378,7 +378,7 @@ PROMPTS = [
      "words": [["flower field", "花田"], ["trample", "踐踏"], ["ignore the sign", "無視告示"], ["take selfies", "自拍"], ["respect", "尊重"], ["considerate", "體貼的"]]},
     {"y": 109, "topic": "賣場週年慶的新聞報導", "p": [
         {"task": "描述兩張圖片的場景，以及正在發生的狀況", "m": ["pic"],
-         "plan": ["主題句：週年慶當天的賣場", "第一張圖：開門前的情況", "第二張圖：正在發生什麼", "收束：帶出接下來的事件"]},
+         "plan": ["主題句：週年慶當天的賣場", "第一張圖：玻璃門一推開，人群衝進去", "第二張圖：大家擠在櫃台前搶購", "收束：帶出接下來的事件"]},
         {"task": "敘述該事件接下來的發展和結果", "m": ["story"],
          "plan": ["承接句（過去式）", "事件發展 1–2 步", "轉折：變糟或轉機", "結果", "收束：一句教訓"]}],
      "words": [["anniversary sale", "週年慶"], ["discount", "折扣"], ["line up", "排隊"], ["rush into", "衝進"], ["chaos", "混亂"], ["security guard", "警衛"]]},
@@ -516,6 +516,29 @@ for m in M:
         for lv in (1, 2, 3):
             assert any(s[3] == r and s[4] == lv for s in m["sents"]), (m["id"], "缺程度", r, lv)
 
+# 歷屆範文：每一年自己的一篇（tools/writing_essays.py）。段落任務頁的範例也從這裡取，
+# 所以上面各模組的 model／MODEL_LV 不再輸出（留著只當寫作參考）。
+sys.path.insert(0, __import__("os").path.dirname(__file__))
+from writing_essays import ESSAYS
+MID = {m["id"]: m for m in M}
+for p in PROMPTS:
+    e = ESSAYS[p["y"]]
+    assert sorted(e) == [1, 2, 3], p["y"]
+    for lv, paras in e.items():
+        assert len(paras) == 2, (p["y"], lv)
+        n = 0
+        for k, para in enumerate(paras):
+            used = set()
+            for txt, tag in para:
+                mid, role = tag.split(":")
+                assert mid in p["p"][k]["m"], (p["y"], lv, k, tag, "不是這段題目的段落任務")
+                assert role in [f[0] for f in MID[mid]["frame"]], (p["y"], tag)
+                used.add(mid); n += len(txt.split())
+            assert used == set(p["p"][k]["m"]), (p["y"], lv, k, "這段有任務沒寫到", set(p["p"][k]["m"]) - used)
+        assert n >= 120, (p["y"], lv, "全文不到 120 字", n)
+        print(p["y"], lv, n, "字")
+    p["essay"] = {str(lv): paras for lv, paras in e.items()}
+for m in M: m.pop("model", None)
 for m in M: m["frame"] = [f[:2] for f in m["frame"]]   # 句型骨架只留在這份腳本裡參考，網頁直接列搭配句
 out = dict(levels=LEVELS, mods=M, links=LINKS, avoid=AVOID, prompts=PROMPTS)
 json.dump(out, open(sys.argv[1], "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
